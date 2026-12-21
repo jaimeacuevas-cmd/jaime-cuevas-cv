@@ -152,19 +152,38 @@ por qué (no solo qué).
    `cartografia.geojson` no se tocó (sigue como está; la formalización se hizo
    en el TTL, que es donde CIDOC-CRM aplica).
 
-4. **CRMdig para `actividades_portafolio`/`Portafolio_Digital_Web`** (candidato
-   nuevo, no mencionado en ninguna versión anterior de este documento). *Por qué*:
-   es la única fila de "actividad" cuyo objeto es intrínsecamente digital
-   (repositorios, endpoints SPARQL, accesibilidad WCAG) — CRMdig modela
-   formalmente la cadena de producción/derivación de un objeto digital, que
-   `P108_has_produced` (genérico, ya usado para el resto de `actividades`) no
-   distingue de la producción de un objeto físico o intelectual. *Qué integrar*:
-   ninguna tabla nueva todavía — primero decidir, documentándolo, si el volumen
-   actual (11 filas en `actividades_portafolio`) justifica una extensión CRMdig
-   real o si basta con nombrar la clase en el TTL exportado. *Costo*: bajo si solo
-   se nombra la clase; alto si se modela la cadena de producción digital completa
-   — no se recomienda ese alcance completo todavía, por desproporcionado al tamaño
-   actual de esa tabla.
+4. ~~**CRMdig para `actividades_portafolio`/`Portafolio_Digital_Web`**~~
+   **Hecho, alcance mínimo (`CHANGELOG.md [1.9.0]`)**: no existía ficha sellada
+   de CRMdig en `bibliografia_central` ni extracción mecánica en
+   `coleccion_maturana` (a diferencia de CRMgeo, ítem 3) — se descargó y leyó
+   directamente la especificación primaria oficial, vigente (CRMdig v5.0,
+   octubre 2025, aprobada por CIDOC CRM-SIG, `cidoc-crm.org/crmdig`), en vez de
+   usar conocimiento general no verificado (el mismo riesgo señalado para
+   P108 en el ítem 7). Cada `DigitalHeritage` se tipa ahora también como
+   `crmdig:D1_Digital_Object` (subclase de `E73_Information_Object`; cita
+   verificada: "identifiable immaterial items...does not depend on a specific
+   physical carrier" — encaja con un proyecto web/repositorio/endpoint SPARQL
+   nacido digital). Se optó por el alcance bajo que el ítem ya recomendaba: solo
+   nombrar la clase, no modelar la cadena `D2_Digitization_Process`/
+   `D7_Digital_Machine_Event` (esos eventos son para digitalizar un objeto
+   físico preexistente — no aplica aquí, el portafolio nace digital — y
+   modelarlos sería el "alcance alto" ya descartado por desproporcionado).
+   **Hallazgo incidental, corregido de paso**: al implementar esto se encontró
+   que `DigitalHeritage` no tenía ninguna rama de propiedades propia en el TTL
+   (ni siquiera `url`, que además leía la columna equivocada —
+   `institucion_o_url`, texto libre de institución casi siempre vacío — en vez
+   de `url_plataforma_web`, la URL pública real), y que las dos columnas
+   propias de `actividades_portafolio` (`repo_o_sparql_url`,
+   `texto_alternativo_wcag`) nunca llegaban al grafo ni al botón "visitar" del
+   sitio publicado. Corregido: `url` (`schema:url`) ahora lee la columna
+   correcta, `repo_o_sparql_url` se expone como `rdfs:seeAlso` (sin forzar
+   `dcat:accessURL`, cuyo `rdfs:domain` es `dcat:Distribution`, verificado
+   contra `https://www.w3.org/ns/dcat` — usarlo sin modelar esa clase habría
+   sido el mismo tipo de sobre-extensión que (7) ya señaló para P108), y
+   `texto_alternativo_wcag` como `schema:accessibilitySummary` (verificado
+   contra schema.org). De paso, `normalize_url()` ganó `'[Por determinar]'`
+   como marcador de pendiente (como ya hacía con `'[N/A]'`): sin esto, 4 filas
+   quedaban como la URL inválida `https://[Por determinar]`.
 
 5. ~~**SHACL para validar `jaime_knowledge_graph.ttl`**~~ **Hecho (`CHANGELOG.md
    [1.7.0]`)**: `data/shapes.ttl` declara tres shapes (`jcs:EntidadConLabelShape`,
@@ -220,12 +239,13 @@ por qué (no solo qué).
     como alternativa de respaldo, no como recomendación activa.
 
 **Nota de alcance**: esta lista es una evaluación y propuesta, no una
-implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo) y 5 (SHACL)
-ya se implementaron, parcial, total y totalmente respectivamente (ver arriba);
-el resto (4, 6, 7, 8, 9, 10) no se ha tocado en el esquema (`db/schema.sql`) ni
-en el pipeline todavía — se documentan aquí priorizados, con el razonamiento de
-por qué cada uno importa y qué tocaría concretamente, para decidir con el
-usuario cuál abordar a continuación.
+implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo), 4 (CRMdig)
+y 5 (SHACL) ya se implementaron (parcial, total, con alcance mínimo deliberado
+y total, respectivamente; ver arriba); el resto (6, 7, 8, 9, 10) no se ha
+tocado en el esquema (`db/schema.sql`) ni en el pipeline todavía — se
+documentan aquí priorizados, con el razonamiento de por qué cada uno importa y
+qué tocaría concretamente, para decidir con el usuario cuál abordar a
+continuación.
 
 ## 4. Procedencia de esta revisión
 

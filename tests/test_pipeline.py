@@ -226,6 +226,55 @@ def test_ttl_formaliza_crmgeo_para_lugares_con_coordenadas(grafo_completo):
         assert "crmgeo:" not in bloque, f"{loc_id} no tiene coordenadas, no debería tener triples CRMgeo"
 
 
+def test_digitalheritage_expone_url_real_y_crmdig(grafo_completo):
+    """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 4 (CRMdig): DigitalHeritage debía
+    leer 'url' de institucion_o_url (texto libre de institución, casi
+    siempre vacío) en vez de url_plataforma_web (la URL pública real) --
+    regresión nunca detectada porque _node_to_turtle no tenía ninguna rama
+    para DigitalHeritage, así que ni siquiera el campo (mal mapeado) llegaba
+    al TTL. También verifica que repo_o_sparql_url/texto_alternativo_wcag
+    (únicas columnas propias de actividades_portafolio) lleguen al grafo."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+
+    dig_0001 = nodes["DIG_0001"]
+    assert dig_0001["url"] == "https://quinsac.mnba.gob.cl"
+    assert dig_0001["repo_url"] == "https://quinsac.mnba.gob.cl"
+    assert "QUINSAC" in dig_0001["accessibility_text"]
+
+    # DIG_0012-0015 tienen '[Por determinar]' como url_principal -- debe
+    # normalizarse a None, no a la URL inválida 'https://[Por determinar]'.
+    dig_0012 = nodes["DIG_0012"]
+    assert dig_0012["url"] is None
+    assert dig_0012["repo_url"] is None
+
+
+def test_ttl_formaliza_crmdig_para_digitalheritage(grafo_completo):
+    """El TTL debe tipar cada DigitalHeritage también como
+    crmdig:D1_Digital_Object (CRMdig v5.0, oficial, cidoc-crm.org/crmdig,
+    verificado en vivo: "D1 Digital Object...does not depend on a specific
+    physical carrier"), exponer su URL pública (schema:url), el locator del
+    objeto digital en sí (rdfs:seeAlso) y el resumen de accesibilidad WCAG
+    (schema:accessibilitySummary) cuando existen -- y nunca una URL
+    corrompida a partir del marcador '[Por determinar]'."""
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    assert "jc:DIG_0001 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;" in ttl
+    assert "schema:url <https://quinsac.mnba.gob.cl>" in ttl
+    assert "rdfs:seeAlso <https://quinsac.mnba.gob.cl>" in ttl
+    assert "schema:accessibilitySummary" in ttl
+
+    assert "Por determinar" not in ttl
+    assert "@prefix crmdig:" in ttl
+
+    import rdflib
+    g = rdflib.Graph()
+    g.parse(data=ttl, format="turtle")
+    assert len(g) > 0
+
+
 def test_ttl_exportado_conforma_con_shacl_shapes(grafo_completo):
     """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5 (SHACL para el TTL): el TTL
     exportado debe satisfacer data/shapes.ttl (jcs:EntidadConLabelShape,

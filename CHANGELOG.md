@@ -6,6 +6,20 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.9.0] - 2026-12-21
+
+### Added
+- **CRMdig para `DigitalHeritage`/`actividades_portafolio`** (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 4), verificado contra la especificación primaria oficial vigente (CRMdig v5.0, octubre 2025, aprobada por CIDOC CRM-SIG, `cidoc-crm.org/crmdig`) descargada y leída directamente, ya que no existía ficha sellada en `bibliografia_central` ni extracción mecánica en `coleccion_maturana` para esta extensión (a diferencia de CRMgeo). Cada `DigitalHeritage` se tipa ahora también como `crmdig:D1_Digital_Object`. Alcance deliberadamente mínimo: solo se nombra la clase, no se modela la cadena de producción/digitalización (`D2_Digitization_Process`, `D7_Digital_Machine_Event`) — esos eventos son para digitalizar un objeto físico preexistente, no aplican a un portafolio nacido digital, y el costo de modelarlos ya se había descartado como desproporcionado en la propia propuesta.
+
+### Fixed (hallazgo incidental, no pedido, descubierto al implementar CRMdig)
+- **`DigitalHeritage` no tenía ninguna rama de propiedades propia en el TTL** (`scripts/etl/output_generator.py`): ni siquiera `url` llegaba a exportarse. Añadida `_digitalheritage_to_turtle_properties`.
+- **`url` de `DigitalHeritage` leía la columna equivocada**: `institucion_o_url` (texto libre de institución, casi siempre vacío) en vez de `url_plataforma_web` (la URL pública real del proyecto) — el botón "visitar" nunca aparecía para ninguna ficha de Patrimonio Digital en el sitio publicado. Corregido en `scripts/etl/transformation.py::_transform_digitalheritage`.
+- **Las dos columnas propias de `actividades_portafolio` (`repo_o_sparql_url`, `texto_alternativo_wcag`) nunca llegaban al grafo**, pese a estar correctamente disponibles desde la ingesta (el `LEFT JOIN` con la tabla de extensión ya las traía) — `_transform_digitalheritage` simplemente no las leía. Ahora se exponen como `repo_url`/`accessibility_text` en el nodo y como `rdfs:seeAlso`/`schema:accessibilitySummary` en el TTL (ambas propiedades verificadas contra su especificación primaria: RDFS para `seeAlso`, sin dominio/rango que restrinja su uso; schema.org para `accessibilitySummary`). Se prefirió `rdfs:seeAlso` a `dcat:accessURL` para el repositorio/endpoint porque `dcat:accessURL` tiene `rdfs:domain dcat:Distribution` (verificado contra `https://www.w3.org/ns/dcat`) y el nodo no está modelado como una `dcat:Distribution` propia.
+- **`normalize_url()` corrompía el marcador `'[Por determinar]'`** (4 filas de `actividades_portafolio`) en la URL inválida `https://[Por determinar]` — añadido a la misma lista de marcadores de pendiente que ya trataba `'[N/A]'`.
+- `tests/test_pipeline.py::test_digitalheritage_expone_url_real_y_crmdig` y `::test_ttl_formaliza_crmdig_para_digitalheritage` (regresión).
+
+---
+
 ## [1.8.0] - 2026-12-21
 
 ### Added

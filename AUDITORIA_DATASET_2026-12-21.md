@@ -190,6 +190,27 @@ Medido contra los datos reales: 65 filas en `lugares`, 64/65 con coordenadas (`L
 
 → **Tratamiento**: ver `CHANGELOG.md [1.8.0]`. Prueba de regresión nueva: `tests/test_pipeline.py::test_ttl_formaliza_crmgeo_para_lugares_con_coordenadas`.
 
+## 14. CRMdig para `DigitalHeritage`/`actividades_portafolio`, y tres bugs de datos nunca detectados en esa tabla (21/12/2026)
+
+Siguiendo con la propuesta de `BIBLIOGRAFIA_FUNDAMENTOS.md §3`, se implementó el ítem 4 (CRMdig). A diferencia de CRMgeo (`§13`), no existía en `bibliografia_central` ninguna ficha sellada de CRMdig, ni en `coleccion_maturana` una extracción mecánica equivalente a `crmgeo_2_0_1_*.csv`. En vez de usar conocimiento general no verificado sobre CRMdig (exactamente el riesgo que el ítem 7 ya señaló para `P108_has_produced`), se descargó y leyó directamente la especificación primaria oficial vigente: `CRMdig_V5.0i.pdf` (octubre 2025, aprobada por CIDOC CRM-SIG, `cidoc-crm.org/crmdig`).
+
+La lectura confirmó que **D1 Digital Object** (subclase de `E73 Information Object`) es la clase correcta para esta tabla: "This class comprises identifiable immaterial items that can be represented as sets of bit sequences... A D1 Digital Object does not depend on a specific physical carrier, and it can exist on one or more carriers simultaneously" — encaja exactamente con proyectos web/repositorios/endpoints SPARQL nacidos digitales. También confirmó que **D2 Digitization Process** y **D7 Digital Machine Event** (las clases que modelarían la cadena de producción completa) son para la conversión de un objeto *físico* preexistente a forma digital ("imaging techniques", "a mummy CT, a statue scanned, a manuscript page") — no aplican aquí, porque ningún ítem de `actividades_portafolio` es la digitalización de algo físico. Esto confirma, con evidencia directa de la especificación y no solo por economía, que el alcance bajo ya recomendado por la propuesta (solo nombrar la clase) es el correcto, no solo el más barato.
+
+Al implementar esto se encontraron tres defectos de datos reales en esta tabla, ninguno pedido, todos descubiertos como efecto colateral de tener que leer con cuidado cómo `DigitalHeritage` llegaba (o no) al grafo:
+
+1. **`DigitalHeritage` no tenía ninguna rama de propiedades propia en `scripts/etl/output_generator.py::_node_to_turtle`** — a diferencia de `Agent`, `Organization`, `Location`, `Publication` y `Concept`, que sí la tienen. Esto significaba que ni siquiera el campo `url` (que de todos modos estaba mal mapeado, ver siguiente punto) llegaba jamás al TTL exportado.
+2. **`url` leía `institucion_o_url`** (alias de `institucion_libre`, texto libre de institución, vacío en 6/11 filas y un nombre de institución —no una URL— en las otras 5) **en vez de `url_plataforma_web`** (alias de `url_principal`, la URL pública real del proyecto). Efecto medible: el botón "visitar" de la ficha (`dist/index.html`, línea ~2059: `if (data.url && data.url !== '[N/A]')`) **nunca aparecía para ninguna de las 11 fichas de Patrimonio Digital en el sitio publicado**, pese a que 7 de ellas sí tienen una URL pública real en los datos.
+3. **`repo_o_sparql_url` y `texto_alternativo_wcag`** (las únicas dos columnas propias de `actividades_portafolio`, las que de hecho motivan considerar CRMdig en primer lugar) **nunca llegaban al grafo**, aunque ya estaban disponibles correctamente desde la ingesta (`SQLiteReader._actividades()` ya hace el `LEFT JOIN` con la tabla de extensión) — `_transform_digitalheritage` simplemente nunca las leía del row reconstruido.
+
+Medido contra los datos reales: 6/11 filas de `actividades_portafolio` tienen `repo_o_sparql_url` y `texto_alternativo_wcag` no vacíos; 7/11 filas de `actividades` (tipo `portafolio_digital`) tienen una `url_principal` real (las otras 4, `DIG_0012`-`DIG_0015`, tienen el marcador `'[Por determinar]'`).
+
+Corrección aplicada:
+- `scripts/etl/transformation.py::_transform_digitalheritage`: `url` ahora lee `url_plataforma_web`; se añaden los campos `repo_url` (de `repo_o_sparql_url`) y `accessibility_text` (de `texto_alternativo_wcag`) al nodo.
+- `scripts/etl/output_generator.py`: nueva rama `_digitalheritage_to_turtle_properties`, que exporta `schema:url` (URL pública), `rdfs:seeAlso` (locator del objeto digital en sí) y `schema:accessibilitySummary` (resumen WCAG, verificado contra schema.org: "A human-readable summary of specific accessibility features"). Se consideró `dcat:accessURL` para el repositorio/endpoint, pero se descartó: su `rdfs:domain` es `dcat:Distribution` (verificado en vivo contra `https://www.w3.org/ns/dcat`), y el nodo no está modelado como una instancia de esa clase — forzarlo habría sido el mismo tipo de sobre-extensión de dominio/rango que el hallazgo de P108 (`§7` de `BIBLIOGRAFIA_FUNDAMENTOS.md`) ya señaló como un riesgo a evitar, no a repetir.
+- `scripts/etl/utils.py::normalize_url`: se añadió `'[Por determinar]'` (y su variante en minúsculas) a la lista de marcadores de pendiente que ya trataba `'[N/A]'`, evitando que se generara la URL inválida `https://[Por determinar]` para las 4 filas que aún no tienen URL asignada.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.9.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_digitalheritage_expone_url_real_y_crmdig`, `::test_ttl_formaliza_crmdig_para_digitalheritage`.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

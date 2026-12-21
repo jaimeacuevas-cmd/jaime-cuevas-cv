@@ -114,8 +114,15 @@ def normalize_na_values(value: Optional[str]) -> Optional[str]:
 def normalize_url(url: Optional[str]) -> Optional[str]:
     """
     Normalize URLs: add https:// if missing, remove [N/A].
+
+    '[Por determinar]' (actividades_portafolio.csv, 4 filas: DIG_0012-0015)
+    es el mismo tipo de marcador de pendiente que '[N/A]' -- sin esto,
+    quedaba como 'https://[Por determinar]', una URL inválida, nunca
+    detectado porque DigitalHeritage no exportaba 'url' a ningún output
+    hasta ahora (ver CHANGELOG.md, CRMdig).
     """
-    if not url or url in ('[N/A]', 'N/A', '[n/a]', 'n/a', '', 'N/D'):
+    if not url or url in ('[N/A]', 'N/A', '[n/a]', 'n/a', '', 'N/D',
+                           '[Por determinar]', '[por determinar]'):
         return None
 
     url_str = str(url).strip()

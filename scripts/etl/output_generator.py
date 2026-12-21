@@ -25,6 +25,7 @@ class OutputGenerator:
     RDF_PREFIXES = {
         'crm': 'http://www.cidoc-crm.org/cidoc-crm/',
         'crmgeo': 'http://www.cidoc-crm.org/extensions/crmgeo/',
+        'crmdig': 'http://www.cidoc-crm.org/extensions/crmdig/',
         'schema': 'https://schema.org/',
         'dc': 'http://purl.org/dc/elements/1.1/',
         'bibo': 'http://purl.org/ontology/bibo/',
@@ -284,6 +285,7 @@ class OutputGenerator:
         ttl_lines.append('')
         ttl_lines.append('@prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .')
         ttl_lines.append('@prefix crmgeo: <http://www.cidoc-crm.org/extensions/crmgeo/> .')
+        ttl_lines.append('@prefix crmdig: <http://www.cidoc-crm.org/extensions/crmdig/> .')
         ttl_lines.append('@prefix schema: <https://schema.org/> .')
         ttl_lines.append('@prefix dc:     <http://purl.org/dc/elements/1.1/> .')
         ttl_lines.append('@prefix bibo:   <http://purl.org/ontology/bibo/> .')
@@ -339,6 +341,13 @@ class OutputGenerator:
             # realizado como un punto WGS84.
             types.append('crmgeo:SP6_Declarative_Place')
             types.append('geo:Point')
+        if entity_type == 'DigitalHeritage':
+            # CRMdig v5.0 (ficha primaria verificada en vivo, cidoc-crm.org/
+            # crmdig, Oct. 2025), D1 Digital Object, subclass of E73
+            # Information Object: "identifiable immaterial items...does not
+            # depend on a specific physical carrier" -- encaja con un
+            # proyecto web/repositorio/endpoint SPARQL nacido digital.
+            types.append('crmdig:D1_Digital_Object')
         lines.append(f"{jc_uri} a {', '.join(types)} ;")
 
         # Label
@@ -357,6 +366,8 @@ class OutputGenerator:
             lines.extend(self._publication_to_turtle_properties(node))
         elif entity_type == 'Concept':
             lines.extend(self._concept_to_turtle_properties(node))
+        elif entity_type == 'DigitalHeritage':
+            lines.extend(self._digitalheritage_to_turtle_properties(node))
 
         # Common properties
         description = node.get('description')
@@ -456,6 +467,32 @@ class OutputGenerator:
         scheme_id = node.get('scheme_id')
         if scheme_id:
             lines.append(f'    skos:inScheme jc:{scheme_id} ;')
+
+        return lines
+
+    def _digitalheritage_to_turtle_properties(self, node: Dict) -> List[str]:
+        """Generate Turtle properties for DigitalHeritage (CRMdig D1 Digital
+        Object) node. Antes de esto, DigitalHeritage no tenía ninguna rama
+        de propiedades propia -- ni siquiera 'url' (que además leía la
+        columna equivocada, ver transformation.py) llegaba al TTL."""
+        lines = []
+
+        if node.get('url'):
+            lines.append(f'    schema:url <{node["url"]}> ;')
+
+        if node.get('repo_url'):
+            # rdfs:seeAlso: sin dominio/rango formal -- se prefiere a
+            # dcat:accessURL (rdfs:domain dcat:Distribution, verificado
+            # contra https://www.w3.org/ns/dcat) porque el nodo no está
+            # modelado como una dcat:Distribution propia, y forzar esa
+            # clase para un solo triple sería sobre-modelar sin necesidad
+            # (mismo criterio de costo/alcance que el resto de CRMdig aquí).
+            lines.append(f'    rdfs:seeAlso <{node["repo_url"]}> ;')
+
+        if node.get('accessibility_text'):
+            # schema:accessibilitySummary (verificado contra schema.org):
+            # "A human-readable summary of specific accessibility features".
+            lines.append(f'    schema:accessibilitySummary "{self._escape_turtle_string(node["accessibility_text"])}" ;')
 
         return lines
 

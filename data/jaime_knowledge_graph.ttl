@@ -3,6 +3,7 @@
 
 @prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix crmgeo: <http://www.cidoc-crm.org/extensions/crmgeo/> .
+@prefix crmdig: <http://www.cidoc-crm.org/extensions/crmdig/> .
 @prefix schema: <https://schema.org/> .
 @prefix dc:     <http://purl.org/dc/elements/1.1/> .
 @prefix bibo:   <http://purl.org/ontology/bibo/> .
@@ -1525,48 +1526,67 @@ jc:COM_0026 a crm:E7_Activity ;
 jc:COM_0027 a crm:E7_Activity ;
     rdfs:label "Cápsula audiovisual de mediación: Exposición Episodio Monvoisin en el MNBA" .
 
-jc:DIG_0001 a crm:E73_Information_Object ;
+jc:DIG_0001 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "QUINSAC. Estudios razonados de arte y coleccionismo" ;
+    schema:url <https://quinsac.mnba.gob.cl> ;
+    rdfs:seeAlso <https://quinsac.mnba.gob.cl> ;
+    schema:accessibilitySummary "Interfaz web del catálogo razonado digital QUINSAC mostrando la ficha técnica de la pintura de Raymond Monvoisin, visor de alta resolución, árbol de procedencia y transcripción de firmas." ;
     dc:description "Plataforma digital interactiva y catálogo razonado que sistematizó el acervo de Raymond Monvoisin en el continente (más de 460 obras)." .
 
-jc:DIG_0006 a crm:E73_Information_Object ;
+jc:DIG_0006 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Monvoisin: huellas territoriales de un artista" ;
+    schema:url <https://www.bibliotecanacionaldigital.gob.cl/visor/BND:666450> ;
+    rdfs:seeAlso <https://www.bibliotecanacionaldigital.gob.cl> ;
+    schema:accessibilitySummary "Mapa interactivo en ArcGIS StoryMaps que traza los flujos biográficos y territoriales de Raymond Monvoisin por Francia, Argentina, Chile y Perú con capas históricas superpuestas." ;
     dc:description "Cápsula desarrollada en ArcGIS StoryMaps junto al CNCR y la Biblioteca Nacional que geolocaliza el recorrido del artista." .
 
-jc:DIG_0008 a crm:E73_Information_Object ;
+jc:DIG_0008 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Plataforma virtual Salón de Estudiantes" ;
+    schema:url <http://www.salonestudiantes.cl> ;
+    rdfs:seeAlso <http://www.salonestudiantes.cl> ;
+    schema:accessibilitySummary "Página de inicio del archivo digital Salón de Estudiantes 2013 con buscador facetado bajo norma ISAD(G), catálogo histórico descargable y galería de obras emergentes." ;
     dc:description "Plataforma virtual para la puesta en valor de la tradición del Salón, albergando la historia y difundiendo el arte emergente." .
 
-jc:DIG_0009 a crm:E73_Information_Object ;
+jc:DIG_0009 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Callejera Madrid" ;
+    schema:url <https://callejera-madrid.vercel.app> ;
+    rdfs:seeAlso <https://callejera-madrid.vercel.app> ;
+    schema:accessibilitySummary "Laboratorio de datos y mapa web interactivo Callejera Madrid visualizando la asimetría de género en el nomenclátor urbano mediante coropletas, grafos RDF y estadísticas decoloniales." ;
     dc:description "Grafo de Conocimiento y plataforma LOD bajo estándar CIDOC-CRM ISO 21127 y RDF/Turtle para auditar asimetrías de género (66.745 tripletas, enlaces Wikidata)." .
 
-jc:DIG_0010 a crm:E73_Information_Object ;
+jc:DIG_0010 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Arquitectura Art Déco en Santiago centro" ;
+    schema:url <https://artdeco-santiago.cl> ;
+    rdfs:seeAlso <https://artdeco-santiago.cl> ;
+    schema:accessibilitySummary "Plataforma web semántica del proyecto FONDART Arquitectura Art Déco en Santiago Centro con catálogo de 44 edificios patrimoniales y accesibilidad WCAG 2.1 AA." ;
     dc:description "Catálogo digital y puesta en valor de 44 edificios patrimoniales con Omeka S y capas de accesibilidad universal WCAG 2.1 AA." .
 
-jc:DIG_0011 a crm:E73_Information_Object ;
+jc:DIG_0011 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Mármoles y Bronces entre el Mediterráneo y los Andes" ;
+    schema:url <https://marmoles-y-bronces.vercel.app> ;
+    rdfs:seeAlso <https://marmoles-y-bronces.vercel.app> ;
+    schema:accessibilitySummary "Plataforma web analítica del proyecto FONDECYT Mármoles y Bronces con base de datos relacional de esculturas, visualización de rutas de importación transatlánticas y fichas biográficas de agentes." ;
     dc:description "Infraestructura semántica y base de datos relacional que registra 18.845 agentes y 21.727 viajes de artesanos italianos a América Latina (1882-1920)." .
 
-jc:DIG_0012 a crm:E73_Information_Object ;
+jc:DIG_0012 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Archivo de Podcast: Humanidades Digitales & Patrimonio" ;
     dc:description "Colección de podcasts y conversaciones sobre metodologías en humanidades digitales, catalogación patrimonial y descolonización de datos" .
 
-jc:DIG_0013 a crm:E73_Information_Object ;
+jc:DIG_0013 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Participaciones en Programas de Radio" ;
     dc:description "Intervenciones en programas de radio sobre memoria, patrimonio cultural y tecnología en museos" .
 
-jc:DIG_0014 a crm:E73_Information_Object ;
+jc:DIG_0014 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Transmisiones en Vivo: Conversaciones sobre Curaduría Digital" ;
     dc:description "Sesiones en vivo en plataformas sociales abordando temas de curatoría digital, gestión de colecciones y estudios poscoloniales" .
 
-jc:DIG_0015 a crm:E73_Information_Object ;
+jc:DIG_0015 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Archivo de Conferencias y Webinars" ;
     dc:description "Grabaciones de conferencias, seminarios y webinars sobre CIDOC-CRM, LOD y arquitectura de datos culturales" .
 
-jc:DIG_0016 a crm:E73_Information_Object ;
+jc:DIG_0016 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América" ;
+    schema:url <https://quinsac.mnba.gob.cl/> ;
     dc:description "Plataforma de consulta y gestión del catálogo razonado del proyecto transnacional Monvoisin en América (dato de año presente en la fila original: 2017; etiquetas originales sin columna propia: Proyecto Monvoisin en América | Investigación histórico-artística transnacional)." .
 
 jc:ORG_0002 crm:P87_is_identified_by jc:LOC_0001 .

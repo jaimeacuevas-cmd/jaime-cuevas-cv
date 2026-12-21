@@ -367,7 +367,18 @@ class DataTransformer:
 
             node.update({
                 'label': row.get('nombre_proyecto', '').strip(),
-                'url': normalize_url(row.get('institucion_o_url')),
+                # Regresión: usaba institucion_o_url (nombre de institución
+                # en texto libre, casi siempre vacío), nunca url_plataforma_web
+                # (la URL pública real del proyecto) -- 'url' llegaba casi
+                # siempre None, y el botón "visitar" de la ficha nunca
+                # aparecía para Patrimonio Digital en el sitio publicado.
+                'url': normalize_url(row.get('url_plataforma_web')),
+                # CRMdig (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 4): locator del
+                # D1 Digital Object en sí (repositorio de código o endpoint
+                # SPARQL), distinto de la web pública del proyecto ('url'
+                # arriba) -- antes nunca se leía de actividades_portafolio.
+                'repo_url': normalize_url(row.get('repo_o_sparql_url')),
+                'accessibility_text': row.get('texto_alternativo_wcag', '').strip() or None,
                 'category': row.get('tipo_proyecto', '').strip() or None,
                 'description': row.get('descripcion', '').strip() or None,
                 '_sheet_name': 'Portafolio_Digital_Web',
