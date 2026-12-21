@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.8.0] - 2026-12-21
+
+### Added
+- **CRMgeo para `Location`/`lugares`** (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 3), verificado contra la ficha sellada de CRMgeo v2.0.1 (`bibliografia_central/fichas_base/132e0b7ed904_CRMgeo_v2_0_1.md`), no solo mencionado de forma genérica: cada `Location` con coordenadas se exporta ahora también como `crmgeo:SP6_Declarative_Place` y `geo:Point` (cita `CB_132e0b7e_a4458691`), enlazada a una única instancia compartida `jc:SRS_EPSG_4326 a crmgeo:SP4_Spatial_Coordinate_Reference_System` vía `crmgeo:Q9_place_is_expressed_in_terms_of`. El `Location` que no tiene coordenadas (1/65, `LOC_0058`) no gana ningún triple CRMgeo. Deliberadamente fuera de alcance: no se modela la distinción CRMgeo entre lugar fenoménico (`SP2`) y lugar declarativo (`SP6`) como dos nodos separados — el dataset solo trae un único par lat/long por lugar, sin un segundo registro independiente que justifique separarlos; `cartografia.geojson` no se tocó, la formalización se hizo en el TTL.
+- `scripts/etl/output_generator.py::_spatial_reference_system_to_turtle` (nuevo método) y `tests/test_pipeline.py::test_ttl_formaliza_crmgeo_para_lugares_con_coordenadas` (regresión: cada `Location` con coordenadas tiene los triples CRMgeo esperados, ninguno sin coordenadas los tiene).
+
+---
+
 ## [1.7.0] - 2026-12-21
 
 A partir de la evaluación propuesta en `[1.6.0]`, se empieza a implementar: UNE-ISO 25964-1 para el tesauro y SHACL para el TTL exportado (`BIBLIOGRAFIA_FUNDAMENTOS.md §3`, ítems 2 y 5). Se añade además un ítem nuevo a la propuesta (auditoría detallada del cruce CIDOC-CRM) y se documentan dos bugs preexistentes, no pedidos, hallados como efecto colateral de validar el TTL por primera vez con una librería RDF real.

@@ -127,19 +127,30 @@ por qué (no solo qué).
    sí, y poblarla sin esa evidencia violaría "nunca adivinado"; es trabajo
    editorial de Jaime (criterio de historiador del arte), no de esta migración.
 
-3. **CRMgeo (formalización, no solo mención) para `lugares`/`cartografia.geojson`**.
-   *Por qué*: el proyecto ya declara coordenadas (`lugares.latitud`/`longitud`) y
-   un GeoJSON aparte sin vínculo ontológico declarado entre ambos; CRMgeo da clases
-   concretas (`wgs84:Point` como subclase de `SP6 Declarative Place`, `SP4 Spatial
-   Coordinate Reference System` para el sistema de referencia) que hoy no existen
-   ni como metadato formal (`cartografia.geojson` solo anota `"projection":
-   "WGS84"` en texto, sin una clase que lo represente). *Qué integrar*: al exportar
-   el TTL, declarar cada `lugares` como `crmgeo:SP6_Declarative_Place` con una
-   geometría `wgs84:Point`, y una única instancia de `SP4_Spatial_Coordinate_
-   Reference_System` con el EPSG correspondiente (4326 para WGS84), referenciada
-   por todos los puntos — no requiere cambiar `db/schema.sql` (las columnas
-   `latitud`/`longitud` ya existen), solo el paso de exportación a TTL. *Costo*:
-   medio — toca `scripts/etl/output_generator.py` más que el esquema.
+3. ~~**CRMgeo (formalización, no solo mención) para `lugares`/`cartografia.geojson`**~~
+   **Hecho (`CHANGELOG.md [1.8.0]`)**: verificado contra la ficha sellada de CRMgeo
+   v2.0.1 (`bibliografia_central/fichas_base/132e0b7ed904_CRMgeo_v2_0_1.md`), no
+   solo contra la mención genérica anterior. Cada `Location` con coordenadas se
+   exporta ahora también como `crmgeo:SP6_Declarative_Place` y `geo:Point` (cita
+   `CB_132e0b7e_a4458691`: "Making wgs84:Point...a subclass of SP6 Declarative
+   Place allows the use of the wgs84 properties 'lat' and 'long'"), enlazada a una
+   única instancia compartida de `crmgeo:SP4_Spatial_Coordinate_Reference_System`
+   (WGS84/EPSG:4326) vía `crmgeo:Q9_place_is_expressed_in_terms_of` (propiedad
+   extraída del documento primario, no verificada palabra por palabra por Jaime
+   como las 10 citas selladas de la ficha, pero coherente con ellas: su *scope
+   note* — "defines the coordinate reference system in terms of which a Space
+   Primitive is formulated" — y dominio/rango SP6→SP4 encajan exactamente con el
+   caso de uso). **Alcance deliberado, no implementado**: no se modela la
+   distinción CRMgeo entre lugar fenoménico (`SP2_Phenomenal_Place`) y lugar
+   declarativo (`SP6_Declarative_Place`) como dos nodos separados — el dataset
+   solo trae un único par lat/long por lugar, sin un segundo registro
+   independiente del "lugar real" que ese punto aproxime, así que separarlos
+   inventaría una estructura que ningún dato respalda; tampoco se declara un
+   `E94_Space_Primitive` propio por punto, porque el punto WGS84 ya cumple ese
+   rol según la misma cita. Un `Location` sin coordenadas (1/65, `LOC_0058`) no
+   gana ningún triple CRMgeo — no hay geometría real que formalizar.
+   `cartografia.geojson` no se tocó (sigue como está; la formalización se hizo
+   en el TTL, que es donde CIDOC-CRM aplica).
 
 4. **CRMdig para `actividades_portafolio`/`Portafolio_Digital_Web`** (candidato
    nuevo, no mencionado en ninguna versión anterior de este documento). *Por qué*:
@@ -209,12 +220,12 @@ por qué (no solo qué).
     como alternativa de respaldo, no como recomendación activa.
 
 **Nota de alcance**: esta lista es una evaluación y propuesta, no una
-implementación completa. Los ítems 2 (UNE-ISO 25964-1) y 5 (SHACL) ya se
-implementaron, parcial y totalmente respectivamente (ver arriba); el resto
-(3, 4, 6, 7, 8, 9, 10) no se ha tocado en el esquema (`db/schema.sql`) ni en el
-pipeline todavía — se documentan aquí priorizados, con el razonamiento de por
-qué cada uno importa y qué tocaría concretamente, para decidir con el usuario
-cuál abordar a continuación.
+implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo) y 5 (SHACL)
+ya se implementaron, parcial, total y totalmente respectivamente (ver arriba);
+el resto (4, 6, 7, 8, 9, 10) no se ha tocado en el esquema (`db/schema.sql`) ni
+en el pipeline todavía — se documentan aquí priorizados, con el razonamiento de
+por qué cada uno importa y qué tocaría concretamente, para decidir con el
+usuario cuál abordar a continuación.
 
 ## 4. Procedencia de esta revisión
 

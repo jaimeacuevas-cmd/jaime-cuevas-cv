@@ -24,6 +24,7 @@ class OutputGenerator:
 
     RDF_PREFIXES = {
         'crm': 'http://www.cidoc-crm.org/cidoc-crm/',
+        'crmgeo': 'http://www.cidoc-crm.org/extensions/crmgeo/',
         'schema': 'https://schema.org/',
         'dc': 'http://purl.org/dc/elements/1.1/',
         'bibo': 'http://purl.org/ontology/bibo/',
@@ -33,6 +34,11 @@ class OutputGenerator:
         'xsd': 'http://www.w3.org/2001/XMLSchema#',
         'jc': 'https://jaimecuevas.com/resource/',
     }
+
+    # Identificador local de la única instancia de
+    # crmgeo:SP4_Spatial_Coordinate_Reference_System que comparten todos los
+    # puntos del grafo (todas las coordenadas del dataset son WGS84/EPSG:4326).
+    SRS_WGS84_ID = 'SRS_EPSG_4326'
 
     CIDOC_ENTITY_CLASSES = {
         'Agent': 'crm:E21_Person',
@@ -277,6 +283,7 @@ class OutputGenerator:
         ttl_lines.append('# Source: data/csv/*.csv (via db/jaime_cuevas.db)')
         ttl_lines.append('')
         ttl_lines.append('@prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .')
+        ttl_lines.append('@prefix crmgeo: <http://www.cidoc-crm.org/extensions/crmgeo/> .')
         ttl_lines.append('@prefix schema: <https://schema.org/> .')
         ttl_lines.append('@prefix dc:     <http://purl.org/dc/elements/1.1/> .')
         ttl_lines.append('@prefix bibo:   <http://purl.org/ontology/bibo/> .')
@@ -291,6 +298,12 @@ class OutputGenerator:
         # UNE-ISO 25964-1: esquemas de clasificación (facetas) del tesauro,
         # declarados una sola vez antes de los conceptos que los referencian.
         ttl_lines.extend(self._faceta_schemes_to_turtle(nodes))
+
+        # CRMgeo (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 3): única instancia de
+        # SP4_Spatial_Coordinate_Reference_System compartida por todos los
+        # puntos, declarada una sola vez antes de las entidades que la
+        # referencian (crmgeo:Q9_place_is_expressed_in_terms_of).
+        ttl_lines.extend(self._spatial_reference_system_to_turtle(nodes))
 
         # Entities
         for node in nodes:
@@ -317,7 +330,16 @@ class OutputGenerator:
 
         # Type declaration
         cidoc_class = self.CIDOC_ENTITY_CLASSES.get(entity_type, 'rdf:Resource')
-        lines.append(f"{jc_uri} a {cidoc_class} ;")
+        types = [cidoc_class]
+        if entity_type == 'Location' and node.get('coordinates'):
+            # CRMgeo (ficha sellada CRMgeo v2.0.1, cita CB_132e0b7e_a4458691):
+            # "Making wgs84:Point...a subclass of SP6 Declarative Place allows
+            # the use of the wgs84 properties 'lat' and 'long'" -- el lugar,
+            # cuando tiene coordenadas, es también un lugar declarativo
+            # realizado como un punto WGS84.
+            types.append('crmgeo:SP6_Declarative_Place')
+            types.append('geo:Point')
+        lines.append(f"{jc_uri} a {', '.join(types)} ;")
 
         # Label
         label = node.get('label', '')
@@ -386,6 +408,11 @@ class OutputGenerator:
         if coords and len(coords) == 2:
             lines.append(f'    geo:long {coords[0]} ;')
             lines.append(f'    geo:lat {coords[1]} ;')
+            # CRMgeo (ficha sellada CRMgeo v2.0.1, crmgeo:Q9_place_is_
+            # expressed_in_terms_of, SP6 -> SP4): el punto se expresa en
+            # términos del único sistema de referencia WGS84 declarado una
+            # vez (ver _spatial_reference_system_to_turtle).
+            lines.append(f'    crmgeo:Q9_place_is_expressed_in_terms_of jc:{self.SRS_WGS84_ID} ;')
 
         if node.get('city'):
             lines.append(f'    schema:areaServed "{node["city"]}" ;')
@@ -451,6 +478,36 @@ class OutputGenerator:
             lines.append(f'    skos:prefLabel "{self._escape_turtle_string(label)}" .')
             lines.append('')
         return lines
+
+    def _spatial_reference_system_to_turtle(self, nodes: List[Dict]) -> List[str]:
+        """CRMgeo: declara la única instancia de
+        crmgeo:SP4_Spatial_Coordinate_Reference_System (WGS84/EPSG:4326) que
+        comparten todos los `Location` con coordenadas, solo si al menos uno
+        las tiene -- ver ficha sellada CRMgeo v2.0.1, cita CB_132e0b7e_9fd8caf0
+        ("If there is a standardised identifier system available, such as
+        EPSG codes, it should be used.").
+
+        Alcance deliberado: no se modela la distinción CRMgeo entre lugar
+        fenoménico (SP2) y lugar declarativo (SP6) -- el dataset solo trae un
+        único par lat/long por lugar, sin un segundo registro independiente
+        del lugar "real" que ese punto aproxime, así que separar ambos
+        inventaría una estructura que ningún dato respalda. Tampoco se
+        declara un E94_Space_Primitive propio por punto (crmgeo:Q10_place_is_
+        defined_by / crm:P168_place_is_defined_by): el propio punto WGS84 ya
+        cumple ese rol, por la cita CB_132e0b7e_a4458691 citada en
+        _node_to_turtle."""
+        tiene_coordenadas = any(
+            n.get('type') == 'Location' and n.get('coordinates') for n in nodes
+        )
+        if not tiene_coordenadas:
+            return []
+
+        return [
+            f"jc:{self.SRS_WGS84_ID} a crmgeo:SP4_Spatial_Coordinate_Reference_System ;",
+            '    rdfs:label "WGS 84 (EPSG:4326)" ;',
+            '    dc:identifier "EPSG:4326" .',
+            '',
+        ]
 
     def _link_to_turtle(self, link: Dict) -> List[str]:
         """Convert single link to Turtle triple."""

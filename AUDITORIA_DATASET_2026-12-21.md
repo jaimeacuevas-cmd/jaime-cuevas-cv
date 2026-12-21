@@ -176,6 +176,20 @@ Al tocar el cruce CIDOC-CRM de `MODELO_ENTIDAD_RELACION.md §3` para documentar 
 
 → **Tratamiento**: ver `CHANGELOG.md [1.7.0]`.
 
+## 13. CRMgeo para `Location`/`lugares` (21/12/2026)
+
+Siguiendo con la propuesta de `BIBLIOGRAFIA_FUNDAMENTOS.md §3`, se implementó el ítem 3 (CRMgeo), verificándolo contra la ficha sellada `bibliografia_central/fichas_base/132e0b7ed904_CRMgeo_v2_0_1.md` (10 citas literales cotejadas por Jaime Cuevas) en vez de depender de una mención genérica del estándar.
+
+La ficha confirma (`CB_132e0b7e_a4458691`): "Making wgs84:Point (from the Basic Geo Vocabulary, WGS84 lat/long) a subclass of SP6 Declarative Place allows the use of the wgs84 properties 'lat' and 'long'." Esto permite tratar cada `Location` que ya trae coordenadas como un `crmgeo:SP6_Declarative_Place` realizado directamente como `geo:Point` (el mismo vocabulario Basic Geo WGS84 que el proyecto ya usaba para `geo:lat`/`geo:long`), sin crear un nodo de geometría aparte.
+
+Para el sistema de referencia, la ficha también confirma (`CB_132e0b7e_9fd8caf0`): "SP4 Spatial Coordinate Reference Systems have a validity for a certain spatial extent... If there is a standardised identifier system available, such as EPSG codes, it should be used." Se declaró una única instancia `jc:SRS_EPSG_4326 a crmgeo:SP4_Spatial_Coordinate_Reference_System`, compartida por todos los puntos del grafo (todas las coordenadas del dataset son WGS84/EPSG:4326). El enlace de cada punto a esta instancia usa `crmgeo:Q9_place_is_expressed_in_terms_of` (dominio SP6, rango SP4) — esta propiedad concreta **no es una de las 10 citas literales selladas** de la ficha, sino que se tomó de `coleccion_maturana/modelo/crm/crmgeo_2_0_1_propiedades.csv`, una extracción mecánica y completa del documento primario hecha por un proyecto hermano del mismo ecosistema bibliográfico (nivel de confianza distinto, más alto que "conocimiento general" pero menor que una cita cotejada palabra por palabra por Jaime); su *scope note* ("This property defines the coordinate reference system in terms of which a Space Primitive is formulated") y su dominio/rango (`SP6 → SP4`) encajan exactamente con el caso de uso y son coherentes con las 10 citas verificadas, así que se usó con esa salvedad declarada explícitamente, no como si fuera un hecho ya cotejado.
+
+Medido contra los datos reales: 65 filas en `lugares`, 64/65 con coordenadas (`LOC_0058`, "Colección Privada Nancagua", es la única sin coordenadas — mantiene solo `crm:E53_Place`, sin ningún triple CRMgeo, porque no hay geometría real que formalizar).
+
+**Alcance deliberadamente dejado fuera** (documentado, no implementado): CRMgeo distingue formalmente entre lugar fenoménico (`SP2_Phenomenal_Place`, el lugar real que existe independientemente de cómo se mida) y lugar declarativo (`SP6_Declarative_Place`, la aproximación humana a ese lugar mediante una medición concreta), enlazados por `crmgeo:Q11_approximates_place`. El dataset no trae esa distinción: solo hay un par lat/long por fila de `lugares`, sin un segundo registro independiente del "lugar real" que ese punto aproxime — modelar ambos como nodos separados inventaría una estructura que ningún dato respalda, violando el mismo criterio de "nunca adivinado" aplicado antes a `tesauro_conceptos_relaciones` (`§12.1`). Tampoco se declaró un `crm:E94_Space_Primitive` independiente por punto (la cadena completa sería `SP6 --P168/Q10--> E94`): el propio punto WGS84 ya cumple ese rol según la cita `CB_132e0b7e_a4458691` citada arriba, así que un nodo E94 aparte sería redundante sin aportar información nueva. `data/cartografia.geojson` no se tocó — CRMgeo es un vocabulario CIDOC-CRM, y la formalización corresponde al TTL, no al GeoJSON (que sigue siendo un formato de consumo para Leaflet, no una fuente de verdad semántica).
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.8.0]`. Prueba de regresión nueva: `tests/test_pipeline.py::test_ttl_formaliza_crmgeo_para_lugares_con_coordenadas`.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

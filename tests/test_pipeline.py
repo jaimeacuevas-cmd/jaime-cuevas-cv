@@ -192,6 +192,40 @@ def test_ttl_exportado_es_turtle_valido_y_sin_nombre_libre_como_nodo(grafo_compl
     assert "@prefix dcat:" in ttl
 
 
+def test_ttl_formaliza_crmgeo_para_lugares_con_coordenadas(grafo_completo):
+    """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 3 (CRMgeo): todo `Location` con
+    coordenadas debe exportarse también como crmgeo:SP6_Declarative_Place y
+    geo:Point (ficha sellada CRMgeo v2.0.1, cita CB_132e0b7e_a4458691), y
+    enlazarse a la única instancia compartida de
+    crmgeo:SP4_Spatial_Coordinate_Reference_System vía
+    crmgeo:Q9_place_is_expressed_in_terms_of. Un `Location` sin coordenadas
+    (p. ej. LOC_0058) no debe ganar ninguno de estos triples -- no hay
+    geometría real que formalizar."""
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+    con_coords = [n["id"] for n in nodes.values() if n.get("type") == "Location" and n.get("coordinates")]
+    sin_coords = [n["id"] for n in nodes.values() if n.get("type") == "Location" and not n.get("coordinates")]
+    assert con_coords, "no hay ningún Location con coordenadas para probar esto"
+    assert sin_coords, "no hay ningún Location sin coordenadas para probar la exclusión"
+
+    assert "jc:SRS_EPSG_4326 a crmgeo:SP4_Spatial_Coordinate_Reference_System ;" in ttl
+
+    for loc_id in con_coords:
+        assert f"jc:{loc_id} a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;" in ttl
+        bloque = ttl[ttl.index(f"jc:{loc_id} a"):]
+        bloque = bloque[:bloque.index("\n\n")]
+        assert "crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326" in bloque
+
+    for loc_id in sin_coords:
+        bloque = ttl[ttl.index(f"jc:{loc_id} a"):]
+        bloque = bloque[:bloque.index("\n\n")]
+        assert "crmgeo:" not in bloque, f"{loc_id} no tiene coordenadas, no debería tener triples CRMgeo"
+
+
 def test_ttl_exportado_conforma_con_shacl_shapes(grafo_completo):
     """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5 (SHACL para el TTL): el TTL
     exportado debe satisfacer data/shapes.ttl (jcs:EntidadConLabelShape,

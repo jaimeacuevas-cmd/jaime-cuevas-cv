@@ -2,6 +2,7 @@
 # Source: data/csv/*.csv (via db/jaime_cuevas.db)
 
 @prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix crmgeo: <http://www.cidoc-crm.org/extensions/crmgeo/> .
 @prefix schema: <https://schema.org/> .
 @prefix dc:     <http://purl.org/dc/elements/1.1/> .
 @prefix bibo:   <http://purl.org/ontology/bibo/> .
@@ -74,6 +75,10 @@ jc:FAC_0020 a skos:ConceptScheme ;
 
 jc:FAC_0021 a skos:ConceptScheme ;
     skos:prefLabel "Teoría Crítica e Interdisciplina" .
+
+jc:SRS_EPSG_4326 a crmgeo:SP4_Spatial_Coordinate_Reference_System ;
+    rdfs:label "WGS 84 (EPSG:4326)" ;
+    dc:identifier "EPSG:4326" .
 
 jc:PER_0001 a crm:E21_Person ;
     rdfs:label "Jaime Arnaldo Cuevas Pérez" ;
@@ -417,391 +422,448 @@ jc:ORG_0043 a crm:E74_Group ;
 jc:ORG_0044 a crm:E74_Group ;
     rdfs:label "Instituto de Seguridad Laboral" .
 
-jc:LOC_0001 a crm:E53_Place ;
+jc:LOC_0001 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo Nacional de Bellas Artes (MNBA)" ;
     geo:long -70.64354723358485 ;
     geo:lat -33.43515306708146 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q775376> .
 
-jc:LOC_0002 a crm:E53_Place ;
+jc:LOC_0002 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de Arte Contemporáneo (MAC Quinta Normal)" ;
     geo:long -70.68037428569774 ;
     geo:lat -33.44198933167025 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0003 a crm:E53_Place ;
+jc:LOC_0003 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Casa Central Universidad de Chile / Archivo Andrés Bello" ;
     geo:long -70.65069471823976 ;
     geo:lat -33.44432093080183 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0004 a crm:E53_Place ;
+jc:LOC_0004 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Universidad Adolfo Ibáñez (Campus Peñalolén)" ;
     geo:long -70.5516 ;
     geo:lat -33.4975 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1465225> .
 
-jc:LOC_0005 a crm:E53_Place ;
+jc:LOC_0005 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "FIMA - Facultad de Información y Medios Audiovisuales (Universitat de Barcelona)" ;
     geo:long 2.139053349698989 ;
     geo:lat 41.38154687801553 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Barcelona" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q219615> .
 
-jc:LOC_0006 a crm:E53_Place ;
+jc:LOC_0006 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Centro Nacional de Conservación y Restauración (CNCR)" ;
     geo:long -70.6475 ;
     geo:lat -33.4216 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5761404> .
 
-jc:LOC_0007 a crm:E53_Place ;
+jc:LOC_0007 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Ministerio de las Culturas, las Artes y el Patrimonio (MINCAP / FONDART)" ;
     geo:long -70.6538 ;
     geo:lat -33.4428 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q50682283> .
 
-jc:LOC_0008 a crm:E53_Place ;
+jc:LOC_0008 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Universidad Alberto Hurtado (UAH)" ;
     geo:long -70.6615 ;
     geo:lat -33.4445 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q7894229> .
 
-jc:LOC_0009 a crm:E53_Place ;
+jc:LOC_0009 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "IDEA - Universidad de Santiago de Chile (USACH)" ;
     geo:long -70.6789 ;
     geo:lat -33.4468 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1138767> .
 
-jc:LOC_0010 a crm:E53_Place ;
+jc:LOC_0010 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de Arte Popular Americano Tomás Lago (GAM / MAPA)" ;
     geo:long -70.6394 ;
     geo:lat -33.4392 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6034177> .
 
-jc:LOC_0011 a crm:E53_Place ;
+jc:LOC_0011 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de la Solidaridad Salvador Allende (MSSA)" ;
     geo:long -70.6667 ;
     geo:lat -33.4503 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6034346> .
 
-jc:LOC_0012 a crm:E53_Place ;
+jc:LOC_0012 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "MICIU / Ministerio de Cultura (Madrid)" ;
     geo:long -3.7038 ;
     geo:lat 40.4168 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Madrid" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q54865181> .
 
-jc:LOC_0013 a crm:E53_Place ;
+jc:LOC_0013 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Harvard University (Cambridge)" ;
     geo:long -71.1167 ;
     geo:lat 42.377 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Cambridge, MA" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q13371> .
 
-jc:LOC_0014 a crm:E53_Place ;
+jc:LOC_0014 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Fundación TyPA / CAIA UBA (Buenos Aires)" ;
     geo:long -58.44653347584588 ;
     geo:lat -34.62815117682938 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Buenos Aires" .
 
-jc:LOC_0015 a crm:E53_Place ;
+jc:LOC_0015 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de Arte de Lima (MALI)" ;
     geo:long -77.0369 ;
     geo:lat -12.0601 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Lima" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6940540> .
 
-jc:LOC_0016 a crm:E53_Place ;
+jc:LOC_0016 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Pinacoteca do Estado de São Paulo" ;
     geo:long -46.63368673405564 ;
     geo:lat -23.53422346887216 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "São Paulo" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1464673> .
 
-jc:LOC_0017 a crm:E53_Place ;
+jc:LOC_0017 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo Provincial de Bellas Artes Franklin Rawson" ;
     geo:long -68.5364 ;
     geo:lat -31.5375 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "San Juan" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q16609935> .
 
-jc:LOC_0018 a crm:E53_Place ;
+jc:LOC_0018 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "IIPC-TAREA, Universidad Nacional de San Martín (UNSAM)" ;
     geo:long -58.5286 ;
     geo:lat -34.5796 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Buenos Aires" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1486> .
 
-jc:LOC_0019 a crm:E53_Place ;
+jc:LOC_0019 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "LOM Ediciones (Barrio Concha y Toro)" ;
     geo:long -70.665 ;
     geo:lat -33.445 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5961605> .
 
-jc:LOC_0020 a crm:E53_Place ;
+jc:LOC_0020 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Centro Cultural de España en Guatemala" ;
     geo:long -90.51453891900114 ;
     geo:lat 14.63829337820492 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Ciudad de Guatemala" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5761159> .
 
-jc:LOC_0021 a crm:E53_Place ;
+jc:LOC_0021 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Centro Cultural Matucana 100 (M100)" ;
     geo:long -70.682 ;
     geo:lat -33.4445 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5763160> .
 
-jc:LOC_0022 a crm:E53_Place ;
+jc:LOC_0022 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Sala de Arte CCU (Vitacura)" ;
     geo:long -70.6 ;
     geo:lat -33.415 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0023 a crm:E53_Place ;
+jc:LOC_0023 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de la Memoria y los Derechos Humanos (MMDH)" ;
     geo:long -70.67955889415381 ;
     geo:lat -33.43993915856012 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q2006767> .
 
-jc:LOC_0024 a crm:E53_Place ;
+jc:LOC_0024 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo de Arte y Artesanía de Linares" ;
     geo:long -71.59618571625025 ;
     geo:lat -35.84964236458835 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Linares" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6033842> .
 
-jc:LOC_0025 a crm:E53_Place ;
+jc:LOC_0025 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Pinacoteca Universidad de Concepción (Casa del Arte)" ;
     geo:long -73.0394315045538 ;
     geo:lat -36.82713507857586 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Concepción" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5047879> .
 
-jc:LOC_0026 a crm:E53_Place ;
+jc:LOC_0026 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Catedral Metropolitana de la Santísima Concepción" ;
     geo:long -73.0503 ;
     geo:lat -36.8261 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Concepción" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1050516> .
 
-jc:LOC_0027 a crm:E53_Place ;
+jc:LOC_0027 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Victoria (La Araucanía)" ;
     geo:long -72.3323 ;
     geo:lat -38.2305 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Victoria" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q201016> .
 
-jc:LOC_0028 a crm:E53_Place ;
+jc:LOC_0028 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Palacio Cousiño (Santiago Centro)" ;
     geo:long -70.6569 ;
     geo:lat -33.4522 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q7126294> .
 
-jc:LOC_0029 a crm:E53_Place ;
+jc:LOC_0029 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo del Carmen de Maipú" ;
     geo:long -70.7575 ;
     geo:lat -33.51 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Maipú" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6034388> .
 
-jc:LOC_0030 a crm:E53_Place ;
+jc:LOC_0030 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Vitacura" ;
     geo:long -70.6 ;
     geo:lat -33.38 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0031 a crm:E53_Place ;
+jc:LOC_0031 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Calera de Tango" ;
     geo:long -70.7833 ;
     geo:lat -33.6333 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Calera de Tango" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q3691> .
 
-jc:LOC_0032 a crm:E53_Place ;
+jc:LOC_0032 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Recoleta" ;
     geo:long -70.6333 ;
     geo:lat -33.4 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q56125> .
 
-jc:LOC_0033 a crm:E53_Place ;
+jc:LOC_0033 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Huechuraba" ;
     geo:long -70.65 ;
     geo:lat -33.3667 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q14424> .
 
-jc:LOC_0034 a crm:E53_Place ;
+jc:LOC_0034 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Providencia" ;
     geo:long -70.6167 ;
     geo:lat -33.4333 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q51594> .
 
-jc:LOC_0035 a crm:E53_Place ;
+jc:LOC_0035 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Las Condes" ;
     geo:long -70.5833 ;
     geo:lat -33.4167 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q14484> .
 
-jc:LOC_0036 a crm:E53_Place ;
+jc:LOC_0036 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Padre Hurtado" ;
     geo:long -70.8167 ;
     geo:lat -33.5667 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Padre Hurtado" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q51079> .
 
-jc:LOC_0037 a crm:E53_Place ;
+jc:LOC_0037 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Graneros" ;
     geo:long -70.7333 ;
     geo:lat -34.0667 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Graneros" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q13063> .
 
-jc:LOC_0038 a crm:E53_Place ;
+jc:LOC_0038 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Colección Privada Nancagua" ;
     geo:long -71.2 ;
     geo:lat -34.6667 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Nancagua" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q51048> .
 
-jc:LOC_0039 a crm:E53_Place ;
+jc:LOC_0039 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo Nacional de San Carlos (Ciudad de México)" ;
     geo:long -99.1332 ;
     geo:lat 19.4326 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Ciudad de México" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6940509> .
 
-jc:LOC_0040 a crm:E53_Place ;
+jc:LOC_0040 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Universidade Federal de São Paulo (UNIFESP)" ;
     geo:long -46.6333 ;
     geo:lat -23.5505 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "São Paulo" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q1142270> .
 
-jc:LOC_0041 a crm:E53_Place ;
+jc:LOC_0041 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Universidad Nacional de Mar del Plata (UNMDP)" ;
     geo:long -57.5426 ;
     geo:lat -38.0055 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Mar del Plata" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q3551676> .
 
-jc:LOC_0042 a crm:E53_Place ;
+jc:LOC_0042 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Campus Oriente UC" ;
     geo:long -70.5935286335842 ;
     geo:lat -33.44584429023698 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q287900> .
 
-jc:LOC_0043 a crm:E53_Place ;
+jc:LOC_0043 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Universidad Andrés Bello (UNAB Bellavista / República)" ;
     geo:long -70.6506 ;
     geo:lat -33.4372 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q7894220> .
 
-jc:LOC_0044 a crm:E53_Place ;
+jc:LOC_0044 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "CENFOTO UDP (Barrio Universitario)" ;
     geo:long -70.65 ;
     geo:lat -33.45 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q50682284> .
 
-jc:LOC_0045 a crm:E53_Place ;
+jc:LOC_0045 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Instituto Mexicano de Curaduría y Restauración (IMCR)" ;
     geo:long -99.1332 ;
     geo:lat 19.4326 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Ciudad de México" .
 
-jc:LOC_0046 a crm:E53_Place ;
+jc:LOC_0046 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "ISUCH (Instituto de Estudios Secundarios)" ;
     geo:long -70.653 ;
     geo:lat -33.439 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0047 a crm:E53_Place ;
+jc:LOC_0047 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Instituto de Seguridad Laboral (ISL)" ;
     geo:long -70.65 ;
     geo:lat -33.444 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0048 a crm:E53_Place ;
+jc:LOC_0048 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Centro de Estudios Judaicos, Universidad de Chile" ;
     geo:long -70.64569885871492 ;
     geo:lat -33.43553605588056 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0049 a crm:E53_Place ;
+jc:LOC_0049 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Biblioteca Nacional Digital / Biblioteca Nacional de Chile" ;
     geo:long -70.6439 ;
     geo:lat -33.4352 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q2478544> .
 
-jc:LOC_0050 a crm:E53_Place ;
+jc:LOC_0050 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Plaza de la Constitución (Santiago)" ;
     geo:long -70.65409015407023 ;
     geo:lat -33.4410215508963 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q7203673> .
 
-jc:LOC_0051 a crm:E53_Place ;
+jc:LOC_0051 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Artistas del Acero (Concepción)" ;
     geo:long -73.04222691804569 ;
     geo:lat -36.82410307907857 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Concepción" .
 
-jc:LOC_0052 a crm:E53_Place ;
+jc:LOC_0052 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Museo Benjamín Vicuña Mackenna" ;
     geo:long -70.6329 ;
     geo:lat -33.4385 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6033182> .
 
-jc:LOC_0053 a crm:E53_Place ;
+jc:LOC_0053 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Washington D.C. (Exilio Rodrigo Rojas De Negri)" ;
     geo:long -77.0369 ;
     geo:lat 38.9072 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Washington D.C." ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q61> .
 
-jc:LOC_0054 a crm:E53_Place ;
+jc:LOC_0054 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Roma / Florencia / Carrara (Italia - Redes Escultóricas)" ;
     geo:long 12.5673 ;
     geo:lat 41.8719 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Roma / Florencia" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q38> .
 
-jc:LOC_0055 a crm:E53_Place ;
+jc:LOC_0055 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Livingston (Guatemala - Red Prácticas de Reiteración)" ;
     geo:long -88.7514 ;
     geo:lat 15.8286 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Livingston" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q954318> .
 
-jc:LOC_0056 a crm:E53_Place ;
+jc:LOC_0056 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Galería Isabel Croxatto (Vitacura)" ;
     geo:long -70.588 ;
     geo:lat -33.398 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0057 a crm:E53_Place ;
+jc:LOC_0057 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "CECAL UdeC (Chillán)" ;
     geo:long -72.09909088922245 ;
     geo:lat -36.60655467138508 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Ñuble" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q113665601> .
 
@@ -809,47 +871,54 @@ jc:LOC_0058 a crm:E53_Place ;
     rdfs:label "Colección Privada Nancagua" ;
     schema:areaServed "Nancagua" .
 
-jc:LOC_0059 a crm:E53_Place ;
+jc:LOC_0059 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Tabacalera, Calle de Embajadores 51" ;
     geo:long -3.703136525126451 ;
     geo:lat 40.40663337469876 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Madrid" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q9256> .
 
-jc:LOC_0060 a crm:E53_Place ;
+jc:LOC_0060 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "UAI Sede Presidente Errázuriz" ;
     geo:long -70.59154788940485 ;
     geo:lat -33.42121365946592 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Chile" .
 
-jc:LOC_0061 a crm:E53_Place ;
+jc:LOC_0061 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "UAI Campus Peñalolén" ;
     geo:long -70.5182663382937 ;
     geo:lat -33.48439393710956 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Chile" .
 
-jc:LOC_0062 a crm:E53_Place ;
+jc:LOC_0062 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "UChile Campus Juan Gomez Millas" ;
     geo:long -70.59598366056628 ;
     geo:lat -33.46665877200571 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Chile" .
 
-jc:LOC_0063 a crm:E53_Place ;
+jc:LOC_0063 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Centro de Estudios Árabes \"Eugenio Chahuán\", Universidad de Chile" ;
     geo:long -70.59510712009342 ;
     geo:lat -33.46513656821872 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Santiago" .
 
-jc:LOC_0064 a crm:E53_Place ;
+jc:LOC_0064 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Instituto de Estudios Internacionales de la Universidad de Chile" ;
     geo:long -70.62813240660158 ;
     geo:lat -33.43714059270721 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Chile" .
 
-jc:LOC_0065 a crm:E53_Place ;
+jc:LOC_0065 a crm:E53_Place, crmgeo:SP6_Declarative_Place, geo:Point ;
     rdfs:label "Facultad de Filosofía y Letras, Universidad de Buenos Aires" ;
     geo:long -58.4531 ;
     geo:lat -34.6372 ;
+    crmgeo:Q9_place_is_expressed_in_terms_of jc:SRS_EPSG_4326 ;
     schema:areaServed "Buenos Aires" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q457188> ;
     dc:description "Facultad de Filosofía y Letras de la Universidad de Buenos Aires, ubicada en Puán 480" .
