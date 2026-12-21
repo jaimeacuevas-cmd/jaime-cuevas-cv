@@ -195,6 +195,31 @@ def test_wikidata_q1138865_fue_descartado_y_reemplazado(conn):
     assert verificado == ("verificado",)
 
 
+def test_qids_erroneos_de_la_segunda_ronda_quedan_descartados(conn):
+    """AUDITORIA_DATASET_2026-12-21.md §10.1: Q3329153 (museo francés, no el
+    MAC) y Q328 (English Wikipedia, no Wikimedia Argentina), más las 3
+    reutilizaciones de QIDs ya confirmados como erróneos que el primer
+    chequeo de duplicados (solo dentro de `lugares`) no había detectado."""
+    filas = conn.execute(
+        "SELECT 'organizaciones' AS tabla, id_organizacion AS id_entidad, identificador_externo, estado_verificacion "
+        "FROM organizaciones_autoridades WHERE identificador_externo IN ('Q3329153', 'Q328', 'Q232438', 'Q2931448') "
+        "UNION ALL "
+        "SELECT 'lugares', id_lugar, identificador_externo, estado_verificacion "
+        "FROM lugares_autoridades WHERE identificador_externo = 'Q3329153'"
+    ).fetchall()
+    ids_esperados = {
+        ("organizaciones", "ORG_0001", "Q3329153"),
+        ("organizaciones", "ORG_0017", "Q328"),
+        ("organizaciones", "ORG_0003", "Q232438"),
+        ("organizaciones", "ORG_0025", "Q2931448"),
+        ("lugares", "LOC_0002", "Q3329153"),
+    }
+    encontrados = {(f[0], f[1], f[2]) for f in filas}
+    assert ids_esperados <= encontrados, f"faltan filas esperadas: {ids_esperados - encontrados}"
+    for _, _, _, estado in filas:
+        assert estado == "descartado"
+
+
 def test_relaciones_grafo_lod_no_tiene_columna_ano_duplicada(conn):
     """Auditoría §2: ano/año coexistían en Relaciones_Grafo_LOD."""
     columnas = {row[1] for row in conn.execute("PRAGMA table_info(relaciones_grafo_lod)")}

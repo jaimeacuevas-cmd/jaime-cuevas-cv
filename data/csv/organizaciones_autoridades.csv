@@ -1,8 +1,8 @@
 id_organizacion,fuente_autoridad,identificador_externo,estado_verificacion,fecha_consulta_edtf,observaciones
-ORG_0001,wikidata,Q3329153,sin_verificar,,
-ORG_0002,wikidata,Q1138865,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q1138865 es 'Cranes', una banda musical (instance of Q215380), sin relación con el Museo Nacional de Bellas Artes. Descartado."
-ORG_0002,wikidata,Q775376,verificado,2026-12-21,"Reemplazo verificado en vivo contra la API de Wikidata (label: 'Museo Nacional de Bellas Artes') y cruzado con coleccion_maturana/data/3fn/organizaciones_autoridades.csv (ORG_0000001, misma institución, verificado allí el 2026-12-15)."
-ORG_0003,wikidata,Q232438,sin_verificar,,
+ORG_0001,wikidata,Q3329153,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q3329153 es 'musée Eugène-Camoreyt de Lectoure', un museo francés en Lectoure (Francia), sin relación con el Museo de Arte Contemporáneo (MAC, Santiago). Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+ORG_0002,wikidata,Q1138865,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q1138865 es 'Cranes', una banda musical (instance of Q215380), sin relación con el Museo Nacional de Bellas Artes. Descartado. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+ORG_0002,wikidata,Q775376,verificado,2026-12-21,"Reemplazo verificado en vivo contra la API de Wikidata (label: 'Museo Nacional de Bellas Artes') y cruzado con coleccion_maturana/data/3fn/organizaciones_autoridades.csv (ORG_0000001, misma institución, verificado allí el 2026-12-15). Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+ORG_0003,wikidata,Q232438,descartado,2026-12-21,"Mismo QID erróneo que LOC_0003/LOC_0048 (ver esas filas, verificado en vivo contra la API de Wikidata el 2026-12-21): Q232438 es 'unión gap' (gap junction, término de biología celular), sin relación con la Universidad de Chile. Hallado al auditar la reutilización de este QID ya confirmado como erróneo en otras tablas, no por una nueva consulta a la API. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC) -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
 ORG_0004,wikidata,Q1465225,sin_verificar,,
 ORG_0005,wikidata,Q219615,sin_verificar,,
 ORG_0006,wikidata,Q5761404,sin_verificar,,
@@ -15,7 +15,7 @@ ORG_0012,wikidata,Q6034346,sin_verificar,,
 ORG_0013,wikidata,Q3315363,sin_verificar,,
 ORG_0014,wikidata,Q54865181,sin_verificar,,
 ORG_0015,wikidata,Q13371,sin_verificar,,
-ORG_0017,wikidata,Q328,sin_verificar,,
+ORG_0017,wikidata,Q328,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q328 es 'English Wikipedia' (la edición en inglés de Wikipedia), sin relación con Wikimedia Argentina. Descartado; la búsqueda del QID de reemplazo (wbsearchentities) fue bloqueada por rate limiting de la API (HTTP 429) antes de completarse -- pendiente de revisión humana o de una sesión futura con más margen entre consultas. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC) -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
 ORG_0018,wikidata,Q6940540,sin_verificar,,
 ORG_0019,wikidata,Q1464673,sin_verificar,,
 ORG_0020,wikidata,Q16609935,sin_verificar,,
@@ -23,7 +23,7 @@ ORG_0021,wikidata,Q7894297,sin_verificar,,
 ORG_0022,wikidata,Q5961605,sin_verificar,,
 ORG_0023,wikidata,Q5761159,sin_verificar,,
 ORG_0024,wikidata,Q5763160,sin_verificar,,
-ORG_0025,wikidata,Q2931448,sin_verificar,,
+ORG_0025,wikidata,Q2931448,descartado,2026-12-21,"Mismo QID erróneo que LOC_0022/LOC_0030 (ver esas filas, verificado en vivo contra la API de Wikidata el 2026-12-21): Q2931448 es 'CHMP-FM', una estación de radio en Montreal, sin relación con la Corporación Cultural CCU. Hallado al auditar la reutilización de este QID ya confirmado como erróneo en otras tablas, no por una nueva consulta a la API. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC) -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
 ORG_0026,wikidata,Q2006767,sin_verificar,,
 ORG_0027,wikidata,Q6033842,sin_verificar,,
 ORG_0028,wikidata,Q5047879,sin_verificar,,

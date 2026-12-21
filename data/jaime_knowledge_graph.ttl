@@ -189,16 +189,14 @@ jc:PER_0043 a crm:E21_Person ;
     schema:nationality "Chilena" .
 
 jc:ORG_0001 a crm:E74_Group ;
-    rdfs:label "Museo de Arte Contemporáneo" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q3329153> .
+    rdfs:label "Museo de Arte Contemporáneo" .
 
 jc:ORG_0002 a crm:E74_Group ;
     rdfs:label "Museo Nacional de Bellas Artes" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q775376> .
 
 jc:ORG_0003 a crm:E74_Group ;
-    rdfs:label "Universidad de Chile" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q232438> .
+    rdfs:label "Universidad de Chile" .
 
 jc:ORG_0004 a crm:E74_Group ;
     rdfs:label "Universidad Adolfo Ibáñez" ;
@@ -252,8 +250,7 @@ jc:ORG_0016 a crm:E74_Group ;
     rdfs:label "Fundación TyPA (Teoría y Práctica de las Artes)" .
 
 jc:ORG_0017 a crm:E74_Group ;
-    rdfs:label "Wikimedia Argentina" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q328> .
+    rdfs:label "Wikimedia Argentina" .
 
 jc:ORG_0018 a crm:E74_Group ;
     rdfs:label "Museo de Arte de Lima" ;
@@ -284,8 +281,7 @@ jc:ORG_0024 a crm:E74_Group ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q5763160> .
 
 jc:ORG_0025 a crm:E74_Group ;
-    rdfs:label "Corporación Cultural CCU" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q2931448> .
+    rdfs:label "Corporación Cultural CCU" .
 
 jc:ORG_0026 a crm:E74_Group ;
     rdfs:label "Museo de la Memoria y los Derechos Humanos" ;
@@ -368,8 +364,7 @@ jc:LOC_0002 a crm:E53_Place ;
     rdfs:label "Museo de Arte Contemporáneo (MAC Quinta Normal)" ;
     geo:long -70.68037428569774 ;
     geo:lat -33.44198933167025 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q3329153> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0003 a crm:E53_Place ;
     rdfs:label "Casa Central Universidad de Chile / Archivo Andrés Bello" ;

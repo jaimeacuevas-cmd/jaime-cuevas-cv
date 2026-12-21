@@ -1170,7 +1170,7 @@
       "source_sheet": "",
       "row_number": 1,
       "city": "Santiago",
-      "wikidata": "Q3329153"
+      "wikidata": null
     },
     {
       "id": "ORG_0002",
@@ -1198,7 +1198,7 @@
       "source_sheet": "",
       "row_number": 3,
       "city": "Santiago",
-      "wikidata": "Q232438"
+      "wikidata": null
     },
     {
       "id": "ORG_0004",
@@ -1394,7 +1394,7 @@
       "source_sheet": "",
       "row_number": 17,
       "city": "Buenos Aires",
-      "wikidata": "Q328"
+      "wikidata": null
     },
     {
       "id": "ORG_0018",
@@ -1506,7 +1506,7 @@
       "source_sheet": "",
       "row_number": 25,
       "city": "Santiago",
-      "wikidata": "Q2931448"
+      "wikidata": null
     },
     {
       "id": "ORG_0026",
@@ -1801,7 +1801,7 @@
         -70.68037428569774,
         -33.44198933167025
       ],
-      "wikidata": "Q3329153",
+      "wikidata": null,
       "why_relevant": null,
       "micro_summary": null,
       "parent_org_id": "ORG_0001",
