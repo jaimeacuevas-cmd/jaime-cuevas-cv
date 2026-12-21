@@ -1161,31 +1161,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -70.65,
-          -33.444
-        ]
-      },
-      "properties": {
-        "id": "LOC_0047",
-        "name": "Instituto de Seguridad Laboral (ISL)",
-        "type": "Location",
-        "city": "Santiago",
-        "country": null,
-        "wikidata": "Q5918342",
-        "description": null,
-        "why_relevant": null,
-        "micro_summary": null,
-        "is_core": false,
-        "parent_org_id": "ORG_0038",
-        "is_user_primary": false,
-        "precision_type": "exact"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -70.64569885871492,
           -33.43553605588056
         ]
@@ -1229,6 +1204,31 @@
         "parent_org_id": null,
         "is_user_primary": false,
         "precision_type": "approximate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ]
+      },
+      "properties": {
+        "id": "LOC_0053",
+        "name": "Washington D.C. (Exilio Rodrigo Rojas De Negri)",
+        "type": "Location",
+        "city": "Washington D.C.",
+        "country": null,
+        "wikidata": "Q61",
+        "description": null,
+        "why_relevant": null,
+        "micro_summary": null,
+        "is_core": false,
+        "parent_org_id": null,
+        "is_user_primary": false,
+        "precision_type": "exact"
       }
     },
     {
@@ -1352,8 +1352,8 @@
         "micro_summary": null,
         "is_core": false,
         "parent_org_id": null,
-        "is_user_primary": true,
-        "precision_type": ""
+        "is_user_primary": false,
+        "precision_type": "exact"
       }
     },
     {
@@ -1377,8 +1377,8 @@
         "micro_summary": null,
         "is_core": false,
         "parent_org_id": null,
-        "is_user_primary": true,
-        "precision_type": ""
+        "is_user_primary": false,
+        "precision_type": "exact"
       }
     },
     {
@@ -1402,8 +1402,8 @@
         "micro_summary": null,
         "is_core": false,
         "parent_org_id": null,
-        "is_user_primary": true,
-        "precision_type": ""
+        "is_user_primary": false,
+        "precision_type": "exact"
       }
     },
     {
@@ -1421,7 +1421,7 @@
         "type": "Location",
         "city": "Buenos Aires",
         "country": null,
-        "wikidata": null,
+        "wikidata": "Q457188",
         "description": "Facultad de Filosofía y Letras de la Universidad de Buenos Aires, ubicada en Puán 480",
         "why_relevant": null,
         "micro_summary": null,

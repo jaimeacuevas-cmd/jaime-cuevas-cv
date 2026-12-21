@@ -2,7 +2,10 @@
 """
 ETL Pipeline Orchestrator for CV Dataset Consolidation.
 
-Reads: data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx (12 sheets, ~372 rows)
+El .xlsx (data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx) sigue siendo la interfaz
+de edición humana. Antes de leer, este pipeline lo migra a db/jaime_cuevas.db
+(scripts/migrar_xlsx_a_sqlite.py: esquema 3FN con FK e índices reales, ver
+db/schema.sql y AUDITORIA_DATASET_2026-12-21.md) y lee desde ahí.
 Generates:
   - data/graph_data.json (D3.js visualization data)
   - data/cartografia.geojson (Leaflet map data)
@@ -23,11 +26,12 @@ BASE_DIR = Path(__file__).parent.parent
 DATA_DIR = BASE_DIR / 'data'
 DIST_DIR = BASE_DIR / 'dist'
 DIST_DATA_DIR = DIST_DIR / 'data'
+DB_PATH = BASE_DIR / 'db' / 'jaime_cuevas.db'
 
 # Add scripts to path
 sys.path.insert(0, str(BASE_DIR / 'scripts'))
 
-from etl.ingestion import ExcelReader
+from etl.ingestion import SQLiteReader
 from etl.transformation import DataTransformer
 from etl.validation import DataValidator
 from etl.output_generator import OutputGenerator
@@ -61,9 +65,21 @@ class ETLPipeline:
             logger.info("Starting ETL Pipeline: Pipeline Fuente Única")
             logger.info("=" * 70)
 
+            # Stage 0: Migrar el .xlsx a SQLite (fuente validada: FK, vocabulario
+            # cerrado de predicados, sin IDs duplicados -- ver migrar_xlsx_a_sqlite.py
+            # y AUDITORIA_DATASET_2026-12-21.md). Así "un solo comando" sigue
+            # regenerando todo desde el .xlsx, que es la interfaz de edición humana.
+            logger.info("\n[STAGE 0] MIGRACIÓN - Regenerando db/jaime_cuevas.db desde el .xlsx...")
+            migrar_script = self.base_dir / 'scripts' / 'migrar_xlsx_a_sqlite.py'
+            import subprocess
+            migracion = subprocess.run([sys.executable, str(migrar_script)], capture_output=False, text=True)
+            if migracion.returncode != 0:
+                logger.error("✗ La migración a SQLite falló (ver arriba)")
+                return False
+
             # Stage 1: Ingestion
-            logger.info("\n[STAGE 1] INGESTION - Reading Excel master file...")
-            reader = ExcelReader(self.data_dir / 'CV_Dataset_Maestro_Jaime_Cuevas.xlsx')
+            logger.info("\n[STAGE 1] INGESTION - Reading SQLite database...")
+            reader = SQLiteReader(DB_PATH)
 
             raw_entities = reader.read_all_sheets()
             relations_raw = reader.read_relations()
@@ -91,8 +107,14 @@ class ETLPipeline:
 
             # Stage 3: Validation
             logger.info("\n[STAGE 3] VALIDATION - Quality assurance (permissive mode)...")
+            import sqlite3
+            with sqlite3.connect(str(DB_PATH)) as _conn:
+                valid_predicates = {row[0] for row in _conn.execute("SELECT predicado FROM predicados_permitidos")}
             validator = DataValidator()
-            validation_report = validator.validate(nodes, links)
+            validation_report = validator.validate(
+                nodes, links, valid_predicates=valid_predicates,
+                raw_entities=raw_entities, relations_raw=relations_raw,
+            )
 
             if validation_report['warning_count'] > 0:
                 logger.warning(f"⚠ {validation_report['warning_count']} validation warnings found")

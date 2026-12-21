@@ -2,11 +2,11 @@
   "metadata": {
     "version": "2.0",
     "source": "CV_Dataset_Maestro_Jaime_Cuevas.xlsx",
-    "node_count": 280,
-    "link_count": 624,
+    "node_count": 276,
+    "link_count": 682,
     "sheet_count": 12,
     "validation_status": "PASS",
-    "validation_warnings": 57,
+    "validation_warnings": 28,
     "filtered_nodes": 33
   },
   "nodes": [
@@ -1609,20 +1609,6 @@
       "wikidata": null
     },
     {
-      "id": "ORG_0038",
-      "type": "Organization",
-      "label": "PUDU. Cultural Data Lab",
-      "short_name": "ISL",
-      "category": "Centro de Investigación | Laboratorio",
-      "description": null,
-      "url": null,
-      "is_core": false,
-      "source_sheet": "",
-      "row_number": 38,
-      "city": "Santiago",
-      "wikidata": "Q5918342"
-    },
-    {
       "id": "ORG_0039",
       "type": "Organization",
       "label": "Museo Nacional de San Carlos",
@@ -1632,7 +1618,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 39,
+      "row_number": 38,
       "city": "Ciudad de México",
       "wikidata": "Q6940509"
     },
@@ -1646,7 +1632,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 40,
+      "row_number": 39,
       "city": "Santiago (Vitacura)",
       "wikidata": null
     },
@@ -1660,7 +1646,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 41,
+      "row_number": 40,
       "city": "Chillán (Región de Ñuble)",
       "wikidata": "Q113665601"
     },
@@ -1674,23 +1660,9 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 42,
+      "row_number": 41,
       "city": "León",
       "wikidata": "Q1398246"
-    },
-    {
-      "id": "ORG_0038",
-      "type": "Organization",
-      "label": "",
-      "short_name": null,
-      "category": null,
-      "description": null,
-      "url": null,
-      "is_core": false,
-      "source_sheet": "",
-      "row_number": 43,
-      "city": "Santiago",
-      "wikidata": null
     },
     {
       "id": "ORG_0043",
@@ -1702,7 +1674,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 44,
+      "row_number": 42,
       "city": "Madrid",
       "wikidata": null
     },
@@ -2811,30 +2783,6 @@
       "precision_type": "exact"
     },
     {
-      "id": "LOC_0047",
-      "type": "Location",
-      "label": "Instituto de Seguridad Laboral (ISL)",
-      "short_name": null,
-      "category": "Sede Gubernamental",
-      "description": null,
-      "url": null,
-      "is_core": false,
-      "source_sheet": "",
-      "row_number": 47,
-      "city": "Santiago",
-      "district": "Santiago Centro",
-      "coordinates": [
-        -70.65,
-        -33.444
-      ],
-      "wikidata": "Q5918342",
-      "why_relevant": null,
-      "micro_summary": null,
-      "parent_org_id": "ORG_0038",
-      "is_user_primary": false,
-      "precision_type": "exact"
-    },
-    {
       "id": "LOC_0048",
       "type": "Location",
       "label": "Centro de Estudios Judaicos, Universidad de Chile",
@@ -2881,6 +2829,30 @@
       "parent_org_id": null,
       "is_user_primary": false,
       "precision_type": "approximate"
+    },
+    {
+      "id": "LOC_0053",
+      "type": "Location",
+      "label": "Washington D.C. (Exilio Rodrigo Rojas De Negri)",
+      "short_name": null,
+      "category": "Espacio Urbano Internacional",
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 53,
+      "city": "Washington D.C.",
+      "district": "District of Columbia",
+      "coordinates": [
+        -77.0369,
+        38.9072
+      ],
+      "wikidata": "Q61",
+      "why_relevant": null,
+      "micro_summary": null,
+      "parent_org_id": null,
+      "is_user_primary": false,
+      "precision_type": "exact"
     },
     {
       "id": "LOC_0055",
@@ -3020,8 +2992,8 @@
       "why_relevant": null,
       "micro_summary": null,
       "parent_org_id": null,
-      "is_user_primary": true,
-      "precision_type": ""
+      "is_user_primary": false,
+      "precision_type": "exact"
     },
     {
       "id": "LOC_0063",
@@ -3044,8 +3016,8 @@
       "why_relevant": null,
       "micro_summary": null,
       "parent_org_id": null,
-      "is_user_primary": true,
-      "precision_type": ""
+      "is_user_primary": false,
+      "precision_type": "exact"
     },
     {
       "id": "LOC_0064",
@@ -3068,8 +3040,8 @@
       "why_relevant": null,
       "micro_summary": null,
       "parent_org_id": null,
-      "is_user_primary": true,
-      "precision_type": ""
+      "is_user_primary": false,
+      "precision_type": "exact"
     },
     {
       "id": "LOC_0065",
@@ -3088,7 +3060,7 @@
         -58.4531,
         -34.6372
       ],
-      "wikidata": null,
+      "wikidata": "Q457188",
       "why_relevant": null,
       "micro_summary": null,
       "parent_org_id": "ORG_0035",
@@ -3814,7 +3786,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 8,
-      "authors": "[Vacío]",
+      "authors": null,
       "year": 2023
     },
     {
@@ -3828,7 +3800,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 9,
-      "authors": "[Vacío]",
+      "authors": null,
       "year": 2013
     },
     {
@@ -3926,7 +3898,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 16,
-      "authors": "[Vacío]",
+      "authors": null,
       "year": 2017
     },
     {
@@ -5086,18 +5058,6 @@
       "row_number": 1
     },
     {
-      "id": "DIG_0006",
-      "type": "DigitalHeritage",
-      "label": "Monvoisin: huellas territoriales de un artista",
-      "short_name": null,
-      "category": "Plataforma Web / Cartografía Interactiva",
-      "description": null,
-      "url": null,
-      "is_core": false,
-      "source_sheet": "",
-      "row_number": 2
-    },
-    {
       "id": "DIG_0008",
       "type": "DigitalHeritage",
       "label": "Plataforma virtual Salón de Estudiantes",
@@ -5107,7 +5067,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 3
+      "row_number": 2
     },
     {
       "id": "DIG_0009",
@@ -5119,7 +5079,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 4
+      "row_number": 3
     },
     {
       "id": "DIG_0010",
@@ -5131,7 +5091,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 5
+      "row_number": 4
     },
     {
       "id": "DIG_0011",
@@ -5143,7 +5103,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 6
+      "row_number": 5
     },
     {
       "id": "DIG_0012",
@@ -5155,7 +5115,7 @@
       "url": "https://Plataformas de Audio Digital",
       "is_core": false,
       "source_sheet": "",
-      "row_number": 7
+      "row_number": 6
     },
     {
       "id": "DIG_0013",
@@ -5167,7 +5127,7 @@
       "url": "https://Estaciones de Radio Chile",
       "is_core": false,
       "source_sheet": "",
-      "row_number": 8
+      "row_number": 7
     },
     {
       "id": "DIG_0014",
@@ -5179,7 +5139,7 @@
       "url": "https://@jaime_cuevas (Instagram)",
       "is_core": false,
       "source_sheet": "",
-      "row_number": 9
+      "row_number": 8
     },
     {
       "id": "DIG_0015",
@@ -5191,19 +5151,7 @@
       "url": "https://Plataformas de Video (YouTube, Vimeo)",
       "is_core": false,
       "source_sheet": "",
-      "row_number": 10
-    },
-    {
-      "id": "DIG_0006",
-      "type": "DigitalHeritage",
-      "label": "https://quinsac.mnba.gob.cl/",
-      "short_name": null,
-      "category": "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América",
-      "description": null,
-      "url": "https://Plataforma de consulta y gestión del catálogo razonado del proyecto transnacional Monvoisin en América",
-      "is_core": false,
-      "source_sheet": "",
-      "row_number": 11
+      "row_number": 9
     }
   ],
   "links": [
@@ -5480,14 +5428,6 @@
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
     {
-      "id": "REL_ORG_LOC_0047",
-      "source": "ORG_0038",
-      "target": "LOC_0047",
-      "predicate": "crm:P87_is_identified_by",
-      "description": "Organization ORG_0038 has location LOC_0047",
-      "_sheet_name": "Lugares_y_Sedes_GENERATED"
-    },
-    {
       "id": "REL_ORG_LOC_0048",
       "source": "ORG_0037",
       "target": "LOC_0048",
@@ -5525,7 +5465,7 @@
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
       "year": "2017-2025",
-      "description": null,
+      "description": "Jaime Cuevas co-dirige y coordina el proyecto internacional Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5534,7 +5474,7 @@
       "target": "DIG_0001",
       "predicate": "crm:P108_has_produced",
       "year": "2024",
-      "description": null,
+      "description": "Monvoisin en América produce el catálogo razonado y plataforma QUINSAC",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5543,7 +5483,7 @@
       "target": "DIG_0006",
       "predicate": "crm:P108_has_produced",
       "year": "2024",
-      "description": null,
+      "description": "Monvoisin en América produce la cartografía interactiva StoryMaps",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5552,7 +5492,7 @@
       "target": "PUB_0001",
       "predicate": "crm:P108_has_produced",
       "year": "2023",
-      "description": null,
+      "description": "Monvoisin en América produce el libro Monvoisin en América: Identidades, atribuciones y mercado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5561,7 +5501,7 @@
       "target": "PUB_0010",
       "predicate": "crm:P108_has_produced",
       "year": "2023",
-      "description": null,
+      "description": "Monvoisin en América produce el capítulo introductorio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5570,7 +5510,7 @@
       "target": "PUB_0011",
       "predicate": "crm:P108_has_produced",
       "year": "2023",
-      "description": null,
+      "description": "Monvoisin en América produce el capítulo sobre autenticidad y mercado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5579,7 +5519,7 @@
       "target": "PUB_0014",
       "predicate": "crm:P108_has_produced",
       "year": "2019",
-      "description": null,
+      "description": "Monvoisin en América produce el capítulo sobre catastro y Elisa Bravo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5588,7 +5528,7 @@
       "target": "EXP_0001",
       "predicate": "crm:P67_refers_to",
       "year": "2025",
-      "description": null,
+      "description": "Monvoisin en América sustenta curatorial y documentalmente la exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5597,7 +5537,7 @@
       "target": "EXP_0001_M01",
       "predicate": "crm:P9_consists_of",
       "year": "2025",
-      "description": null,
+      "description": "Episodio Monvoisin incluye traslado de obra monumental Cristo y Magdalena desde Concepción",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5606,7 +5546,7 @@
       "target": "EXP_0001_M02",
       "predicate": "crm:P9_consists_of",
       "year": "2025",
-      "description": null,
+      "description": "Episodio Monvoisin incluye traslado de obra José Tomás de Urmeneta desde Victoria",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5615,7 +5555,7 @@
       "target": "EXP_0001_M03",
       "predicate": "crm:P9_consists_of",
       "year": "2025",
-      "description": null,
+      "description": "Episodio Monvoisin incluye traslado de Palacio Cousiño",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5624,7 +5564,7 @@
       "target": "EXP_0001_M04",
       "predicate": "crm:P9_consists_of",
       "year": "2025",
-      "description": null,
+      "description": "Episodio Monvoisin incluye traslado de Abdicación de O'Higgins desde Maipú",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5633,7 +5573,7 @@
       "target": "PRJ_0008_N01",
       "predicate": "crm:P9_consists_of",
       "year": "2017-2025",
-      "description": null,
+      "description": "Monvoisin en América integra el Nodo Argentina - San Juan (Museo Franklin Rawson)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5642,7 +5582,7 @@
       "target": "PRJ_0008_N02",
       "predicate": "crm:P9_consists_of",
       "year": "2017-2025",
-      "description": null,
+      "description": "Monvoisin en América integra el Nodo Argentina - Buenos Aires (IIPC-TAREA UNSAM)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5651,7 +5591,7 @@
       "target": "PRJ_0008_N03",
       "predicate": "crm:P9_consists_of",
       "year": "2017-2025",
-      "description": null,
+      "description": "Monvoisin en América integra el Nodo Perú (MALI)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5660,34 +5600,34 @@
       "target": "PRJ_0008_N04",
       "predicate": "crm:P9_consists_of",
       "year": "2017-2025",
-      "description": null,
+      "description": "Monvoisin en América integra el Nodo Brasil (Pinacoteca de São Paulo)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0017",
       "source": "PRJ_0008",
       "target": "COM_0001",
-      "predicate": "crm:P129_is_subject_of",
+      "predicate": "crm:P129i_is_subject_of",
       "year": "2024",
-      "description": null,
+      "description": "Monvoisin en América es difundido en entrevista radial El Semáforo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0018",
       "source": "PRJ_0008",
       "target": "COM_0002",
-      "predicate": "crm:P129_is_subject_of",
+      "predicate": "crm:P129i_is_subject_of",
       "year": "2024",
-      "description": null,
+      "description": "Monvoisin en América es analizado en podcast La Hora del Museo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0019",
       "source": "PRJ_0008",
       "target": "COM_0020",
-      "predicate": "crm:P129_is_subject_of",
+      "predicate": "crm:P129i_is_subject_of",
       "year": "2020",
-      "description": null,
+      "description": "Monvoisin en América genera el ciclo de 5 conversatorios Live en Instagram MNBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5696,7 +5636,7 @@
       "target": "PRJ_0001",
       "predicate": "crm:P14i_performed",
       "year": "2026",
-      "description": null,
+      "description": "Jaime Cuevas es Investigador Responsable del proyecto FONDART Arquitectura Art Déco",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5705,7 +5645,7 @@
       "target": "DIG_0010",
       "predicate": "crm:P108_has_produced",
       "year": "2026",
-      "description": null,
+      "description": "Proyecto Art Déco produce el ecosistema digital semántico artdeco-santiago.cl",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5714,7 +5654,7 @@
       "target": "PRJ_0002",
       "predicate": "crm:P14i_performed",
       "year": "2024-2028",
-      "description": null,
+      "description": "Jaime Cuevas es Asistente de Investigación y Arquitecto de Datos en FONDECYT Mármoles y Bronces",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5723,7 +5663,7 @@
       "target": "DIG_0011",
       "predicate": "crm:P108_has_produced",
       "year": "2024",
-      "description": null,
+      "description": "FONDECYT Mármoles y Bronces produce la plataforma analítica marmoles-y-bronces.vercel.app",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5732,7 +5672,7 @@
       "target": "DIG_0009",
       "predicate": "crm:P14i_performed",
       "year": "2025",
-      "description": null,
+      "description": "Jaime Cuevas es Director de Datos e Investigador en Callejera Madrid",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5741,7 +5681,7 @@
       "target": "PRJ_0005",
       "predicate": "crm:P14i_performed",
       "year": "2021",
-      "description": null,
+      "description": "Jaime Cuevas es Investigador Responsable del FAIP Colección Marcos Segundo Maturana",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5750,7 +5690,7 @@
       "target": "PUB_0012",
       "predicate": "crm:P108_has_produced",
       "year": "2021",
-      "description": null,
+      "description": "Proyecto Maturana produce el informe de investigación oficial FAIP 2021",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5759,7 +5699,7 @@
       "target": "PRJ_0006",
       "predicate": "crm:P14i_performed",
       "year": "2018",
-      "description": null,
+      "description": "Jaime Cuevas es Coinvestigador en el FAIP Ausencias y omisiones femeninas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5768,7 +5708,7 @@
       "target": "PUB_0015",
       "predicate": "crm:P108_has_produced",
       "year": "2018",
-      "description": null,
+      "description": "Proyecto produce el informe de investigación oficial FAIP 2018",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5777,7 +5717,7 @@
       "target": "PRJ_0009",
       "predicate": "crm:P14i_performed",
       "year": "2015",
-      "description": null,
+      "description": "Jaime Cuevas es Investigador Responsable del FONDART Creación Archivo Fotográfico Rodrigo Rojas De Negri (Folio 84311)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5786,7 +5726,7 @@
       "target": "PUB_0003",
       "predicate": "crm:P108_has_produced",
       "year": "2014",
-      "description": null,
+      "description": "FONDART 84311 produce el libro Rodrigo Rojas De Negri. Un exilio sin retorno (LOM Ediciones)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5795,7 +5735,7 @@
       "target": "EXP_0006",
       "predicate": "crm:P67_refers_to",
       "year": "2016",
-      "description": null,
+      "description": "FONDART 84311 produce la exposición A 30 años de Rodrigo Rojas De Negri en MMDH",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5804,7 +5744,7 @@
       "target": "PRJ_0010",
       "predicate": "crm:P14i_performed",
       "year": "2011",
-      "description": null,
+      "description": "Jaime Cuevas es Responsable del proyecto Fondo Valentín Letelier Salón de Estudiantes 2013",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5813,7 +5753,7 @@
       "target": "EXP_0008",
       "predicate": "crm:P108_has_produced",
       "year": "2013",
-      "description": null,
+      "description": "FVL-2011 produce la muestra Salón de Estudiantes 2013 en MAC Quinta Normal",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5822,7 +5762,7 @@
       "target": "DIG_0008",
       "predicate": "crm:P108_has_produced",
       "year": "2013",
-      "description": null,
+      "description": "FVL-2011 produce la plataforma web salonestudiantes.cl",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5831,7 +5771,7 @@
       "target": "PUB_0007",
       "predicate": "crm:P108_has_produced",
       "year": "2013",
-      "description": null,
+      "description": "FVL-2011 produce el catálogo y texto Matriz Imaginada",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5840,7 +5780,7 @@
       "target": "PUB_0005",
       "predicate": "crm:P14i_performed",
       "year": "2024",
-      "description": null,
+      "description": "Jaime Cuevas es autor del ensayo El canon revisitado galardonado por Fundación TyPA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5849,7 +5789,7 @@
       "target": "PRJ_0003",
       "predicate": "crm:P67_refers_to",
       "year": "2024",
-      "description": null,
+      "description": "Ensayo corresponde a la Convocatoria Iberoamericana TyPA / Wikimedia Argentina",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5858,7 +5798,7 @@
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
       "year": "2023",
-      "description": null,
+      "description": "Jaime Cuevas es Co-Curador de la exposición Adquisiciones en contexto en Sala Chile MNBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5867,7 +5807,7 @@
       "target": "PUB_0004",
       "predicate": "crm:P108_has_produced",
       "year": "2023",
-      "description": null,
+      "description": "Exposición produce el catálogo oficial Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5876,7 +5816,7 @@
       "target": "PUB_0004",
       "predicate": "crm:P108_has_produced",
       "year": "2023",
-      "description": null,
+      "description": "Exposición produce el librillo de mediación patrimonial",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5885,7 +5825,7 @@
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
       "year": "2022",
-      "description": null,
+      "description": "Jaime Cuevas es Co-Curador y Coordinador Editorial de El canon revisitado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5894,7 +5834,7 @@
       "target": "PUB_0005",
       "predicate": "crm:P108_has_produced",
       "year": "2022",
-      "description": null,
+      "description": "Exposición produce el catálogo binacional El canon revisitado (MNBA / San Carlos)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5903,7 +5843,7 @@
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
       "year": "2016",
-      "description": null,
+      "description": "Jaime Cuevas es Curador Asistente en Crisis, crisis, crisis en Matucana 100",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5912,7 +5852,7 @@
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
       "year": "2022",
-      "description": null,
+      "description": "Jaime Cuevas es Curador de la exposición individual Sonata en Isabel Croxatto Galería",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5921,7 +5861,7 @@
       "target": "ORG_0040",
       "predicate": "crm:P7_took_place_at",
       "year": "2022",
-      "description": null,
+      "description": "La exposición Sonata tiene lugar en Isabel Croxatto Galería",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5930,7 +5870,7 @@
       "target": "ORG_0041",
       "predicate": "crm:P7_took_place_at",
       "year": "2018",
-      "description": null,
+      "description": "Itinerancia Antúnez Estación Ñuble tiene lugar en CECAL UdeC Chillán",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5939,7 +5879,7 @@
       "target": "ORG_0042",
       "predicate": "crm:P67_refers_to",
       "year": "2016",
-      "description": null,
+      "description": "Laboratorio Arte y Crisis incluye obras de la Colección MUSAC León España",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5948,7 +5888,7 @@
       "target": "PER_0001",
       "predicate": "crm:P14_carried_out_by",
       "year": "2014",
-      "description": null,
+      "description": "Jaime Cuevas co-ejecutó el proyecto FONDART Nacional 89451",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5957,7 +5897,7 @@
       "target": "PER_0011",
       "predicate": "crm:P14_carried_out_by",
       "year": "2014",
-      "description": null,
+      "description": "Montserrat Rojas Corradi fue la Editora Principal del FONDART 89451",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5966,7 +5906,7 @@
       "target": "PUB_0017",
       "predicate": "crm:P108_has_produced",
       "year": "2014",
-      "description": null,
+      "description": "El FONDART 89451 produjo la publicación seriada S/T Revista de Fotografía",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5975,7 +5915,7 @@
       "target": "ORG_0022",
       "predicate": "crm:P14_carried_out_by",
       "year": "2014",
-      "description": null,
+      "description": "S/T Revista fue co-editada y distribuida por LOM Ediciones",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5984,7 +5924,7 @@
       "target": "ORG_0008",
       "predicate": "schema:funder",
       "year": "2014",
-      "description": null,
+      "description": "FONDART Nacional 89451 fue financiado por CNCA / MINCAP",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5992,8 +5932,8 @@
       "source": "PER_0001",
       "target": "ORG_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Asistente Curatorial y de Exposiciones Temporales",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6001,8 +5941,8 @@
       "source": "PER_0001",
       "target": "ORG_0002",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Gestor de Proyectos Patrimoniales | Punto Focal ENPD | Investigador de Colecciones",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6010,8 +5950,8 @@
       "source": "PER_0001",
       "target": "ORG_0004",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Profesor Universitario de Cátedra",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6019,8 +5959,8 @@
       "source": "PER_0001",
       "target": "ORG_0006",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Investigador Independiente de Patrimonio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6028,8 +5968,8 @@
       "source": "PER_0001",
       "target": "ORG_0008",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Evaluador de Proyectos Culturales (FONDART)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6037,8 +5977,8 @@
       "source": "PER_0001",
       "target": "ORG_0011",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Asistente de Investigación y Catalogación",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6046,8 +5986,8 @@
       "source": "PER_0001",
       "target": "ORG_0012",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Asistente de Investigación en Archivística y Documentación",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6055,8 +5995,8 @@
       "source": "PER_0001",
       "target": "ORG_0022",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Co-Editor y Gestor Editorial",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6064,8 +6004,8 @@
       "source": "PER_0001",
       "target": "ORG_0034",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Evaluador Externo (Arbitraje por pares ciego)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6073,8 +6013,8 @@
       "source": "PER_0001",
       "target": "ORG_0037",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Profesor de Estética y Diseño Múltiple",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6082,8 +6022,8 @@
       "source": "PER_0001",
       "target": "ORG_0038",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Formación: Prevención de Riesgos",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6091,8 +6031,8 @@
       "source": "PER_0001",
       "target": "ORG_0003",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Licenciatura en Artes c/m en Teoría e Historia del Arte",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6100,8 +6040,8 @@
       "source": "PER_0001",
       "target": "ORG_0005",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Máster Universitario en Humanidades Digitales",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6109,8 +6049,8 @@
       "source": "PER_0001",
       "target": "ORG_0007",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Patrimonio Cultural | Enfoque de Género | IDE Patrimonio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6118,8 +6058,8 @@
       "source": "PER_0001",
       "target": "ORG_0009",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Diplomado en Gobierno y Gestión Pública",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6127,8 +6067,8 @@
       "source": "PER_0001",
       "target": "ORG_0010",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Diplomado en Museos y Museología (IDEA)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6136,8 +6076,8 @@
       "source": "PER_0001",
       "target": "ORG_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Gestión de Exposiciones Temporales: un modelo de gestión",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6145,8 +6085,8 @@
       "source": "PER_0001",
       "target": "ORG_0014",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Equivalencia a nivel académico de Grado en España",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6154,8 +6094,8 @@
       "source": "PER_0001",
       "target": "ORG_0033",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Curso Estatuto Administrativo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6163,8 +6103,8 @@
       "source": "PER_0001",
       "target": "ORG_0035",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Digitalización de soportes fotográficos y documentos patrimoniales",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6172,8 +6112,8 @@
       "source": "PER_0001",
       "target": "ORG_0036",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Cursos Online: Museología y Herencia Africana en el Arte",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6181,8 +6121,8 @@
       "source": "PER_0001",
       "target": "PER_0008",
       "predicate": "crm:P11_had_participant",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Co-curador: Camila Caris Seguel",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6190,8 +6130,8 @@
       "source": "PER_0001",
       "target": "PER_0004",
       "predicate": "crm:P11_had_participant",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Co-curador: Manuel Alvarado Cornejo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6199,8 +6139,8 @@
       "source": "PER_0001",
       "target": "PER_0011",
       "predicate": "crm:P11_had_participant",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Co-curadora: Montserrat Rojas Corradi",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6208,7 +6148,844 @@
       "source": "PER_0008",
       "target": "PER_0011",
       "predicate": "crm:P11_had_participant",
-      "year": "",
+      "year": null,
+      "description": "Colaboración en exposiciones",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0078",
+      "source": "PER_0022",
+      "target": "PRJ_0009",
+      "predicate": "crm:P11_had_participant",
+      "year": "Rodrigo Rojas De Negri es sujeto del FONDART Archivo Fotográfico",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0079",
+      "source": "PER_0022",
+      "target": "PUB_0003",
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "Rodrigo Rojas De Negri es sujeto del libro de investigación",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0080",
+      "source": "PER_0022",
+      "target": "EXP_0006",
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "Exposición \"A 30 años de Rodrigo Rojas de Negri\" (2016)",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0081",
+      "source": "PER_0022",
+      "target": "EXP_0007",
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "Exposición \"Un exilio sin retorno. Rodrigo Rojas De Negri\"",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0082",
+      "source": "PER_0022",
+      "target": "LOC_0053",
+      "predicate": "crm:P74_has_current_or_former_residence",
+      "year": "Rodrigo Rojas De Negri residió en exilio en Washington D.C.",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0083",
+      "source": "PER_0022",
+      "target": "COM_0012",
+      "predicate": "crm:P11_had_participant",
+      "year": "Tema de charla de mediación curatorial",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0084",
+      "source": "PER_0001",
+      "target": "EXP_0001",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0085",
+      "source": "PER_0001",
+      "target": "EXP_0001_M01",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M01",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0086",
+      "source": "PER_0001",
+      "target": "EXP_0001_M02",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M02",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0087",
+      "source": "PER_0001",
+      "target": "EXP_0001_M03",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M03",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0088",
+      "source": "PER_0001",
+      "target": "EXP_0001_M04",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M04",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0089",
+      "source": "PER_0001",
+      "target": "EXP_0001_M05",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M05",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0090",
+      "source": "PER_0001",
+      "target": "EXP_0001_M06",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M06",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0091",
+      "source": "PER_0001",
+      "target": "EXP_0001_M07",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M07",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0092",
+      "source": "PER_0001",
+      "target": "EXP_0001_M08",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M08",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0093",
+      "source": "PER_0001",
+      "target": "EXP_0001_M09",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M09",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0094",
+      "source": "PER_0001",
+      "target": "EXP_0001_M10",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M10",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0095",
+      "source": "PER_0001",
+      "target": "EXP_0001_M11",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M11",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0096",
+      "source": "PER_0001",
+      "target": "EXP_0001_M12",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M12",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0097",
+      "source": "PER_0001",
+      "target": "EXP_0001_M13",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0001_M13",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0098",
+      "source": "PER_0001",
+      "target": "EXP_0002",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0002",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0099",
+      "source": "PER_0001",
+      "target": "EXP_0005",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0005",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0100",
+      "source": "PER_0001",
+      "target": "EXP_0006",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0006",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0101",
+      "source": "PER_0001",
+      "target": "EXP_0007",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0007",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0102",
+      "source": "PER_0001",
+      "target": "EXP_0008",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0008",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0103",
+      "source": "PER_0001",
+      "target": "EXP_0009",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0009",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0104",
+      "source": "PER_0001",
+      "target": "EXP_0010",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0010",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0105",
+      "source": "PER_0001",
+      "target": "EXP_0010_1",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0010_1",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0106",
+      "source": "PER_0001",
+      "target": "EXP_0011_01",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0011_01",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0107",
+      "source": "PER_0001",
+      "target": "EXP_0011_02",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0011_02",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0108",
+      "source": "PER_0001",
+      "target": "EXP_0011_03",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated/curated EXP_0011_03",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0109",
+      "source": "PER_0001",
+      "target": "COM_0001",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0001",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0110",
+      "source": "PER_0001",
+      "target": "COM_0002",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0002",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0111",
+      "source": "PER_0001",
+      "target": "COM_0003",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0003",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0112",
+      "source": "PER_0001",
+      "target": "COM_0004",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0004",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0113",
+      "source": "PER_0001",
+      "target": "COM_0005",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0005",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0114",
+      "source": "PER_0001",
+      "target": "COM_0006",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0006",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0115",
+      "source": "PER_0001",
+      "target": "COM_0007",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0007",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0116",
+      "source": "PER_0001",
+      "target": "COM_0008",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0008",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0117",
+      "source": "PER_0001",
+      "target": "COM_0009",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0009",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0118",
+      "source": "PER_0001",
+      "target": "COM_0010",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0010",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0119",
+      "source": "PER_0001",
+      "target": "COM_0011",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0011",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0120",
+      "source": "PER_0001",
+      "target": "COM_0012",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0012",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0121",
+      "source": "PER_0001",
+      "target": "COM_0013",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0013",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0122",
+      "source": "PER_0001",
+      "target": "COM_0014",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0014",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0123",
+      "source": "PER_0001",
+      "target": "COM_0015",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0015",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0124",
+      "source": "PER_0001",
+      "target": "COM_0016",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0016",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0125",
+      "source": "PER_0001",
+      "target": "COM_0017",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0017",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0126",
+      "source": "PER_0001",
+      "target": "COM_0018",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0018",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0127",
+      "source": "PER_0001",
+      "target": "COM_0019",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0019",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0128",
+      "source": "PER_0001",
+      "target": "COM_0020",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0020",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0129",
+      "source": "PER_0001",
+      "target": "COM_0021",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0021",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0130",
+      "source": "PER_0001",
+      "target": "COM_0022",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0022",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0131",
+      "source": "PER_0001",
+      "target": "COM_0023",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0023",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0132",
+      "source": "PER_0001",
+      "target": "COM_0024",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0024",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0133",
+      "source": "PER_0001",
+      "target": "COM_0025",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0025",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0134",
+      "source": "PER_0001",
+      "target": "COM_0026",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0026",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0135",
+      "source": "PER_0001",
+      "target": "COM_0027",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez participated in media event COM_0027",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0136",
+      "source": "PER_0001",
+      "target": "PRJ_0003",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0003",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0137",
+      "source": "PER_0001",
+      "target": "PRJ_0004",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0004",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0138",
+      "source": "PER_0001",
+      "target": "PRJ_0007",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0007",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0139",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N01",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0008_N01",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0140",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N02",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0008_N02",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0141",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N03",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0008_N03",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0142",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N04",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0008_N04",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0143",
+      "source": "PER_0001",
+      "target": "PRJ_0011",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0011",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0144",
+      "source": "PER_0001",
+      "target": "PRJ_0012",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0012",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0145",
+      "source": "PER_0001",
+      "target": "PRJ_0013",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0013",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0146",
+      "source": "PER_0001",
+      "target": "PRJ_0014",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0014",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0147",
+      "source": "PER_0001",
+      "target": "PRJ_0015",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez worked on/investigated PRJ_0015",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0148",
+      "source": "PER_0001",
+      "target": "PUB_0001",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0001",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0149",
+      "source": "PER_0001",
+      "target": "PUB_0002",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0002",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0150",
+      "source": "PER_0001",
+      "target": "PUB_0003",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0003",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0151",
+      "source": "PER_0001",
+      "target": "PUB_0004",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0004",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0152",
+      "source": "PER_0001",
+      "target": "PUB_0006",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0006",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0153",
+      "source": "PER_0001",
+      "target": "PUB_0007",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0007",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0154",
+      "source": "PER_0001",
+      "target": "PUB_0008",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0008",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0155",
+      "source": "PER_0001",
+      "target": "PUB_0009",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0009",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0156",
+      "source": "PER_0001",
+      "target": "PUB_0010",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0010",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0157",
+      "source": "PER_0001",
+      "target": "PUB_0011",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0011",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0158",
+      "source": "PER_0001",
+      "target": "PUB_0012",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0012",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0159",
+      "source": "PER_0001",
+      "target": "PUB_0013",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0013",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0160",
+      "source": "PER_0001",
+      "target": "PUB_0014",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0014",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0161",
+      "source": "PER_0001",
+      "target": "PUB_0015",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0015",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0162",
+      "source": "PER_0001",
+      "target": "PUB_0016",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0016",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0163",
+      "source": "PER_0001",
+      "target": "PUB_0017",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0017",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0164",
+      "source": "PER_0001",
+      "target": "PUB_0018",
+      "predicate": "crm:P11_had_participant",
+      "year": "Jaime Arnaldo Cuevas Pérez authored/co-authored PUB_0018",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0165",
+      "source": "PER_0004",
+      "target": "EXP_0003",
+      "predicate": "crm:P11_had_participant",
+      "year": "Manuel Alvarado Cornejo participated/curated EXP_0003",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0166",
+      "source": "PER_0004",
+      "target": "EXP_0004",
+      "predicate": "crm:P11_had_participant",
+      "year": "Manuel Alvarado Cornejo participated/curated EXP_0004",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0167",
+      "source": "PER_0008",
+      "target": "EXP_0002",
+      "predicate": "crm:P11_had_participant",
+      "year": "Camila Caris Seguel participated/curated EXP_0002",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0168",
+      "source": "PER_0008",
+      "target": "EXP_0008",
+      "predicate": "crm:P11_had_participant",
+      "year": "Camila Caris Seguel participated/curated EXP_0008",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0169",
+      "source": "PER_0011",
+      "target": "EXP_0007",
+      "predicate": "crm:P11_had_participant",
+      "year": "Montserrat Rojas Corradi participated/curated EXP_0007",
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0170",
+      "source": "PER_0011",
+      "target": "EXP_0009",
+      "predicate": "crm:P11_had_participant",
+      "year": "Montserrat Rojas Corradi participated/curated EXP_0009",
       "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -6217,8 +6994,8 @@
       "source": "PER_0002",
       "target": "PUB_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Gloria Cortés co-editó y co-autorizó el libro Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6227,7 +7004,7 @@
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
       "year": "2017-2025",
-      "description": null,
+      "description": "Gloria Cortés co-dirige el proyecto Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6236,7 +7013,7 @@
       "target": "PRJ_0007",
       "predicate": "crm:P14i_performed",
       "year": "2015-2020",
-      "description": null,
+      "description": "Antonia Viu participó en proyecto Cultures of reading",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6245,7 +7022,7 @@
       "target": "PRJ_0001",
       "predicate": "crm:P14i_performed",
       "year": "2018-2024",
-      "description": null,
+      "description": "Katherine Vyhmeister trabajó en proyecto Arquitectura Art Déco",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6254,7 +7031,7 @@
       "target": "PER_0013",
       "predicate": "crm:P14i_performed",
       "year": "2005-2010",
-      "description": null,
+      "description": "Jaime Cuevas fue asistente de investigación de Fernando Guzmán en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6263,7 +7040,7 @@
       "target": "PER_0003",
       "predicate": "crm:P14i_performed",
       "year": "2005-2010",
-      "description": null,
+      "description": "Jaime Cuevas fue asistente de investigación de Marcela Drien en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6272,7 +7049,7 @@
       "target": "PER_0014",
       "predicate": "crm:P14i_performed",
       "year": "2005-2010",
-      "description": null,
+      "description": "Jaime Cuevas fue asistente de investigación de Katherine Vyhmeister en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6280,8 +7057,8 @@
       "source": "PER_0001",
       "target": "ORG_0031",
       "predicate": "crm:P14i_performed",
-      "year": 2016,
-      "description": null,
+      "year": "2016",
+      "description": "Jaime Cuevas participó en congreso internacional de CAIA en Buenos Aires",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6289,8 +7066,8 @@
       "source": "PER_0001",
       "target": "ORG_0017",
       "predicate": "crm:P14i_performed",
-      "year": 2022,
-      "description": null,
+      "year": "2022",
+      "description": "Jaime Cuevas ganó Premio Iberoamericano de Wikimedia Argentina/TyPA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6298,8 +7075,8 @@
       "source": "PER_0001",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
-      "year": 2020,
-      "description": null,
+      "year": "2020",
+      "description": "Jaime Cuevas participó/curó exposición de Corporación CCU",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6308,7 +7085,7 @@
       "target": "ORG_0015",
       "predicate": "crm:P14i_performed",
       "year": "2015-2017",
-      "description": null,
+      "description": "Antonia Viu realizó pasantía académica en Harvard University",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6316,8 +7093,8 @@
       "source": "PER_0038",
       "target": "EXP_0014",
       "predicate": "crm:P14i_performed",
-      "year": 2018,
-      "description": null,
+      "year": "2018",
+      "description": "Laura Rodig fue artista principal en exposición Desacatos",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6326,7 +7103,7 @@
       "target": "PRJ_0017",
       "predicate": "crm:P14i_performed",
       "year": "2019-2020",
-      "description": null,
+      "description": "Estefanía Granja desarrolló plataforma digital de Callejera Madrid",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6335,70 +7112,70 @@
       "target": "PRJ_0017",
       "predicate": "crm:P14i_performed",
       "year": "2019-2020",
-      "description": null,
+      "description": "Jaime Cuevas participó en curación de Callejera Madrid",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0185",
       "source": "PER_0015",
       "target": "PUB_0001",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Raymond Monvoisin es sujeto principal de Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0186",
       "source": "PER_0015",
       "target": "PUB_0010",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Monvoisin es tema central en introducción",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0187",
       "source": "PER_0015",
       "target": "PUB_0014",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Catastro y documentación de obra de Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0188",
       "source": "PER_0016",
       "target": "PUB_0011",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Clara Filleul mencionada en estudio de comercialización",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0189",
       "source": "PER_0016",
       "target": "PUB_0015",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Clara Filleul es sujeto de investigación sobre discipulaje",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0190",
       "source": "PER_0017",
       "target": "PUB_0015",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Procesa Sarmiento es sujeto de investigación sobre discipulaje",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0191",
       "source": "PER_0025",
       "target": "PUB_0016",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Alessandro Ciccarelli es sujeto único del artículo sobre Fuerte Bulnes",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6406,8 +7183,8 @@
       "source": "PER_0033",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
-      "year": 2020,
-      "description": null,
+      "year": "2020",
+      "description": "Iván Navarro participó en exposición La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6415,8 +7192,8 @@
       "source": "PER_0034",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
-      "year": 2020,
-      "description": null,
+      "year": "2020",
+      "description": "Alfredo Jaar participó en exposición La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6424,35 +7201,35 @@
       "source": "PER_0035",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
-      "year": 2020,
-      "description": null,
+      "year": "2020",
+      "description": "Voluspa Jarpa participó en exposición La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0195",
       "source": "PER_0033",
       "target": "PUB_0006",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Iván Navarro es artista estudiado en La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0196",
       "source": "PER_0034",
       "target": "PUB_0006",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Alfredo Jaar es artista estudiado en La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0197",
       "source": "PER_0035",
       "target": "PUB_0006",
-      "predicate": "crm:P129_subject_of",
-      "year": 2023,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2023",
+      "description": "Voluspa Jarpa es artista estudiado en La segunda naturaleza",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6460,8 +7237,8 @@
       "source": "PER_0015",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2025,
-      "description": null,
+      "year": "2025",
+      "description": "Raymond Monvoisin es artista principal en Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6469,8 +7246,8 @@
       "source": "PER_0016",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2025,
-      "description": null,
+      "year": "2025",
+      "description": "Clara Filleul participó en exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6478,8 +7255,8 @@
       "source": "PER_0017",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2025,
-      "description": null,
+      "year": "2025",
+      "description": "Procesa Sarmiento participó en exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6487,8 +7264,8 @@
       "source": "PER_0018",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2025,
-      "description": null,
+      "year": "2025",
+      "description": "Gregorio Torres participó en exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6496,8 +7273,8 @@
       "source": "PER_0019",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": 2025,
-      "description": null,
+      "year": "2025",
+      "description": "Francisco Javier Mandiola participó en exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6506,7 +7283,7 @@
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
       "year": "2017-2025",
-      "description": null,
+      "description": "Raymond Monvoisin es sujeto del proyecto Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6514,8 +7291,8 @@
       "source": "PER_0016",
       "target": "PRJ_0006",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Clara Filleul es sujeto del proyecto sobre ausencias femeninas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6523,8 +7300,8 @@
       "source": "PER_0017",
       "target": "PRJ_0006",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Procesa Sarmiento es sujeto del proyecto sobre ausencias femeninas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6532,8 +7309,8 @@
       "source": "PER_0005",
       "target": "PUB_0002",
       "predicate": "crm:P14i_performed",
-      "year": 2019,
-      "description": null,
+      "year": "2019",
+      "description": "Milencka Vidal co-autora de Catastro y visualidad de afromestizos",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6541,8 +7318,8 @@
       "source": "PER_0010",
       "target": "PUB_0007",
       "predicate": "crm:P14i_performed",
-      "year": 2013,
-      "description": null,
+      "year": "2013",
+      "description": "Daniela Colleoni co-autora de Matriz imaginada",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6550,8 +7327,8 @@
       "source": "PER_0032",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
-      "year": 2015,
-      "description": null,
+      "year": "2015",
+      "description": "Jesús Arana participó en Prácticas de reiteración",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6559,8 +7336,8 @@
       "source": "PER_0043",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
-      "year": 2018,
-      "description": null,
+      "year": "2018",
+      "description": "Gonzalo Cueto participó en Crisis, crisis, crisis",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6568,8 +7345,8 @@
       "source": "PER_0026",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Oskar Trepte participó en exposición Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6577,8 +7354,8 @@
       "source": "PER_0027",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Pedro Reszka Moreau participó en exposición Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6586,8 +7363,8 @@
       "source": "PER_0028",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Virginio Arias Cruz participó en exposición Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6595,8 +7372,8 @@
       "source": "PER_0029",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Benito Rebolledo Correa participó en exposición Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6604,8 +7381,8 @@
       "source": "PER_0030",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Aristodemo Lattanzi Borghini participó en exposición Adquisiciones en contexto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6613,8 +7390,8 @@
       "source": "PER_0021",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Violeta Parra artista en Violeta y sus contemporáneas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6622,8 +7399,8 @@
       "source": "PER_0036",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Inés Puyó participó en Violeta y sus contemporáneas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6631,8 +7408,8 @@
       "source": "PER_0037",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Ximena Cristi participó en Violeta y sus contemporáneas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6640,8 +7417,8 @@
       "source": "PER_0038",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Laura Rodig participó en Violeta y sus contemporáneas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6649,8 +7426,8 @@
       "source": "PER_0039",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Henriette Petit participó en Violeta y sus contemporáneas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6658,8 +7435,8 @@
       "source": "PER_0020",
       "target": "EXP_0011_01",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Nemesio Antúnez en centenario - Estación Ñuble",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6667,8 +7444,8 @@
       "source": "PER_0020",
       "target": "EXP_0011_02",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Nemesio Antúnez en centenario - Estación Biobío",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6676,8 +7453,8 @@
       "source": "PER_0020",
       "target": "EXP_0011_03",
       "predicate": "crm:P14i_performed",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Nemesio Antúnez en centenario - Estación Maule",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6685,8 +7462,8 @@
       "source": "PER_0023",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
-      "year": 2020,
-      "description": null,
+      "year": "2020",
+      "description": "Luis Camnitzer participó en Sala de Fotografía Emergente",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6694,8 +7471,8 @@
       "source": "PER_0031",
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
-      "year": 2022,
-      "description": null,
+      "year": "2022",
+      "description": "Wladymir Bernechea artista en Sonata",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6703,8 +7480,8 @@
       "source": "PER_0022",
       "target": "EXP_0006",
       "predicate": "crm:P14i_performed",
-      "year": 2013,
-      "description": null,
+      "year": "2013",
+      "description": "Rodrigo Rojas De Negri en A 30 años",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -6712,417 +7489,417 @@
       "source": "PER_0022",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
-      "year": 2014,
-      "description": null,
+      "year": "2014",
+      "description": "Rodrigo Rojas De Negri en Un exilio sin retorno",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0227",
+      "id": "REL_CUSTOM_001",
       "source": "PRJ_0008",
       "target": "LOC_0058",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Proyecto Monvoisin registra colecciones en Nancagua",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0228",
+      "id": "REL_CUSTOM_002",
       "source": "EXP_0001_M13",
       "target": "LOC_0058",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Traslado de colección privada en Nancagua",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0229",
+      "id": "REL_CUSTOM_003",
       "source": "LOC_0058",
       "target": "ORG_0002",
       "predicate": "rdfs:seeAlso",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Colección documentada en contexto de investigación MNBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0230",
+      "id": "REL_227",
       "source": "COM_0001",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime participó en entrevista radial",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0231",
+      "id": "REL_228",
       "source": "COM_0001",
       "target": "EXP_0001",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Comunicación trata sobre exposición",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0232",
+      "id": "REL_229",
       "source": "COM_0002",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime participó en podcast",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0233",
+      "id": "REL_230",
       "source": "COM_0002",
       "target": "PRJ_0008",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Podcast trata sobre Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0234",
+      "id": "REL_231",
       "source": "COM_0004",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0235",
+      "id": "REL_232",
       "source": "COM_0004",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Ponencia resultado de investigación Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0236",
+      "id": "REL_233",
       "source": "COM_0006",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0237",
+      "id": "REL_234",
       "source": "COM_0006",
       "target": "PRJ_0006",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Ponencia resultado de proyecto Clara Filleul",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0238",
+      "id": "REL_235",
       "source": "COM_0016",
       "target": "PER_0001",
-      "predicate": "crm:P129_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Jaime mencionado como experto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0239",
+      "id": "REL_236",
       "source": "COM_0016",
       "target": "EXP_0001",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Reportaje trata sobre exposición Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0240",
+      "id": "REL_237",
       "source": "COM_0020",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime condujo ciclo de Instagram",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0241",
+      "id": "REL_238",
       "source": "COM_0020",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Ciclo divulga proyecto Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0242",
+      "id": "REL_239",
       "source": "COM_0025",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime participó en lanzamiento",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0243",
+      "id": "REL_240",
       "source": "COM_0025",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Lanzamiento presenta proyecto Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0244",
+      "id": "REL_241",
       "source": "COM_0027",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime creó/participó en cápsula",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0245",
+      "id": "REL_242",
       "source": "COM_0027",
       "target": "EXP_0001",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Cápsula trata sobre exposición Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0246",
+      "id": "REL_243",
       "source": "COM_0003",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0247",
+      "id": "REL_244",
       "source": "COM_0005",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0248",
+      "id": "REL_245",
       "source": "COM_0005",
       "target": "PRJ_0006",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Ponencia resultado de proyecto FAIP Clara y Procesa",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0249",
+      "id": "REL_246",
       "source": "COM_0005",
       "target": "PRJ_0008",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Ponencia se relaciona con Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0250",
+      "id": "REL_247",
       "source": "COM_0007",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia en UNIFESP",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0251",
+      "id": "REL_248",
       "source": "COM_0008",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0252",
+      "id": "REL_249",
       "source": "COM_0009",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0253",
+      "id": "REL_250",
       "source": "COM_0010",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0254",
+      "id": "REL_251",
       "source": "COM_0011",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0255",
+      "id": "REL_252",
       "source": "COM_0012",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime dio charla de mediación",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0256",
+      "id": "REL_253",
       "source": "COM_0013",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime organizó y moderó encuentro",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0257",
+      "id": "REL_254",
       "source": "COM_0014",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime dio charla especializada",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0258",
+      "id": "REL_255",
       "source": "COM_0018",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime dio charla de archivo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0259",
+      "id": "REL_256",
       "source": "COM_0018",
       "target": "EXP_0008",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Charla trata sobre Salón de Estudiantes 2013",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0260",
+      "id": "REL_257",
       "source": "COM_0019",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó modelo de gestión",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0261",
+      "id": "REL_258",
       "source": "COM_0019",
       "target": "EXP_0008",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Presentación trata sobre Salón de Estudiantes",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0262",
+      "id": "REL_259",
       "source": "COM_0021",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime fue invitado a conversatorio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0263",
+      "id": "REL_260",
       "source": "COM_0022",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime fue invitado a conversatorio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0264",
+      "id": "REL_261",
       "source": "COM_0023",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime curó conversatorio",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0265",
+      "id": "REL_262",
       "source": "COM_0023",
       "target": "EXP_0003",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Conversatorio trata sobre exposición",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0266",
+      "id": "REL_263",
       "source": "COM_0024",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime hizo visita mediada",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0267",
+      "id": "REL_264",
       "source": "COM_0024",
       "target": "EXP_0003",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Visita mediada trata sobre exposición",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0268",
+      "id": "REL_265",
       "source": "COM_0015",
       "target": "PER_0001",
-      "predicate": "crm:P129_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Jaime es sujeto/experto mencionado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0269",
+      "id": "REL_266",
       "source": "COM_0015",
       "target": "PRJ_0008",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Entrevista trata sobre Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0270",
+      "id": "REL_267",
       "source": "COM_0017",
       "target": "PER_0001",
-      "predicate": "crm:P129_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Jaime es experto mencionado en noticia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0271",
+      "id": "REL_268",
       "source": "COM_0026",
       "target": "PER_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Jaime presentó ponencia técnica",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0272",
+      "id": "REL_269",
       "source": "COM_0025",
       "target": "DIG_0001",
       "predicate": "crm:P108_has_produced",
@@ -7131,219 +7908,219 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0273",
+      "id": "REL_270",
       "source": "COM_0012",
       "target": "PRJ_0009",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Charla Artistas del Acero es producto de investigación Archivo Fotográfico Rodrigo Rojas",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0274",
+      "id": "REL_271",
       "source": "COM_0018",
       "target": "PRJ_0010",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Matriz Imaginada es producto de investigación Salón de Estudiantes (FVL + FDI)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0275",
+      "id": "REL_272",
       "source": "COM_0019",
       "target": "PRJ_0010",
       "predicate": "crm:P108_has_produced",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Presentación Tabacalera Madrid es producto de investigación Salón de Estudiantes",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0276",
+      "id": "REL_273",
       "source": "COM_0012",
       "target": "EXP_0006",
-      "predicate": "crm:P129_is_subject_of",
-      "year": "",
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": null,
+      "description": "Charla sobre archivo Rodrigo Rojas trata exposición A 30 años (Museo Memoria DDHH)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0277",
+      "id": "REL_274",
       "source": "PER_0003",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Marcela Drien participó en proyecto Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0278",
+      "id": "REL_275",
       "source": "PUB_0001",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Proyecto Monvoisin produjo libro colectivo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0279",
+      "id": "REL_276",
       "source": "PUB_0003",
       "target": "PRJ_0009",
       "predicate": "crm:P108_has_produced",
-      "year": 2014,
-      "description": null,
+      "year": "2014",
+      "description": "Proyecto Archivo Rodrigo Rojas produjo libro",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0280",
+      "id": "REL_277",
       "source": "PUB_0004",
       "target": "EXP_0003",
       "predicate": "crm:P108_has_produced",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Exposición produjo catálogo investigación SNBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0281",
+      "id": "REL_278",
       "source": "PUB_0005",
       "target": "EXP_0004",
       "predicate": "crm:P108_has_produced",
-      "year": 2022,
-      "description": null,
+      "year": "2022",
+      "description": "Exposición produjo catálogo arte europeo/latinoamericano",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0282",
+      "id": "REL_279",
       "source": "PUB_0006",
       "target": "EXP_0005",
       "predicate": "crm:P108_has_produced",
-      "year": 2017,
-      "description": null,
+      "year": "2017",
+      "description": "Exposición CCU produjo catálogo curatorial",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0283",
+      "id": "REL_280",
       "source": "PUB_0007",
       "target": "PRJ_0010",
       "predicate": "crm:P108_has_produced",
-      "year": 2013,
-      "description": null,
+      "year": "2013",
+      "description": "Proyecto Salón de Estudiantes produjo catálogo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0284",
+      "id": "REL_281",
       "source": "PUB_0010",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Prólogo del libro Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0285",
+      "id": "REL_282",
       "source": "PUB_0011",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": 2023,
-      "description": null,
+      "year": "2023",
+      "description": "Capítulo sobre mercado de arte en libro Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0286",
+      "id": "REL_283",
       "source": "PUB_0012",
       "target": "PRJ_0005",
       "predicate": "crm:P108_has_produced",
-      "year": 2021,
-      "description": null,
+      "year": "2021",
+      "description": "Proyecto Coleccionismo Chile siglo XIX produjo capítulo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0287",
+      "id": "REL_284",
       "source": "PUB_0014",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
-      "year": 2019,
-      "description": null,
+      "year": "2019",
+      "description": "Capítulo sobre catastro Monvoisin en libro investigación",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0288",
+      "id": "REL_285",
       "source": "PUB_0015",
       "target": "PRJ_0006",
       "predicate": "crm:P108_has_produced",
-      "year": 2018,
-      "description": null,
+      "year": "2018",
+      "description": "Proyecto Clara Filleul/Procesa produjo capítulo género",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0289",
+      "id": "REL_286",
       "source": "PUB_0017",
       "target": "PRJ_0016",
       "predicate": "crm:P108_has_produced",
-      "year": 2014,
-      "description": null,
+      "year": "2014",
+      "description": "Proyecto Revista Fotografía FONDART produjo publicación periódica",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0290",
+      "id": "REL_287",
       "source": "PUB_0018",
       "target": "EXP_0014",
       "predicate": "crm:P108_has_produced",
-      "year": 2017,
-      "description": null,
+      "year": "2017",
+      "description": "Exposición Desacatos produjo comentario obra en catálogo",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0291",
+      "id": "REL_288",
       "source": "COM_0012",
       "target": "EXP_0007",
-      "predicate": "crm:P129_is_subject_of",
-      "year": 2015,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2015",
+      "description": "Charla sobre curaduría archivo Rodrigo Rojas trata sobre exposición",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0292",
+      "id": "REL_289",
       "source": "EXP_0001_M01",
       "target": "COM_0017",
-      "predicate": "crm:P129_is_subject_of",
-      "year": 2025,
-      "description": null,
+      "predicate": "crm:P129i_is_subject_of",
+      "year": "2025",
+      "description": "Nota de prensa trata sobre traslado Cristo y Magdalena",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_290",
+      "source": "PUB_0002",
+      "target": "EDU_0003",
+      "predicate": "crm:P108_has_produced",
+      "year": "2019",
+      "description": "Magister Historia del Arte UAI produjo libro catastro afromestizos",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_291",
+      "source": "PUB_0008",
+      "target": "EDU_0003",
+      "predicate": "crm:P108_has_produced",
+      "year": "2023",
+      "description": "Magister Historia del Arte UAI produjo artículo científico afromestizos",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_292",
+      "source": "PUB_0013",
+      "target": "EDU_0003",
+      "predicate": "crm:P108_has_produced",
+      "year": "2019",
+      "description": "Magister Historia del Arte UAI produjo capítulo visualidades",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0293",
-      "source": "PUB_0002",
-      "target": "EDU_0003",
-      "predicate": "crm:P108_has_produced",
-      "year": 2019,
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0294",
-      "source": "PUB_0008",
-      "target": "EDU_0003",
-      "predicate": "crm:P108_has_produced",
-      "year": 2023,
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0295",
-      "source": "PUB_0013",
-      "target": "EDU_0003",
-      "predicate": "crm:P108_has_produced",
-      "year": 2019,
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0296",
       "source": "COM_0019",
       "target": "LOC_0059",
       "predicate": "crm:P7_took_place_at",
       "year": "Presentación realizada en Tabacalera",
-      "description": null,
+      "description": "Media",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7351,251 +8128,251 @@
       "source": "COM_0006",
       "target": "LOC_0041",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Ponencia en XIV Jornadas de Historia de las Mujeres",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0298",
+      "id": "REL_299",
       "source": "EDU_0001",
       "target": "LOC_0005",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Máster en Humanidades Digitales se cursó en UB FIMA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0299",
+      "id": "REL_300",
       "source": "EDU_0004",
       "target": "LOC_0062",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
+      "year": null,
       "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0300",
+      "id": "REL_301",
       "source": "EDU_0006",
       "target": "LOC_0064",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
+      "year": null,
       "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0301",
+      "id": "REL_302",
       "source": "EDU_0012",
       "target": "LOC_0048",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
+      "year": null,
       "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0302",
+      "id": "REL_303",
       "source": "EDU_0013",
       "target": "LOC_0063",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
+      "year": null,
       "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0303",
+      "id": "REL_304",
       "source": "EXP_0010",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "EXP_0010 was coordinated via CAR_0013 (Itinerancias role)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0304",
+      "id": "REL_305",
       "source": "EXP_0010_1",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "EXP_0010_1 was coordinated via CAR_0013 (Itinerancias role)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0305",
+      "id": "REL_306",
       "source": "EXP_0011_01",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "EXP_0011_01 was coordinated via CAR_0013 (Itinerancias role)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0306",
+      "id": "REL_307",
       "source": "EXP_0011_02",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "EXP_0011_02 was coordinated via CAR_0013 (Itinerancias role)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0307",
+      "id": "REL_308",
       "source": "EXP_0011_03",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "EXP_0011_03 was coordinated via CAR_0013 (Itinerancias role)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0308",
+      "id": "REL_309",
       "source": "PRJ_0007",
       "target": "LOC_0013",
       "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Harvard-UAI collaborative project includes research location at Harvard",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0309",
+      "id": "REL_310",
       "source": "PRJ_0008",
       "target": "DIG_0006",
       "predicate": "dcat:produces",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Proyecto Monvoisin genera producto digital QUINSAC",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0310",
+      "id": "REL_311",
       "source": "EXP_0001",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Exposición Episodio Monvoisin coordinada como parte del proyecto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0311",
+      "id": "REL_312",
       "source": "CAR_0014",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Rol investigador vinculado al proyecto",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0312",
+      "id": "REL_313",
       "source": "CAR_0015",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
+      "year": null,
+      "description": "Gestor coordinó logística de Exposición Episodio Monvoisin",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0313",
+      "id": "REL_314",
       "source": "CAR_0017",
       "target": "EXP_DESACATOS",
       "predicate": "crm:P14i_performed",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0314",
-      "source": "PRJ_0008",
-      "target": "LOC_0016",
-      "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0315",
-      "source": "PRJ_0008",
-      "target": "LOC_0017",
-      "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0316",
-      "source": "PRJ_0008",
-      "target": "LOC_0014",
-      "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0317",
-      "source": "PRJ_0008",
-      "target": "LOC_0018",
-      "predicate": "crm:P7_took_place_at",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0318",
-      "source": "PER_0001",
-      "target": "PRJ_0008",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "",
-      "description": null,
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0319",
-      "source": "COM_0011",
-      "target": "LOC_0065",
-      "predicate": "crm:P7_took_place_at",
-      "year": "2016",
-      "description": null,
+      "year": null,
+      "description": "Pasante en investigación para Exposición Desacatos",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0320",
-      "source": "COM_0007",
-      "target": "LOC_0040",
+      "source": "PRJ_0008",
+      "target": "LOC_0016",
       "predicate": "crm:P7_took_place_at",
-      "year": "2017",
-      "description": null,
+      "year": "2017-2025",
+      "description": "Monvoisin en América - Nodo Brasil tomó lugar en Pinacoteca do Estado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0321",
-      "source": "PER_0001",
-      "target": "COM_0011",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2016",
-      "description": null,
+      "source": "PRJ_0008",
+      "target": "LOC_0017",
+      "predicate": "crm:P7_took_place_at",
+      "year": "2017-2025",
+      "description": "Monvoisin en América - Nodo Argentina (San Juan) tomó lugar en Museo Franklin Rawson",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0322",
-      "source": "PER_0001",
-      "target": "COM_0006",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2019",
-      "description": null,
+      "source": "PRJ_0008",
+      "target": "LOC_0014",
+      "predicate": "crm:P7_took_place_at",
+      "year": "2017-2025",
+      "description": "Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en Fundación TyPA/CAIA UBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0323",
-      "source": "PER_0001",
-      "target": "COM_0007",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2017",
-      "description": null,
+      "source": "PRJ_0008",
+      "target": "LOC_0018",
+      "predicate": "crm:P7_took_place_at",
+      "year": "2017-2025",
+      "description": "Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en IIPC-TAREA, UNSAM",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
       "id": "REL_0324",
+      "source": "PER_0001",
+      "target": "PRJ_0008",
+      "predicate": "crm:P14_carried_out_by",
+      "year": "2017-2025",
+      "description": "Jaime Cuevas realizó investigación en Monvoisin en América",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0325",
+      "source": "COM_0011",
+      "target": "LOC_0065",
+      "predicate": "crm:P7_took_place_at",
+      "year": "2016",
+      "description": "III Encuentro CAIA/UBA tomó lugar en Facultad de Filosofía y Letras",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0326",
+      "source": "COM_0007",
+      "target": "LOC_0040",
+      "predicate": "crm:P7_took_place_at",
+      "year": "2017",
+      "description": "X Jornadas de história da arte tomó lugar en UNIFESP (São Paulo)",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0327",
+      "source": "PER_0001",
+      "target": "COM_0011",
+      "predicate": "crm:P14_carried_out_by",
+      "year": "2016",
+      "description": "Jaime Cuevas realizó presentación en III Encuentro CAIA/UBA",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0328",
+      "source": "PER_0001",
+      "target": "COM_0006",
+      "predicate": "crm:P14_carried_out_by",
+      "year": "2019",
+      "description": "Jaime Cuevas realizó presentación en XIV Jornadas Historia de Mujeres (Mar del Plata)",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0329",
+      "source": "PER_0001",
+      "target": "COM_0007",
+      "predicate": "crm:P14_carried_out_by",
+      "year": "2017",
+      "description": "Jaime Cuevas realizó presentación en X Jornadas arte política (UNIFESP, São Paulo)",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "REL_0330",
       "source": "ORG_0043",
       "target": "ORG_0013",
       "predicate": "crm:P355_is_area_of",
       "year": "2025",
-      "description": null,
+      "description": "Promoción del Arte es un área del Ministerio de Educación, Cultura y Deporte",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7879,15 +8656,6 @@
     },
     {
       "id": "IMPL_01031",
-      "source": "EDU_0016",
-      "target": "ORG_0038",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
-      "description": "Education at: Instituto de Seguridad Laboral (ISL)",
-      "_sheet_name": "Formacion_Academica"
-    },
-    {
-      "id": "IMPL_01032",
       "source": "PER_0001",
       "target": "CAR_0001",
       "predicate": "crm:P14i_performed",
@@ -7896,7 +8664,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01033",
+      "id": "IMPL_01032",
       "source": "CAR_0001",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
@@ -7905,7 +8673,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01034",
+      "id": "IMPL_01033",
       "source": "PER_0001",
       "target": "CAR_0002",
       "predicate": "crm:P14i_performed",
@@ -7914,7 +8682,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01035",
+      "id": "IMPL_01034",
       "source": "CAR_0002",
       "target": "ORG_0007",
       "predicate": "crm:P14_carried_out_by",
@@ -7923,7 +8691,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01036",
+      "id": "IMPL_01035",
       "source": "PER_0001",
       "target": "CAR_0003",
       "predicate": "crm:P14i_performed",
@@ -7932,7 +8700,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01037",
+      "id": "IMPL_01036",
       "source": "CAR_0003",
       "target": "ORG_0034",
       "predicate": "crm:P14_carried_out_by",
@@ -7941,7 +8709,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01038",
+      "id": "IMPL_01037",
       "source": "PER_0001",
       "target": "CAR_0004",
       "predicate": "crm:P14i_performed",
@@ -7950,7 +8718,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01039",
+      "id": "IMPL_01038",
       "source": "CAR_0004",
       "target": "ORG_0004",
       "predicate": "crm:P14_carried_out_by",
@@ -7959,7 +8727,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01040",
+      "id": "IMPL_01039",
       "source": "PER_0001",
       "target": "CAR_0005",
       "predicate": "crm:P14i_performed",
@@ -7968,7 +8736,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01041",
+      "id": "IMPL_01040",
       "source": "CAR_0005",
       "target": "ORG_0022",
       "predicate": "crm:P14_carried_out_by",
@@ -7977,7 +8745,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01042",
+      "id": "IMPL_01041",
       "source": "PER_0001",
       "target": "CAR_0006",
       "predicate": "crm:P14i_performed",
@@ -7986,7 +8754,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01043",
+      "id": "IMPL_01042",
       "source": "CAR_0006",
       "target": "ORG_0001",
       "predicate": "crm:P14_carried_out_by",
@@ -7995,7 +8763,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01044",
+      "id": "IMPL_01043",
       "source": "PER_0001",
       "target": "CAR_0007",
       "predicate": "crm:P14i_performed",
@@ -8004,7 +8772,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01045",
+      "id": "IMPL_01044",
       "source": "CAR_0007",
       "target": "ORG_0037",
       "predicate": "crm:P14_carried_out_by",
@@ -8013,7 +8781,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01046",
+      "id": "IMPL_01045",
       "source": "CAR_0007",
       "target": "LOC_0046",
       "predicate": "crm:P7_took_place_at",
@@ -8022,7 +8790,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01047",
+      "id": "IMPL_01046",
       "source": "PER_0001",
       "target": "CAR_0008",
       "predicate": "crm:P14i_performed",
@@ -8031,7 +8799,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01048",
+      "id": "IMPL_01047",
       "source": "CAR_0008",
       "target": "ORG_0012",
       "predicate": "crm:P14_carried_out_by",
@@ -8040,7 +8808,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01049",
+      "id": "IMPL_01048",
       "source": "PER_0001",
       "target": "CAR_0009",
       "predicate": "crm:P14i_performed",
@@ -8049,7 +8817,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01050",
+      "id": "IMPL_01049",
       "source": "CAR_0009",
       "target": "ORG_0011",
       "predicate": "crm:P14_carried_out_by",
@@ -8058,7 +8826,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01051",
+      "id": "IMPL_01050",
       "source": "PER_0001",
       "target": "CAR_0010",
       "predicate": "crm:P14i_performed",
@@ -8067,7 +8835,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01052",
+      "id": "IMPL_01051",
       "source": "CAR_0010",
       "target": "ORG_0006",
       "predicate": "crm:P14_carried_out_by",
@@ -8076,7 +8844,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01053",
+      "id": "IMPL_01052",
       "source": "PER_0001",
       "target": "CAR_0011",
       "predicate": "crm:P14i_performed",
@@ -8085,7 +8853,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01054",
+      "id": "IMPL_01053",
       "source": "CAR_0011",
       "target": "ORG_0004",
       "predicate": "crm:P14_carried_out_by",
@@ -8094,7 +8862,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01055",
+      "id": "IMPL_01054",
       "source": "PER_0001",
       "target": "CAR_0012",
       "predicate": "crm:P14i_performed",
@@ -8103,16 +8871,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01056",
-      "source": "CAR_0012",
-      "target": "ORG_0038",
-      "predicate": "crm:P14_carried_out_by",
-      "predicate_label": "En organización",
-      "description": "Position at: PUDU. Cultural Data Lab",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01057",
+      "id": "IMPL_01055",
       "source": "PER_0001",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
@@ -8121,7 +8880,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01058",
+      "id": "IMPL_01056",
       "source": "CAR_0013",
       "target": "ORG_0008",
       "predicate": "crm:P14_carried_out_by",
@@ -8130,7 +8889,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01059",
+      "id": "IMPL_01057",
       "source": "PER_0001",
       "target": "CAR_0014",
       "predicate": "crm:P14i_performed",
@@ -8139,8 +8898,26 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01060",
+      "id": "IMPL_01058",
       "source": "CAR_0014",
+      "target": "ORG_0002",
+      "predicate": "crm:P14_carried_out_by",
+      "predicate_label": "En organización",
+      "description": "Position at: Museo Nacional de Bellas Artes (MNBA)",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01059",
+      "source": "PER_0001",
+      "target": "CAR_0015",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Desempeñó",
+      "description": "Position: Gestor de Proyectos Patrimoniales",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01060",
+      "source": "CAR_0015",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
       "predicate_label": "En organización",
@@ -8150,24 +8927,6 @@
     {
       "id": "IMPL_01061",
       "source": "PER_0001",
-      "target": "CAR_0015",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Desempeñó",
-      "description": "Position: Gestor de Proyectos Patrimoniales",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01062",
-      "source": "CAR_0015",
-      "target": "ORG_0002",
-      "predicate": "crm:P14_carried_out_by",
-      "predicate_label": "En organización",
-      "description": "Position at: Museo Nacional de Bellas Artes (MNBA)",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01063",
-      "source": "PER_0001",
       "target": "CAR_0016",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Desempeñó",
@@ -8175,7 +8934,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01064",
+      "id": "IMPL_01062",
       "source": "CAR_0016",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
@@ -8184,7 +8943,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01065",
+      "id": "IMPL_01063",
       "source": "PER_0001",
       "target": "CAR_0017",
       "predicate": "crm:P14i_performed",
@@ -8193,7 +8952,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01066",
+      "id": "IMPL_01064",
       "source": "CAR_0017",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
@@ -8202,7 +8961,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01067",
+      "id": "IMPL_01065",
       "source": "PER_0001",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8211,16 +8970,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01068",
-      "source": "[N/A]",
-      "target": "EXP_0001",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01069",
+      "id": "IMPL_01066",
       "source": "PER_0015",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8229,7 +8979,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01070",
+      "id": "IMPL_01067",
       "source": "PER_0016",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8238,7 +8988,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01071",
+      "id": "IMPL_01068",
       "source": "PER_0017",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8247,7 +8997,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01072",
+      "id": "IMPL_01069",
       "source": "PER_0018",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8256,7 +9006,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01073",
+      "id": "IMPL_01070",
       "source": "PER_0019",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
@@ -8265,16 +9015,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01074",
-      "source": "EXP_0001",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01075",
+      "id": "IMPL_01071",
       "source": "EXP_0001",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8283,7 +9024,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01076",
+      "id": "IMPL_01072",
       "source": "PER_0001",
       "target": "EXP_0001_M01",
       "predicate": "crm:P14i_performed",
@@ -8292,16 +9033,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01077",
-      "source": "[N/A]",
-      "target": "EXP_0001_M01",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado obra monumental Cristo y Magdalena",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01078",
+      "id": "IMPL_01073",
       "source": "PER_0015",
       "target": "EXP_0001_M01",
       "predicate": "crm:P14i_performed",
@@ -8310,7 +9042,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01079",
+      "id": "IMPL_01074",
       "source": "EXP_0001_M01",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8319,7 +9051,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01080",
+      "id": "IMPL_01075",
       "source": "EXP_0001_M01",
       "target": "LOC_0026",
       "predicate": "crm:P7_took_place_at",
@@ -8328,7 +9060,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01081",
+      "id": "IMPL_01076",
       "source": "PER_0001",
       "target": "EXP_0001_M02",
       "predicate": "crm:P14i_performed",
@@ -8337,16 +9069,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01082",
-      "source": "[N/A]",
-      "target": "EXP_0001_M02",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado y rescate obra José Tomás de Urmeneta",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01083",
+      "id": "IMPL_01077",
       "source": "PER_0015",
       "target": "EXP_0001_M02",
       "predicate": "crm:P14i_performed",
@@ -8355,7 +9078,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01084",
+      "id": "IMPL_01078",
       "source": "EXP_0001_M02",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8364,7 +9087,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01085",
+      "id": "IMPL_01079",
       "source": "EXP_0001_M02",
       "target": "LOC_0027",
       "predicate": "crm:P7_took_place_at",
@@ -8373,7 +9096,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01086",
+      "id": "IMPL_01080",
       "source": "PER_0001",
       "target": "EXP_0001_M03",
       "predicate": "crm:P14i_performed",
@@ -8382,16 +9105,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01087",
-      "source": "[N/A]",
-      "target": "EXP_0001_M03",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado alta complejidad obras Palacio Cousiño",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01088",
+      "id": "IMPL_01081",
       "source": "PER_0015",
       "target": "EXP_0001_M03",
       "predicate": "crm:P14i_performed",
@@ -8400,7 +9114,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01089",
+      "id": "IMPL_01082",
       "source": "EXP_0001_M03",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8409,7 +9123,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01090",
+      "id": "IMPL_01083",
       "source": "EXP_0001_M03",
       "target": "LOC_0028",
       "predicate": "crm:P7_took_place_at",
@@ -8418,7 +9132,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01091",
+      "id": "IMPL_01084",
       "source": "PER_0001",
       "target": "EXP_0001_M04",
       "predicate": "crm:P14i_performed",
@@ -8427,16 +9141,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01092",
-      "source": "[N/A]",
-      "target": "EXP_0001_M04",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01093",
+      "id": "IMPL_01085",
       "source": "PER_0015",
       "target": "EXP_0001_M04",
       "predicate": "crm:P14i_performed",
@@ -8445,7 +9150,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01094",
+      "id": "IMPL_01086",
       "source": "EXP_0001_M04",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8454,7 +9159,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01095",
+      "id": "IMPL_01087",
       "source": "EXP_0001_M04",
       "target": "LOC_0029",
       "predicate": "crm:P7_took_place_at",
@@ -8463,7 +9168,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01096",
+      "id": "IMPL_01088",
       "source": "PER_0001",
       "target": "EXP_0001_M05",
       "predicate": "crm:P14i_performed",
@@ -8472,16 +9177,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01097",
-      "source": "[N/A]",
-      "target": "EXP_0001_M05",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Vitacura (5 obras)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01098",
+      "id": "IMPL_01089",
       "source": "PER_0015",
       "target": "EXP_0001_M05",
       "predicate": "crm:P14i_performed",
@@ -8490,7 +9186,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01099",
+      "id": "IMPL_01090",
       "source": "EXP_0001_M05",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8499,7 +9195,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01100",
+      "id": "IMPL_01091",
       "source": "EXP_0001_M05",
       "target": "LOC_0030",
       "predicate": "crm:P7_took_place_at",
@@ -8508,7 +9204,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01101",
+      "id": "IMPL_01092",
       "source": "PER_0001",
       "target": "EXP_0001_M06",
       "predicate": "crm:P14i_performed",
@@ -8517,16 +9213,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01102",
-      "source": "[N/A]",
-      "target": "EXP_0001_M06",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Calera de Tango (5 obras)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01103",
+      "id": "IMPL_01093",
       "source": "PER_0015",
       "target": "EXP_0001_M06",
       "predicate": "crm:P14i_performed",
@@ -8535,7 +9222,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01104",
+      "id": "IMPL_01094",
       "source": "EXP_0001_M06",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8544,7 +9231,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01105",
+      "id": "IMPL_01095",
       "source": "EXP_0001_M06",
       "target": "LOC_0031",
       "predicate": "crm:P7_took_place_at",
@@ -8553,7 +9240,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01106",
+      "id": "IMPL_01096",
       "source": "PER_0001",
       "target": "EXP_0001_M07",
       "predicate": "crm:P14i_performed",
@@ -8562,16 +9249,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01107",
-      "source": "[N/A]",
-      "target": "EXP_0001_M07",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Recoleta (1 obra)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01108",
+      "id": "IMPL_01097",
       "source": "PER_0015",
       "target": "EXP_0001_M07",
       "predicate": "crm:P14i_performed",
@@ -8580,7 +9258,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01109",
+      "id": "IMPL_01098",
       "source": "EXP_0001_M07",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8589,7 +9267,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01110",
+      "id": "IMPL_01099",
       "source": "EXP_0001_M07",
       "target": "LOC_0032",
       "predicate": "crm:P7_took_place_at",
@@ -8598,7 +9276,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01111",
+      "id": "IMPL_01100",
       "source": "PER_0001",
       "target": "EXP_0001_M08",
       "predicate": "crm:P14i_performed",
@@ -8607,16 +9285,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01112",
-      "source": "[N/A]",
-      "target": "EXP_0001_M08",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Huechuraba (1 obra)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01113",
+      "id": "IMPL_01101",
       "source": "PER_0015",
       "target": "EXP_0001_M08",
       "predicate": "crm:P14i_performed",
@@ -8625,7 +9294,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01114",
+      "id": "IMPL_01102",
       "source": "EXP_0001_M08",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8634,7 +9303,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01115",
+      "id": "IMPL_01103",
       "source": "EXP_0001_M08",
       "target": "LOC_0033",
       "predicate": "crm:P7_took_place_at",
@@ -8643,7 +9312,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01116",
+      "id": "IMPL_01104",
       "source": "PER_0001",
       "target": "EXP_0001_M09",
       "predicate": "crm:P14i_performed",
@@ -8652,16 +9321,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01117",
-      "source": "[N/A]",
-      "target": "EXP_0001_M09",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Providencia (1 obra)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01118",
+      "id": "IMPL_01105",
       "source": "PER_0015",
       "target": "EXP_0001_M09",
       "predicate": "crm:P14i_performed",
@@ -8670,7 +9330,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01119",
+      "id": "IMPL_01106",
       "source": "EXP_0001_M09",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8679,7 +9339,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01120",
+      "id": "IMPL_01107",
       "source": "EXP_0001_M09",
       "target": "LOC_0034",
       "predicate": "crm:P7_took_place_at",
@@ -8688,7 +9348,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01121",
+      "id": "IMPL_01108",
       "source": "PER_0001",
       "target": "EXP_0001_M10",
       "predicate": "crm:P14i_performed",
@@ -8697,16 +9357,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01122",
-      "source": "[N/A]",
-      "target": "EXP_0001_M10",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Las Condes (2 obras)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01123",
+      "id": "IMPL_01109",
       "source": "PER_0015",
       "target": "EXP_0001_M10",
       "predicate": "crm:P14i_performed",
@@ -8715,7 +9366,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01124",
+      "id": "IMPL_01110",
       "source": "EXP_0001_M10",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8724,7 +9375,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01125",
+      "id": "IMPL_01111",
       "source": "EXP_0001_M10",
       "target": "LOC_0035",
       "predicate": "crm:P7_took_place_at",
@@ -8733,7 +9384,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01126",
+      "id": "IMPL_01112",
       "source": "PER_0001",
       "target": "EXP_0001_M11",
       "predicate": "crm:P14i_performed",
@@ -8742,16 +9393,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01127",
-      "source": "[N/A]",
-      "target": "EXP_0001_M11",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Padre Hurtado (1 obra)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01128",
+      "id": "IMPL_01113",
       "source": "PER_0015",
       "target": "EXP_0001_M11",
       "predicate": "crm:P14i_performed",
@@ -8760,7 +9402,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01129",
+      "id": "IMPL_01114",
       "source": "EXP_0001_M11",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8769,7 +9411,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01130",
+      "id": "IMPL_01115",
       "source": "EXP_0001_M11",
       "target": "LOC_0036",
       "predicate": "crm:P7_took_place_at",
@@ -8778,7 +9420,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01131",
+      "id": "IMPL_01116",
       "source": "PER_0001",
       "target": "EXP_0001_M12",
       "predicate": "crm:P14i_performed",
@@ -8787,16 +9429,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01132",
-      "source": "[N/A]",
-      "target": "EXP_0001_M12",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Graneros (2 obras)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01133",
+      "id": "IMPL_01117",
       "source": "PER_0018",
       "target": "EXP_0001_M12",
       "predicate": "crm:P14i_performed",
@@ -8805,7 +9438,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01134",
+      "id": "IMPL_01118",
       "source": "EXP_0001_M12",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8814,7 +9447,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01135",
+      "id": "IMPL_01119",
       "source": "EXP_0001_M12",
       "target": "LOC_0037",
       "predicate": "crm:P7_took_place_at",
@@ -8823,7 +9456,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01136",
+      "id": "IMPL_01120",
       "source": "PER_0001",
       "target": "EXP_0001_M13",
       "predicate": "crm:P14i_performed",
@@ -8832,16 +9465,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01137",
-      "source": "[N/A]",
-      "target": "EXP_0001_M13",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Traslado Colección Privada Nancagua (1 obra)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01138",
+      "id": "IMPL_01121",
       "source": "PER_0015",
       "target": "EXP_0001_M13",
       "predicate": "crm:P14i_performed",
@@ -8850,7 +9474,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01139",
+      "id": "IMPL_01122",
       "source": "EXP_0001_M13",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -8859,7 +9483,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01140",
+      "id": "IMPL_01123",
       "source": "EXP_0001_M13",
       "target": "LOC_0038",
       "predicate": "crm:P7_took_place_at",
@@ -8868,7 +9492,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01141",
+      "id": "IMPL_01124",
       "source": "PER_0001",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -8877,7 +9501,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01142",
+      "id": "IMPL_01125",
       "source": "PER_0008",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -8886,7 +9510,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01143",
+      "id": "IMPL_01126",
       "source": "PER_0031",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -8895,7 +9519,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01144",
+      "id": "IMPL_01127",
       "source": "PER_0032",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -8904,7 +9528,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01145",
+      "id": "IMPL_01128",
       "source": "EXP_0002",
       "target": "LOC_0020",
       "predicate": "crm:P7_took_place_at",
@@ -8913,7 +9537,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01146",
+      "id": "IMPL_01129",
       "source": "EXP_0002",
       "target": "LOC_0055",
       "predicate": "crm:P7_took_place_at",
@@ -8922,7 +9546,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01147",
+      "id": "IMPL_01130",
       "source": "PER_0001",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8931,7 +9555,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01148",
+      "id": "IMPL_01131",
       "source": "PER_0004",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8940,7 +9564,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01149",
+      "id": "IMPL_01132",
       "source": "PER_0026",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8949,7 +9573,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01150",
+      "id": "IMPL_01133",
       "source": "PER_0027",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8958,7 +9582,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01151",
+      "id": "IMPL_01134",
       "source": "PER_0028",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8967,7 +9591,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01152",
+      "id": "IMPL_01135",
       "source": "PER_0029",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8976,7 +9600,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01153",
+      "id": "IMPL_01136",
       "source": "PER_0030",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -8985,16 +9609,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01154",
-      "source": "EXP_0003",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01155",
+      "id": "IMPL_01137",
       "source": "EXP_0003",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -9003,7 +9618,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01156",
+      "id": "IMPL_01138",
       "source": "PER_0001",
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
@@ -9012,7 +9627,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01157",
+      "id": "IMPL_01139",
       "source": "PER_0004",
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
@@ -9021,7 +9636,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01158",
+      "id": "IMPL_01140",
       "source": "[Varios]",
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
@@ -9030,7 +9645,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01159",
+      "id": "IMPL_01141",
       "source": "EXP_0004",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -9039,7 +9654,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01160",
+      "id": "IMPL_01142",
       "source": "EXP_0004",
       "target": "LOC_0039",
       "predicate": "crm:P7_took_place_at",
@@ -9048,7 +9663,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01161",
+      "id": "IMPL_01143",
       "source": "PER_0001",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -9057,16 +9672,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01162",
-      "source": "[N/A]",
-      "target": "EXP_0005",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: La segunda naturaleza. Colección CCU",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01163",
+      "id": "IMPL_01144",
       "source": "PER_0033",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -9075,7 +9681,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01164",
+      "id": "IMPL_01145",
       "source": "PER_0034",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -9084,7 +9690,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01165",
+      "id": "IMPL_01146",
       "source": "PER_0035",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -9093,16 +9699,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01166",
-      "source": "EXP_0005",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01167",
+      "id": "IMPL_01147",
       "source": "EXP_0005",
       "target": "LOC_0022",
       "predicate": "crm:P7_took_place_at",
@@ -9111,7 +9708,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01168",
+      "id": "IMPL_01148",
       "source": "PER_0001",
       "target": "EXP_0006",
       "predicate": "crm:P14i_performed",
@@ -9120,16 +9717,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01169",
-      "source": "[N/A]",
-      "target": "EXP_0006",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: A 30 años de Rodrigo Rojas de Negri",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01170",
+      "id": "IMPL_01149",
       "source": "PER_0022",
       "target": "EXP_0006",
       "predicate": "crm:P14i_performed",
@@ -9138,7 +9726,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01171",
+      "id": "IMPL_01150",
       "source": "EXP_0006",
       "target": "LOC_0050",
       "predicate": "crm:P7_took_place_at",
@@ -9147,7 +9735,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01172",
+      "id": "IMPL_01151",
       "source": "EXP_0006",
       "target": "LOC_0023",
       "predicate": "crm:P7_took_place_at",
@@ -9156,7 +9744,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01173",
+      "id": "IMPL_01152",
       "source": "PER_0001",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -9165,7 +9753,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01174",
+      "id": "IMPL_01153",
       "source": "PER_0011",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -9174,7 +9762,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01175",
+      "id": "IMPL_01154",
       "source": "PER_0022",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -9183,7 +9771,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01176",
+      "id": "IMPL_01155",
       "source": "EXP_0007",
       "target": "LOC_0023",
       "predicate": "crm:P7_took_place_at",
@@ -9192,7 +9780,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01177",
+      "id": "IMPL_01156",
       "source": "EXP_0007",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -9201,7 +9789,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01178",
+      "id": "IMPL_01157",
       "source": "PER_0001",
       "target": "EXP_0008",
       "predicate": "crm:P14i_performed",
@@ -9210,7 +9798,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01179",
+      "id": "IMPL_01158",
       "source": "PER_0008",
       "target": "EXP_0008",
       "predicate": "crm:P14i_performed",
@@ -9219,7 +9807,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01180",
+      "id": "IMPL_01159",
       "source": "53 Artistas emergentes UCH",
       "target": "EXP_0008",
       "predicate": "crm:P14i_performed",
@@ -9228,7 +9816,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01181",
+      "id": "IMPL_01160",
       "source": "EXP_0008",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -9237,7 +9825,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01182",
+      "id": "IMPL_01161",
       "source": "EXP_0008",
       "target": "LOC_0003",
       "predicate": "crm:P7_took_place_at",
@@ -9246,7 +9834,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01183",
+      "id": "IMPL_01162",
       "source": "PER_0001",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -9255,7 +9843,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01184",
+      "id": "IMPL_01163",
       "source": "PER_0011",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -9264,7 +9852,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01185",
+      "id": "IMPL_01164",
       "source": "PER_0023",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -9273,16 +9861,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01186",
-      "source": "EXP_0009",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01187",
+      "id": "IMPL_01165",
       "source": "EXP_0009",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -9291,7 +9870,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01188",
+      "id": "IMPL_01166",
       "source": "PER_0001",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9300,16 +9879,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01189",
-      "source": "[N/A]",
-      "target": "EXP_0010",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01190",
+      "id": "IMPL_01167",
       "source": "PER_0021",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9318,7 +9888,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01191",
+      "id": "IMPL_01168",
       "source": "PER_0036",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9327,7 +9897,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01192",
+      "id": "IMPL_01169",
       "source": "PER_0037",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9336,7 +9906,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01193",
+      "id": "IMPL_01170",
       "source": "PER_0038",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9345,7 +9915,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01194",
+      "id": "IMPL_01171",
       "source": "PER_0039",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -9354,7 +9924,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01195",
+      "id": "IMPL_01172",
       "source": "EXP_0010",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -9363,7 +9933,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01196",
+      "id": "IMPL_01173",
       "source": "EXP_0010",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -9372,7 +9942,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01197",
+      "id": "IMPL_01174",
       "source": "PER_0001",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9381,16 +9951,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01198",
-      "source": "[N/A]",
-      "target": "EXP_0010_1",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01199",
+      "id": "IMPL_01175",
       "source": "PER_0021",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9399,7 +9960,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01200",
+      "id": "IMPL_01176",
       "source": "PER_0036",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9408,7 +9969,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01201",
+      "id": "IMPL_01177",
       "source": "PER_0037",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9417,7 +9978,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01202",
+      "id": "IMPL_01178",
       "source": "PER_0038",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9426,7 +9987,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01203",
+      "id": "IMPL_01179",
       "source": "PER_0039",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -9435,7 +9996,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01204",
+      "id": "IMPL_01180",
       "source": "EXP_0010_1",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -9444,7 +10005,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01205",
+      "id": "IMPL_01181",
       "source": "EXP_0010_1",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -9453,7 +10014,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01206",
+      "id": "IMPL_01182",
       "source": "PER_0001",
       "target": "EXP_0011_01",
       "predicate": "crm:P14i_performed",
@@ -9462,16 +10023,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01207",
-      "source": "[N/A]",
-      "target": "EXP_0011_01",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Ñuble)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01208",
+      "id": "IMPL_01183",
       "source": "PER_0020",
       "target": "EXP_0011_01",
       "predicate": "crm:P14i_performed",
@@ -9480,7 +10032,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01209",
+      "id": "IMPL_01184",
       "source": "EXP_0011_01",
       "target": "LOC_0057",
       "predicate": "crm:P7_took_place_at",
@@ -9489,7 +10041,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01210",
+      "id": "IMPL_01185",
       "source": "EXP_0011_01",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -9498,7 +10050,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01211",
+      "id": "IMPL_01186",
       "source": "PER_0001",
       "target": "EXP_0011_02",
       "predicate": "crm:P14i_performed",
@@ -9507,16 +10059,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01212",
-      "source": "[N/A]",
-      "target": "EXP_0011_02",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Biobío)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01213",
+      "id": "IMPL_01187",
       "source": "PER_0020",
       "target": "EXP_0011_02",
       "predicate": "crm:P14i_performed",
@@ -9525,7 +10068,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01214",
+      "id": "IMPL_01188",
       "source": "EXP_0011_02",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -9534,7 +10077,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01215",
+      "id": "IMPL_01189",
       "source": "EXP_0011_02",
       "target": "LOC_0057",
       "predicate": "crm:P7_took_place_at",
@@ -9543,7 +10086,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01216",
+      "id": "IMPL_01190",
       "source": "PER_0001",
       "target": "EXP_0011_03",
       "predicate": "crm:P14i_performed",
@@ -9552,16 +10095,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01217",
-      "source": "[N/A]",
-      "target": "EXP_0011_03",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Maule)",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01218",
+      "id": "IMPL_01191",
       "source": "PER_0020",
       "target": "EXP_0011_03",
       "predicate": "crm:P14i_performed",
@@ -9570,7 +10104,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01219",
+      "id": "IMPL_01192",
       "source": "EXP_0011_03",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -9579,7 +10113,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01220",
+      "id": "IMPL_01193",
       "source": "EXP_0011_03",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -9588,7 +10122,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01221",
+      "id": "IMPL_01194",
       "source": "PER_0001",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9597,16 +10131,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01222",
-      "source": "[N/A]",
-      "target": "EXP_0012",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Crisis, crisis, crisis: La normalidad de la emergencia",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01223",
+      "id": "IMPL_01195",
       "source": "PER_0040",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9615,7 +10140,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01224",
+      "id": "IMPL_01196",
       "source": "PER_0041",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9624,7 +10149,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01225",
+      "id": "IMPL_01197",
       "source": "PER_0042",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9633,7 +10158,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01226",
+      "id": "IMPL_01198",
       "source": "PER_0043",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9642,7 +10167,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01227",
+      "id": "IMPL_01199",
       "source": "Colección MUSAC",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -9651,16 +10176,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01228",
-      "source": "EXP_0012",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01229",
+      "id": "IMPL_01200",
       "source": "EXP_0012",
       "target": "LOC_0021",
       "predicate": "crm:P7_took_place_at",
@@ -9669,7 +10185,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01230",
+      "id": "IMPL_01201",
       "source": "PER_0001",
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
@@ -9678,16 +10194,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01231",
-      "source": "[N/A]",
-      "target": "EXP_0013",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Co-curó",
-      "description": "Exhibition: Sonata: Exposición Individual de Wladymir Bernechea",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01232",
+      "id": "IMPL_01202",
       "source": "PER_0031",
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
@@ -9696,16 +10203,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01233",
-      "source": "EXP_0013",
-      "target": "[N/A]",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: [N/A]",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01234",
+      "id": "IMPL_01203",
       "source": "EXP_0013",
       "target": "LOC_0056",
       "predicate": "crm:P7_took_place_at",
@@ -9714,7 +10212,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01235",
+      "id": "IMPL_01204",
       "source": "PER_0038",
       "target": "EXP_0014",
       "predicate": "crm:P14i_performed",
@@ -9723,7 +10221,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01236",
+      "id": "IMPL_01205",
       "source": "PER_0038",
       "target": "EXP_0014",
       "predicate": "crm:P14i_performed",
@@ -9732,7 +10230,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01237",
+      "id": "IMPL_01206",
       "source": "PER_0001",
       "target": "COM_0001",
       "predicate": "crm:P14i_performed",
@@ -9741,7 +10239,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01238",
+      "id": "IMPL_01207",
       "source": "COM_0001",
       "target": "ORG_0003",
       "predicate": "crm:P61_occurred_at",
@@ -9750,7 +10248,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01239",
+      "id": "IMPL_01208",
       "source": "PER_0001",
       "target": "COM_0002",
       "predicate": "crm:P14i_performed",
@@ -9759,7 +10257,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01240",
+      "id": "IMPL_01209",
       "source": "COM_0002",
       "target": "ORG_0007",
       "predicate": "crm:P61_occurred_at",
@@ -9768,7 +10266,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01241",
+      "id": "IMPL_01210",
       "source": "PER_0001",
       "target": "COM_0003",
       "predicate": "crm:P14i_performed",
@@ -9777,7 +10275,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01242",
+      "id": "IMPL_01211",
       "source": "COM_0003",
       "target": "ORG_0004",
       "predicate": "crm:P61_occurred_at",
@@ -9786,7 +10284,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01243",
+      "id": "IMPL_01212",
       "source": "PER_0001",
       "target": "COM_0004",
       "predicate": "crm:P14i_performed",
@@ -9795,7 +10293,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01244",
+      "id": "IMPL_01213",
       "source": "COM_0004",
       "target": "ORG_0004",
       "predicate": "crm:P61_occurred_at",
@@ -9804,7 +10302,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01245",
+      "id": "IMPL_01214",
       "source": "PER_0001",
       "target": "COM_0005",
       "predicate": "crm:P14i_performed",
@@ -9813,7 +10311,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01246",
+      "id": "IMPL_01215",
       "source": "COM_0005",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -9822,7 +10320,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01247",
+      "id": "IMPL_01216",
       "source": "PER_0001",
       "target": "COM_0006",
       "predicate": "crm:P14i_performed",
@@ -9831,7 +10329,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01248",
+      "id": "IMPL_01217",
       "source": "COM_0006",
       "target": "ORG_0032",
       "predicate": "crm:P61_occurred_at",
@@ -9840,7 +10338,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01249",
+      "id": "IMPL_01218",
       "source": "PER_0001",
       "target": "COM_0007",
       "predicate": "crm:P14i_performed",
@@ -9849,7 +10347,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01250",
+      "id": "IMPL_01219",
       "source": "COM_0007",
       "target": "ORG_0030",
       "predicate": "crm:P61_occurred_at",
@@ -9858,7 +10356,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01251",
+      "id": "IMPL_01220",
       "source": "PER_0001",
       "target": "COM_0008",
       "predicate": "crm:P14i_performed",
@@ -9867,7 +10365,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01252",
+      "id": "IMPL_01221",
       "source": "COM_0008",
       "target": "ORG_0003",
       "predicate": "crm:P61_occurred_at",
@@ -9876,7 +10374,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01253",
+      "id": "IMPL_01222",
       "source": "PER_0001",
       "target": "COM_0009",
       "predicate": "crm:P14i_performed",
@@ -9885,7 +10383,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01254",
+      "id": "IMPL_01223",
       "source": "COM_0009",
       "target": "ORG_0004",
       "predicate": "crm:P61_occurred_at",
@@ -9894,7 +10392,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01255",
+      "id": "IMPL_01224",
       "source": "PER_0001",
       "target": "COM_0010",
       "predicate": "crm:P14i_performed",
@@ -9903,7 +10401,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01256",
+      "id": "IMPL_01225",
       "source": "COM_0010",
       "target": "ORG_0033",
       "predicate": "crm:P61_occurred_at",
@@ -9912,7 +10410,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01257",
+      "id": "IMPL_01226",
       "source": "PER_0001",
       "target": "COM_0011",
       "predicate": "crm:P14i_performed",
@@ -9921,7 +10419,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01258",
+      "id": "IMPL_01227",
       "source": "COM_0011",
       "target": "ORG_0031",
       "predicate": "crm:P61_occurred_at",
@@ -9930,7 +10428,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01259",
+      "id": "IMPL_01228",
       "source": "PER_0001",
       "target": "COM_0012",
       "predicate": "crm:P14i_performed",
@@ -9939,7 +10437,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01260",
+      "id": "IMPL_01229",
       "source": "COM_0012",
       "target": "ORG_0026",
       "predicate": "crm:P61_occurred_at",
@@ -9948,7 +10446,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01261",
+      "id": "IMPL_01230",
       "source": "PER_0001",
       "target": "COM_0013",
       "predicate": "crm:P14i_performed",
@@ -9957,7 +10455,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01262",
+      "id": "IMPL_01231",
       "source": "COM_0013",
       "target": "ORG_0010",
       "predicate": "crm:P61_occurred_at",
@@ -9966,7 +10464,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01263",
+      "id": "IMPL_01232",
       "source": "PER_0001",
       "target": "COM_0014",
       "predicate": "crm:P14i_performed",
@@ -9975,7 +10473,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01264",
+      "id": "IMPL_01233",
       "source": "COM_0014",
       "target": "ORG_0007",
       "predicate": "crm:P61_occurred_at",
@@ -9984,7 +10482,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01265",
+      "id": "IMPL_01234",
       "source": "PER_0001",
       "target": "COM_0015",
       "predicate": "crm:P14i_performed",
@@ -9993,7 +10491,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01266",
+      "id": "IMPL_01235",
       "source": "COM_0015",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10002,7 +10500,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01267",
+      "id": "IMPL_01236",
       "source": "PER_0001",
       "target": "COM_0016",
       "predicate": "crm:P14i_performed",
@@ -10011,7 +10509,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01268",
+      "id": "IMPL_01237",
       "source": "COM_0016",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10020,7 +10518,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01269",
+      "id": "IMPL_01238",
       "source": "PER_0001",
       "target": "COM_0017",
       "predicate": "crm:P14i_performed",
@@ -10029,7 +10527,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01270",
+      "id": "IMPL_01239",
       "source": "COM_0017",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10038,7 +10536,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01271",
+      "id": "IMPL_01240",
       "source": "PER_0001",
       "target": "COM_0018",
       "predicate": "crm:P14i_performed",
@@ -10047,7 +10545,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01272",
+      "id": "IMPL_01241",
       "source": "COM_0018",
       "target": "ORG_0003",
       "predicate": "crm:P61_occurred_at",
@@ -10056,7 +10554,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01273",
+      "id": "IMPL_01242",
       "source": "PER_0001",
       "target": "COM_0019",
       "predicate": "crm:P14i_performed",
@@ -10065,7 +10563,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01274",
+      "id": "IMPL_01243",
       "source": "COM_0019",
       "target": "ORG_0013",
       "predicate": "crm:P61_occurred_at",
@@ -10074,7 +10572,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01275",
+      "id": "IMPL_01244",
       "source": "PER_0001",
       "target": "COM_0020",
       "predicate": "crm:P14i_performed",
@@ -10083,7 +10581,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01276",
+      "id": "IMPL_01245",
       "source": "COM_0020",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10092,7 +10590,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01277",
+      "id": "IMPL_01246",
       "source": "PER_0001",
       "target": "COM_0021",
       "predicate": "crm:P14i_performed",
@@ -10101,7 +10599,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01278",
+      "id": "IMPL_01247",
       "source": "COM_0021",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10110,7 +10608,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01279",
+      "id": "IMPL_01248",
       "source": "PER_0001",
       "target": "COM_0022",
       "predicate": "crm:P14i_performed",
@@ -10119,7 +10617,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01280",
+      "id": "IMPL_01249",
       "source": "COM_0022",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10128,7 +10626,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01281",
+      "id": "IMPL_01250",
       "source": "PER_0001",
       "target": "COM_0023",
       "predicate": "crm:P14i_performed",
@@ -10137,7 +10635,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01282",
+      "id": "IMPL_01251",
       "source": "COM_0023",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10146,7 +10644,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01283",
+      "id": "IMPL_01252",
       "source": "PER_0001",
       "target": "COM_0024",
       "predicate": "crm:P14i_performed",
@@ -10155,7 +10653,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01284",
+      "id": "IMPL_01253",
       "source": "COM_0024",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10164,7 +10662,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01285",
+      "id": "IMPL_01254",
       "source": "PER_0001",
       "target": "COM_0025",
       "predicate": "crm:P14i_performed",
@@ -10173,7 +10671,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01286",
+      "id": "IMPL_01255",
       "source": "COM_0025",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10182,7 +10680,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01287",
+      "id": "IMPL_01256",
       "source": "PER_0001",
       "target": "COM_0026",
       "predicate": "crm:P14i_performed",
@@ -10191,7 +10689,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01288",
+      "id": "IMPL_01257",
       "source": "COM_0026",
       "target": "ORG_0006",
       "predicate": "crm:P61_occurred_at",
@@ -10200,7 +10698,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01289",
+      "id": "IMPL_01258",
       "source": "PER_0001",
       "target": "COM_0027",
       "predicate": "crm:P14i_performed",
@@ -10209,7 +10707,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01290",
+      "id": "IMPL_01259",
       "source": "COM_0027",
       "target": "ORG_0002",
       "predicate": "crm:P61_occurred_at",
@@ -10218,7 +10716,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01291",
+      "id": "IMPL_01260",
       "source": "PER_0001",
       "target": "PUB_0001",
       "predicate": "crm:P108_has_produced",
@@ -10227,7 +10725,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01292",
+      "id": "IMPL_01261",
       "source": "PER_0001",
       "target": "PUB_0002",
       "predicate": "crm:P108_has_produced",
@@ -10236,7 +10734,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01293",
+      "id": "IMPL_01262",
       "source": "PER_0001",
       "target": "PUB_0003",
       "predicate": "crm:P108_has_produced",
@@ -10245,7 +10743,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01294",
+      "id": "IMPL_01263",
       "source": "PER_0001",
       "target": "PUB_0004",
       "predicate": "crm:P108_has_produced",
@@ -10254,7 +10752,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01295",
+      "id": "IMPL_01264",
       "source": "PER_0001",
       "target": "PUB_0005",
       "predicate": "crm:P108_has_produced",
@@ -10263,7 +10761,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01296",
+      "id": "IMPL_01265",
       "source": "PER_0001",
       "target": "PUB_0006",
       "predicate": "crm:P108_has_produced",
@@ -10272,7 +10770,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01297",
+      "id": "IMPL_01266",
       "source": "PER_0001",
       "target": "PUB_0007",
       "predicate": "crm:P108_has_produced",
@@ -10281,7 +10779,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01298",
+      "id": "IMPL_01267",
       "source": "PER_0001",
       "target": "PUB_0008",
       "predicate": "crm:P108_has_produced",
@@ -10290,7 +10788,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01299",
+      "id": "IMPL_01268",
       "source": "PER_0001",
       "target": "PUB_0009",
       "predicate": "crm:P108_has_produced",
@@ -10299,7 +10797,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01300",
+      "id": "IMPL_01269",
       "source": "PER_0001",
       "target": "PUB_0010",
       "predicate": "crm:P108_has_produced",
@@ -10308,7 +10806,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01301",
+      "id": "IMPL_01270",
       "source": "PER_0001",
       "target": "PUB_0011",
       "predicate": "crm:P108_has_produced",
@@ -10317,7 +10815,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01302",
+      "id": "IMPL_01271",
       "source": "PER_0001",
       "target": "PUB_0012",
       "predicate": "crm:P108_has_produced",
@@ -10326,7 +10824,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01303",
+      "id": "IMPL_01272",
       "source": "PER_0001",
       "target": "PUB_0013",
       "predicate": "crm:P108_has_produced",
@@ -10335,7 +10833,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01304",
+      "id": "IMPL_01273",
       "source": "PER_0001",
       "target": "PUB_0014",
       "predicate": "crm:P108_has_produced",
@@ -10344,7 +10842,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01305",
+      "id": "IMPL_01274",
       "source": "PER_0001",
       "target": "PUB_0015",
       "predicate": "crm:P108_has_produced",
@@ -10353,7 +10851,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01306",
+      "id": "IMPL_01275",
       "source": "PER_0001",
       "target": "PUB_0016",
       "predicate": "crm:P108_has_produced",
@@ -10362,7 +10860,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01307",
+      "id": "IMPL_01276",
       "source": "PER_0001",
       "target": "PUB_0017",
       "predicate": "crm:P108_has_produced",
@@ -10371,7 +10869,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01308",
+      "id": "IMPL_01277",
       "source": "PER_0001",
       "target": "PUB_0018",
       "predicate": "crm:P108_has_produced",
@@ -10380,7 +10878,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01309",
+      "id": "IMPL_01278",
       "source": "PER_0001",
       "target": "PRJ_0001",
       "predicate": "crm:P14i_performed",
@@ -10389,7 +10887,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01310",
+      "id": "IMPL_01279",
       "source": "PER_0001",
       "target": "PRJ_0002",
       "predicate": "crm:P14i_performed",
@@ -10398,7 +10896,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01311",
+      "id": "IMPL_01280",
       "source": "PER_0001",
       "target": "PRJ_0003",
       "predicate": "crm:P14i_performed",
@@ -10407,7 +10905,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01312",
+      "id": "IMPL_01281",
       "source": "PER_0001",
       "target": "PRJ_0004",
       "predicate": "crm:P14i_performed",
@@ -10416,7 +10914,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01313",
+      "id": "IMPL_01282",
       "source": "PER_0001",
       "target": "PRJ_0005",
       "predicate": "crm:P14i_performed",
@@ -10425,7 +10923,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01314",
+      "id": "IMPL_01283",
       "source": "PER_0001",
       "target": "PRJ_0006",
       "predicate": "crm:P14i_performed",
@@ -10434,7 +10932,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01315",
+      "id": "IMPL_01284",
       "source": "PER_0001",
       "target": "PRJ_0007",
       "predicate": "crm:P14i_performed",
@@ -10443,7 +10941,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01316",
+      "id": "IMPL_01285",
       "source": "PER_0001",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
@@ -10452,7 +10950,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01317",
+      "id": "IMPL_01286",
       "source": "PER_0001",
       "target": "PRJ_0008_N01",
       "predicate": "crm:P14i_performed",
@@ -10461,7 +10959,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01318",
+      "id": "IMPL_01287",
       "source": "PER_0001",
       "target": "PRJ_0008_N02",
       "predicate": "crm:P14i_performed",
@@ -10470,7 +10968,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01319",
+      "id": "IMPL_01288",
       "source": "PER_0001",
       "target": "PRJ_0008_N03",
       "predicate": "crm:P14i_performed",
@@ -10479,7 +10977,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01320",
+      "id": "IMPL_01289",
       "source": "PER_0001",
       "target": "PRJ_0008_N04",
       "predicate": "crm:P14i_performed",
@@ -10488,7 +10986,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01321",
+      "id": "IMPL_01290",
       "source": "PER_0001",
       "target": "PRJ_0009",
       "predicate": "crm:P14i_performed",
@@ -10497,7 +10995,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01322",
+      "id": "IMPL_01291",
       "source": "PER_0001",
       "target": "PRJ_0010",
       "predicate": "crm:P14i_performed",
@@ -10506,7 +11004,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01323",
+      "id": "IMPL_01292",
       "source": "PER_0001",
       "target": "PRJ_0011",
       "predicate": "crm:P14i_performed",
@@ -10515,7 +11013,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01324",
+      "id": "IMPL_01293",
       "source": "PER_0001",
       "target": "PRJ_0012",
       "predicate": "crm:P14i_performed",
@@ -10524,7 +11022,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01325",
+      "id": "IMPL_01294",
       "source": "PER_0001",
       "target": "PRJ_0013",
       "predicate": "crm:P14i_performed",
@@ -10533,7 +11031,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01326",
+      "id": "IMPL_01295",
       "source": "PER_0001",
       "target": "PRJ_0014",
       "predicate": "crm:P14i_performed",
@@ -10542,7 +11040,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01327",
+      "id": "IMPL_01296",
       "source": "PER_0001",
       "target": "PRJ_0015",
       "predicate": "crm:P14i_performed",
@@ -10551,7 +11049,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01328",
+      "id": "IMPL_01297",
       "source": "PER_0001",
       "target": "PRJ_0016",
       "predicate": "crm:P14i_performed",
@@ -10560,7 +11058,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01329",
+      "id": "IMPL_01298",
       "source": "PER_0009",
       "target": "PRJ_0017",
       "predicate": "crm:P14i_performed",
@@ -10569,7 +11067,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01330",
+      "id": "IMPL_01299",
       "source": "PER_0001",
       "target": "DIG_0001",
       "predicate": "crm:P14i_performed",
@@ -10578,16 +11076,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01331",
-      "source": "PER_0001",
-      "target": "DIG_0006",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Produjo/Desarrolló",
-      "description": "Digital Heritage: Monvoisin: huellas territoriales de un artista",
-      "_sheet_name": "Portafolio_Digital_Web"
-    },
-    {
-      "id": "IMPL_01332",
+      "id": "IMPL_01300",
       "source": "PER_0001",
       "target": "DIG_0008",
       "predicate": "crm:P14i_performed",
@@ -10596,7 +11085,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01333",
+      "id": "IMPL_01301",
       "source": "PER_0001",
       "target": "DIG_0009",
       "predicate": "crm:P14i_performed",
@@ -10605,7 +11094,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01334",
+      "id": "IMPL_01302",
       "source": "PER_0001",
       "target": "DIG_0010",
       "predicate": "crm:P14i_performed",
@@ -10614,7 +11103,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01335",
+      "id": "IMPL_01303",
       "source": "PER_0001",
       "target": "DIG_0011",
       "predicate": "crm:P14i_performed",
@@ -10623,7 +11112,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01336",
+      "id": "IMPL_01304",
       "source": "PER_0001",
       "target": "DIG_0012",
       "predicate": "crm:P14i_performed",
@@ -10632,7 +11121,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01337",
+      "id": "IMPL_01305",
       "source": "PER_0001",
       "target": "DIG_0013",
       "predicate": "crm:P14i_performed",
@@ -10641,7 +11130,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01338",
+      "id": "IMPL_01306",
       "source": "PER_0001",
       "target": "DIG_0014",
       "predicate": "crm:P14i_performed",
@@ -10650,21 +11139,12 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01339",
+      "id": "IMPL_01307",
       "source": "PER_0001",
       "target": "DIG_0015",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Produjo/Desarrolló",
       "description": "Digital Heritage: Archivo de Conferencias y Webinars",
-      "_sheet_name": "Portafolio_Digital_Web"
-    },
-    {
-      "id": "IMPL_01340",
-      "source": "PER_0001",
-      "target": "DIG_0006",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Produjo/Desarrolló",
-      "description": "Digital Heritage: https://quinsac.mnba.gob.cl/",
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
@@ -10784,16 +11264,6 @@
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Asociado a",
       "description": "Derived from ORG_0033 → LOC_0042",
-      "_sheet_name": "DERIVED",
-      "_derived": true
-    },
-    {
-      "id": "IMPL_02012",
-      "source": "EDU_0016",
-      "target": "LOC_0047",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Asociado a",
-      "description": "Derived from ORG_0038 → LOC_0047",
       "_sheet_name": "DERIVED",
       "_derived": true
     }

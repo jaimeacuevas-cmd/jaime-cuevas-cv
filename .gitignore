@@ -44,3 +44,8 @@ package-lock.json
 # Logs
 *.log
 logs/
+
+# Base de datos SQLite regenerable (fuente de verdad sigue siendo el .xlsx;
+# ver scripts/migrar_xlsx_a_sqlite.py y AUDITORIA_DATASET_2026-12-21.md)
+db/*.db
+db/*.db-journal

@@ -1,0 +1,33 @@
+hoja,id_fila,campo,valor_original,accion
+Publicaciones,PUB_0003,coautores_editores,Varios autores,conservado como texto libre (sin id_agente que lo resuelva con certeza)
+Publicaciones,PUB_0008,coautores_editores,[Vacío],"omitido: marcador de ausencia, no representa una relación real"
+Publicaciones,PUB_0009,coautores_editores,[Vacío],"omitido: marcador de ausencia, no representa una relación real"
+Publicaciones,PUB_0014,coautores_editores,Juan Manuel Martínez Silva,conservado como texto libre (sin id_agente que lo resuelva con certeza)
+Publicaciones,PUB_0016,coautores_editores,[Vacío],"omitido: marcador de ausencia, no representa una relación real"
+Publicaciones,PUB_0017,coautores_editores,Varios autores,conservado como texto libre (sin id_agente que lo resuelva con certeza)
+Exposiciones_Curadurias,EXP_0001,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M01,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M02,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M03,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M04,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M05,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M06,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M07,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M08,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M09,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M10,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M11,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M12,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0001_M13,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0005,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0006,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0010,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0010_1,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0011_01,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0011_02,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0011_03,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0012,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0013,id_co_curadores,[N/A],"omitido: marcador de ausencia, no representa una relación real"
+Exposiciones_Curadurias,EXP_0004,id_artistas_involucrados,[Varios],conservado como texto libre (sin id_agente que lo resuelva con certeza)
+Exposiciones_Curadurias,EXP_0008,id_artistas_involucrados,53 Artistas emergentes UCH,conservado como texto libre (sin id_agente que lo resuelva con certeza)
+Exposiciones_Curadurias,EXP_0012,id_artistas_involucrados,Colección MUSAC,conservado como texto libre (sin id_agente que lo resuelva con certeza)

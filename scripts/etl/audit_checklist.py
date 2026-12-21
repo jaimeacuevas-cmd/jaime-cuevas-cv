@@ -32,6 +32,7 @@ class AuditChecklist:
 
         self._check_transformation_errors()
         self._check_data_loss_by_type()
+        self._check_link_loss()
         self._check_orphaned_nodes()
         self._check_id_format()
         self._check_filtering_statistics()
@@ -88,6 +89,38 @@ class AuditChecklist:
                 logger.warning(log_msg + " ← WARNING")
             else:
                 logger.info(log_msg)
+
+    def _check_link_loss(self):
+        """Ninguna relación declarada explícitamente en Relaciones_Grafo_LOD
+        debería perderse entre el grafo completo y el filtrado (auditoría
+        §1: antes de la migración a SQLite, este chequeo no existía y el
+        29% se perdía en silencio en scripts/etl/transformation.py).
+
+        Se restringe a _sheet_name == 'Relaciones_Grafo_LOD' a propósito:
+        los enlaces auto-generados (derivados de Organización↔Lugar o de
+        actividades implícitas) SÍ pueden desaparecer legítimamente si
+        ninguno de sus extremos es alcanzable desde PER_0001 -- ese es el
+        mismo filtrado por alcanzabilidad que ya permite perder hasta 50%
+        de Exhibition/Location en _check_data_loss_by_type, no un dato
+        descartado por una validación fallida."""
+        explicitos_full = [l for l in self.links_full if l.get('_sheet_name') == 'Relaciones_Grafo_LOD']
+        explicitos_filtrados_ids = {
+            l.get('id') for l in self.links_filtered if l.get('_sheet_name') == 'Relaciones_Grafo_LOD'
+        }
+        perdidos = [l for l in explicitos_full if l.get('id') not in explicitos_filtrados_ids]
+
+        total_full = len(explicitos_full)
+        loss_pct = (len(perdidos) / total_full * 100) if total_full else 0
+
+        if perdidos:
+            self.issues.append(
+                f"Relaciones_Grafo_LOD perdidas entre grafo completo y filtrado: "
+                f"{len(perdidos)}/{total_full} ({loss_pct:.1f}%) -- ver AUDITORIA_DATASET_2026-12-21.md §1"
+            )
+            logger.error(f"  Relaciones_Grafo_LOD: {total_full} → {total_full - len(perdidos)} "
+                         f"({loss_pct:.1f}% loss) ← ISSUE")
+        else:
+            logger.info(f"  Relaciones_Grafo_LOD: {total_full} → {total_full} (0.0% loss) ✓")
 
     def _check_orphaned_nodes(self):
         """Find nodes in filtered graph with no links."""

@@ -11,6 +11,10 @@ logger = logging.getLogger(__name__)
 class DataValidator:
     """Validates data quality with CIDOC-CRM and LOD compliance."""
 
+    # Columnas gemelas/ambiguas que no deberían reaparecer en los datos crudos
+    # que entrega SQLiteReader (auditoría §2 y §6: ano/año, wikidata_id/wikidata).
+    FORBIDDEN_DUPLICATE_COLUMN_PAIRS = [('ano', 'año'), ('wikidata_id', 'wikidata')]
+
     def __init__(self):
         """Initialize validator with empty report."""
         self.errors = []
@@ -18,7 +22,10 @@ class DataValidator:
         self.checks_run = 0
         self.status = 'PASS'
 
-    def validate(self, nodes: List[Dict], links: Optional[List[Dict]] = None) -> Dict[str, Any]:
+    def validate(self, nodes: List[Dict], links: Optional[List[Dict]] = None,
+                 valid_predicates: Optional[set] = None,
+                 raw_entities: Optional[Dict[str, List[Dict]]] = None,
+                 relations_raw: Optional[List[Dict]] = None) -> Dict[str, Any]:
         """
         Main validation entry point. Run all checks.
         Returns validation report.
@@ -49,6 +56,13 @@ class DataValidator:
 
         # Check 8: Duplicates
         self._check_duplicates(nodes)
+
+        # Check 9: Predicate vocabulary (auditoría §1/§3 -- bloquea el bug de origen)
+        if links:
+            self._check_predicate_vocabulary(links, valid_predicates)
+
+        # Check 10: Columnas gemelas/ambiguas que no deberían reaparecer
+        self._check_duplicate_columns(raw_entities, relations_raw)
 
         # Build report
         report = {
@@ -220,3 +234,52 @@ class DataValidator:
                 self.warnings.append(f"Duplicate node ID: {node_id} appears {count} times")
 
         logger.info(f"  ✓ Checked for duplicates")
+
+    def _check_predicate_vocabulary(self, links: List[Dict], valid_predicates: Optional[set]) -> None:
+        """Valida cada predicado de los links contra el vocabulario cerrado
+        de predicados_permitidos (ver db/schema.sql). Este chequeo es lo que,
+        a nivel de pipeline, bloquea que vuelva a pasar desapercibido el bug
+        de la auditoría §1 (93 filas con predicado_cidoc corrupto)."""
+        self.checks_run += 1
+        if valid_predicates is None:
+            logger.info("  ⚠ Predicate vocabulary check skipped (no se recibió el vocabulario)")
+            return
+
+        fuera_de_vocabulario = 0
+        for link in links:
+            predicate = link.get('predicate')
+            if predicate and predicate not in valid_predicates:
+                fuera_de_vocabulario += 1
+                self.warnings.append(
+                    f"Predicate outside controlled vocabulary: '{predicate}' "
+                    f"(link {link.get('source')} → {link.get('target')})"
+                )
+
+        logger.info(f"  ✓ Checked predicate vocabulary ({fuera_de_vocabulario} fuera de rango)")
+
+    def _check_duplicate_columns(self, raw_entities: Optional[Dict[str, List[Dict]]],
+                                  relations_raw: Optional[List[Dict]]) -> None:
+        """Chequeo de regresión: las columnas gemelas que la migración a SQLite
+        colapsó (ano/año, wikidata_id/wikidata -- auditoría §2 y §6) no deberían
+        volver a coexistir en lo que entrega el reader. Hoy siempre debería
+        pasar en silencio; si falla, es una señal de que alguien reintrodujo
+        la ambigüedad en el esquema o en SQLiteReader."""
+        self.checks_run += 1
+
+        if relations_raw:
+            muestra = relations_raw[0]
+            if 'ano' in muestra and 'año' in muestra:
+                self.warnings.append(
+                    "Columnas gemelas 'ano'/'año' reaparecieron en Relaciones_Grafo_LOD "
+                    "(auditoría §2) -- revisar el esquema/SQLiteReader"
+                )
+
+        if raw_entities:
+            for fila in raw_entities.get('Location', [])[:1]:
+                if 'wikidata_id' in fila and 'wikidata' in fila:
+                    self.warnings.append(
+                        "Columnas gemelas 'wikidata_id'/'wikidata' reaparecieron en Lugares "
+                        "(auditoría §6) -- revisar el esquema/SQLiteReader"
+                    )
+
+        logger.info("  ✓ Checked duplicate/ambiguous columns")

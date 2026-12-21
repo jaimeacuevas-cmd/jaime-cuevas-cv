@@ -1,0 +1,68 @@
+# Auditoría de línea base del dataset maestro (21/12/2026)
+
+Línea base previa a la migración a SQLite (ver `BIBLIOGRAFIA_FUNDAMENTOS.md` y el historial de decisiones en `CHANGELOG.md [1.3.0]`). Metodología: lectura directa de `data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx` y de `scripts/etl/*.py` con Python (`openpyxl`), no inferencia. Cada cifra es reproducible con los fragmentos de código citados.
+
+## 1. `predicado_cidoc` corrupto en `Relaciones_Grafo_LOD`
+
+**94 de 324 filas (29 %)** tienen en `predicado_cidoc` un valor que no es un predicado válido (`crm:`/`schema:`/`skos:`/`dcat:`/`rdfs:`).
+
+Diagnóstico exacto tras inspeccionar `id_destino` de esas mismas filas: **93 de las 94 son un desplazamiento de columna** — el predicado real quedó escrito en `id_destino` y el identificador del destino real quedó escrito en `predicado_cidoc`. Ejemplo (`REL_0078`): la fila dice `id_origen=PER_0022, predicado_cidoc=PRJ_0009, id_destino=crm:P11_had_participant`; la relación real es `PER_0022 —crm:P11_had_participant→ PRJ_0009`. Verificado en las 93 filas: tras intercambiar ambas columnas, el 100 % queda con un predicado válido y un `id_destino` con prefijo de entidad reconocido (`PER_/ORG_/LOC_/EXP_/CAR_/PRJ_/EDU_/PUB_/COM_/DIG_/CON_`). La fila restante (`REL_CUSTOM_003`) no es un error: usa `rdfs:seeAlso`, un predicado válido que mi primer chequeo no había incluido en la lista blanca.
+
+**Por qué nadie lo había visto**: `scripts/etl/transformation.py::DataTransformer._transform_links` (línea ~411) valida que `source`/`target` *no* sean accidentalmente un predicado, pero nunca valida el contenido de `predicado_cidoc` en sí. Las 93 filas se descartan en `logger.warning` (nunca persistido) y por eso **no llegan a `graph_data.json`/`.ttl`** — el grafo público queda protegido de la corrupción, pero a costa de perder en silencio el 29 % de las relaciones del dataset maestro. Confirmado en `data/graph_data.json`: de 324 filas crudas en `Relaciones_Grafo_LOD`, solo 231 sobreviven como `link` con `_sheet_name == "Relaciones_Grafo_LOD"`.
+
+→ **Corrección**: 100 % mecánica (intercambiar las dos columnas en las 93 filas), sin necesidad de reconstruir intención — a diferencia de los errores de `coleccion_maturana`, aquí no hace falta releer ninguna fuente externa.
+
+## 2. Columnas gemelas `ano` / `año`
+
+**231 de 324 filas (71 %)** tienen valores distintos entre `ano` y `año`. Desglose exacto:
+- 226 filas: `año` vacío, `ano` con el valor real (columna `año` es un duplicado muerto).
+- **5 filas: `ano` vacío, `año` con el valor real** — estas 5 pierden su año hoy mismo, porque `transformation.py` línea 439 solo lee `row.get('ano')`.
+- 0 filas con ambas columnas pobladas y en conflicto real.
+
+→ **Corrección**: también 100 % mecánica — `COALESCE(ano, año)` y eliminar la columna duplicada; nadie pierde información y las 5 filas afectadas recuperan su año.
+
+## 3. Variantes de predicado no controladas
+
+`crm:P129_is_subject_of` (16 filas) vs `crm:P129_subject_of` (13 filas): mismo predicado, dos grafías. Se fija `crm:P129i_is_subject_of` como forma canónica (consistente con el resto del dataset, que ya usa el sufijo `i` para la propiedad inversa en `crm:P14i_performed`).
+
+## 4. Campos aplanados (violación de 1FN)
+
+- `Publicaciones.coautores_editores`: **15 de 18 filas (83 %)** tienen 2+ valores separados por `|` en una sola celda.
+- `Exposiciones_Curadurias.id_co_curadores`: 29 de 30 filas. `id_artistas_involucrados`: 30 de 30 filas.
+
+→ Pasan a tablas de unión N:M (`publicaciones_autores`, `exposiciones_cocuradores`, `exposiciones_artistas`) en la Fase 1/2.
+
+## 5. Bloque geoespacial duplicado en 7 hojas
+
+Las columnas `nodo_origen, coordenadas_origen, nodo_destino, coordenadas_destino, tipo_geometria, escala_territorial, concepto_espacial` están copiadas idénticas en `Formacion_Academica`, `Trayectoria_Laboral`, `Publicaciones`, `Exposiciones_Curadurias`, `Proyectos_y_Fondos`, `Medios_y_Congresos` y `Portafolio_Digital_Web` (7 hojas). Candidato directo a una sola tabla `eventos_geograficos` con FK polimórfica (mismo patrón que `FUENTES_CITAS` en `bibliografia_central`/`coleccion_maturana`).
+
+## 6. Columnas gemelas en `Lugares_y_Sedes`
+
+`wikidata_id` y `wikidata` coexisten en la misma hoja sin que el diccionario de datos explique la diferencia.
+
+## 7. Ausencia de pruebas automatizadas
+
+`find . -iname "*test*"` no devuelve nada; `requirements.txt` no incluye `pytest`. Los únicos controles existentes son `scripts/audit_phase*.py`, `scripts/validate_data_sync.py` y `scripts/etl/validation.py::DataValidator` (formato de ID, ORCID, Q-ID de Wikidata, coordenadas, integridad referencial, duplicados) — ninguno cubre vocabulario de predicados ni columnas duplicadas.
+
+## 8. IDs duplicados y filas con columnas desplazadas (hallazgo durante la Fase 2)
+
+Al escribir `scripts/migrar_xlsx_a_sqlite.py` añadí un chequeo genérico de unicidad de ID por hoja (no estaba en el alcance original de esta auditoría) y apareció:
+
+- **`ORG_0038` está asignado a dos organizaciones distintas** en `Organizaciones`: una fila completa ("PUDU. Cultural Data Lab", sigla `ISL` — sigla que no le corresponde, indicio de que esta fila se mezcló con otra) y una fila vacía (solo `ciudad=Santiago, pais=Chile, wikidata_id=[N/A]`). Tres registros de otras hojas usan `ORG_0038` para cosas que leídas en su campo de texto libre son claramente la **otra** organización: `Formacion_Academica.EDU_0016` e `Lugares_y_Sedes.LOC_0047` dicen `institucion`/`toponimo = "Instituto de Seguridad Laboral (ISL)"`, mientras que `Trayectoria_Laboral.CAR_0012` dice `institucion = "PUDU. Cultural Data Lab"`. Son dos entidades reales distintas compartiendo un ID por error de digitación — no es seguro decidir automáticamente cuál de las dos filas de `Organizaciones` es la "correcta" para ese ID.
+- **`DIG_0006` también está duplicado** en `Portafolio_Digital_Web`: una fila limpia ("Monvoisin: huellas territoriales de un artista", StoryMaps) y una segunda fila con **valores desplazados de columna** (`nombre_proyecto` contiene una URL, `impacto_o_descripcion` contiene `ORG_0002`, `id_organizacion_asociada` contiene lo que parecen ser palabras clave, etc.) que en realidad describe el catálogo **QUINSAC**, confirmado de forma cruzada por `Relaciones_Grafo_LOD.REL_310`: `"Proyecto Monvoisin genera producto digital QUINSAC"` apuntando también a `DIG_0006`. QUINSAC necesita su propio ID (p. ej. `DIG_0012`); no es seguro reconstruir esa fila por intuición.
+- **`Exposiciones_Curadurias.EXP_0006`** tiene en `id_organizacion_sede` dos URLs de prensa en vez de un ID de organización (el campo real de la sede, `institucion_lugar`, sí está bien poblado).
+
+→ **Tratamiento en la migración** (nunca en silencio, nunca adivinado): el chequeo genérico de unicidad de ID excluye de la carga a SQLite **ambas** filas de todo ID duplicado — no elige una arbitrariamente — y las vuelca completas en `data/reportes/ids_duplicados.csv`. El chequeo genérico de FK no resuelta (valor que no existe en el universo de IDs real, incluido por esta misma razón) deja la columna FK en `NULL` en vez de insertar basura, preservando el campo de texto libre ya existente (`institucion`, `institucion_lugar`), y registra el valor original descartado en `data/reportes/fk_invalida.csv`. Estos tres casos quedan así en estado "pendiente de revisión humana" — el mismo estado que `coleccion_maturana` usó para sus 16 fichas con error (`pendiente_revision_humana` en vez de "revisada") — y no bloquean el resto de la migración.
+
+## Criterios de éxito (para comparar contra el "después")
+
+| # | Criterio | Antes (hoy) | Meta |
+|---|---|---|---|
+| 1 | Filas de `Relaciones_Grafo_LOD` descartadas en silencio al construir el grafo | 93/324 (29 %) | 0 |
+| 2 | Columnas duplicadas/ambiguas en el esquema | `ano`/`año`, `wikidata`/`wikidata_id` | 0 |
+| 3 | Campos `\|`-separados en relaciones N:M | 3 campos en 2 hojas | 0 |
+| 4 | `predicado_cidoc` validado contra lista cerrada | sin validar | 100 % |
+| 5 | `PRAGMA foreign_key_check` en SQLite | n/a (no hay BD) | 0 filas |
+| 6 | Pipeline con pruebas automatizadas en CI | 0 pruebas | suite mínima en verde |
+
+El detalle de la corrección aplicada a cada punto se documenta en `CHANGELOG.md [1.3.0]` y en los reportes generados por `scripts/migrar_xlsx_a_sqlite.py` en `data/reportes/`.
