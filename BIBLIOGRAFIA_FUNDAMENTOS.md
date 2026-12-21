@@ -111,20 +111,21 @@ por qué (no solo qué).
    `periodo_fin` ya no cargan un rango completo en una sola columna. Ver
    `AUDITORIA_DATASET_2026-12-21.md §11`.
 
-2. **UNE-ISO 25964-1 para `tesauro_conceptos.esquema_clasificacion`** (reemplaza
-   la recomendación anterior, más vaga, de "SKOS real"). *Por qué*: este campo es
-   hoy texto libre sin estructura (ya señalado como antipatrón en
-   `DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md`); Centelles & Ferran (2024) da
-   un estándar con nombre propio y tres relaciones exactas (equivalencia,
-   jerárquica, asociativa) más teoría de facetas, no solo "usar SKOS" en
-   abstracto. *Qué integrar*: una tabla `tesauro_conceptos_relaciones(id_concepto,
-   tipo_relacion CHECK IN ('equivalencia','jerarquica','asociativa'),
-   id_concepto_relacionado, fuente)` — mismo patrón ya probado en este esquema
-   (`*_autoridades`, `actividades_agentes`) de tabla de unión con un discriminador
-   de tipo, en vez de una ontología SKOS completa que nadie en este proyecto va a
-   consultar vía SPARQL todavía. *Costo*: bajo — una tabla más, sin tocar el resto
-   del esquema; migrar `esquema_clasificacion` a esta tabla es trabajo manual de
-   clasificación, no de ingeniería.
+2. ~~**UNE-ISO 25964-1 para `tesauro_conceptos.esquema_clasificacion`**~~
+   **Hecho parcialmente (`CHANGELOG.md [1.7.0]`)**: `esquema_clasificacion` (TEXT
+   libre, 21/21 filas con un valor distinto, mismo antipatrón H6 de
+   `DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §3.2`) salió a `tesauro_facetas`
+   con FK, modelada como `skos:ConceptScheme` en el TTL exportado
+   (`skos:inScheme`). La relación de equivalencia de la norma ya estaba cubierta
+   por `tesauro_conceptos_alt_labels` (ahora también exportada como
+   `skos:altLabel`, corrigiendo de paso una regresión propia de `[1.4.0]` nunca
+   detectada: `SQLiteReader` no reconstruía `terminos_alternativos`, por lo que
+   `Concept.alt_terms` siempre llegaba `None` al grafo). **Pendiente**: la tabla
+   `tesauro_conceptos_relaciones` (jerárquica/asociativa) se creó con su esquema
+   listo (`CHECK`, FK, PK compuesta) pero **vacía a propósito** — no hay evidencia
+   en el dataset de qué conceptos se relacionan jerárquica o asociativamente entre
+   sí, y poblarla sin esa evidencia violaría "nunca adivinado"; es trabajo
+   editorial de Jaime (criterio de historiador del arte), no de esta migración.
 
 3. **CRMgeo (formalización, no solo mención) para `lugares`/`cartografia.geojson`**.
    *Por qué*: el proyecto ya declara coordenadas (`lugares.latitud`/`longitud`) y
@@ -154,18 +155,20 @@ por qué (no solo qué).
    — no se recomienda ese alcance completo todavía, por desproporcionado al tamaño
    actual de esa tabla.
 
-5. **SHACL para validar `jaime_knowledge_graph.ttl`** (hueco nuevo, no identificado
-   hasta esta revisión). *Por qué*: `scripts/etl/validation.py::DataValidator`
-   valida los diccionarios Python *antes* de exportar a TTL — nunca se valida el
-   archivo TTL que de verdad se publica y que un consumidor externo (SPARQL,
-   otra herramienta LOD) leería. Es una capa de validación distinta y
-   complementaria a la ya existente, no una repetición. *Qué integrar*: un archivo
-   de shapes SHACL (`data/shapes.ttl`) que declare, por tipo de nodo, las
-   propiedades obligatorias y sus rangos (p. ej. todo `Agent` debe tener `label`;
-   `period.start`, si existe, debe ser un entero), más un paso nuevo en
-   `scripts/build.py` que valide el TTL exportado contra esas shapes antes de
-   `AUDIT PASSED`. *Costo*: medio — herramienta nueva (`pyshacl` u otra
-   implementación), un archivo de shapes a mantener, un paso más en el build.
+5. ~~**SHACL para validar `jaime_knowledge_graph.ttl`**~~ **Hecho (`CHANGELOG.md
+   [1.7.0]`)**: `data/shapes.ttl` declara tres shapes (`jcs:EntidadConLabelShape`,
+   `jcs:ConceptoConFacetaShape`, `jcs:FacetaConPrefLabelShape`), validadas con
+   `pyshacl` en un nuevo `[STAGE 6b]` de `scripts/build.py` (el build falla si el
+   TTL no conforma) y con `tests/test_pipeline.py::test_ttl_exportado_conforma_con_shacl_shapes`.
+   Efecto colateral no buscado pero relevante: al intentar parsear el TTL con
+   `rdflib` como paso previo a escribir las shapes, se descubrió que **nadie lo
+   había validado antes con una librería RDF real** — el archivo tenía dos
+   defectos de sintaxis Turtle preexistentes (prefijo `dcat:` nunca declarado; un
+   valor de texto libre `"[Varios]"` usado como si fuera un ID de nodo real,
+   produciendo `jc:[Varios]`, no válido como PNAME), ambos corregidos — ver
+   `AUDITORIA_DATASET_2026-12-21.md §12.3`. **Pendiente, fuera de alcance
+   deliberado**: validar el vocabulario de predicados permitidos y los rangos de
+   coordenadas geográficas contra las shapes — "queda para una pasada posterior".
 
 6. **PROV-O como triples RDF reales en el TTL exportado** (eleva la prioridad de
    la recomendación anterior, que seguía pendiente). *Por qué*: `[1.5.0]` ya alineó
@@ -180,12 +183,15 @@ por qué (no solo qué).
    (hoy solo texto en `observaciones`). *Costo*: medio, ya hay el dato relacional
    completo — solo falta el paso de exportación.
 
-7. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
-   vez de una ontología propia implícita. Sin cambio respecto a la versión
-   anterior de esta lista: sigue pendiente, y sigue teniendo sentido hacerlo junto
-   con (6), ya que ambos tocan el mismo paso de exportación TTL.
+7. **Auditar en detalle las clases y propiedades CIDOC-CRM que `MODELO_ENTIDAD_RELACION.md §3` ya cruza** contra la especificación primaria (ficha sellada `fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`), no solo contra el conocimiento general del estándar con el que se escribió esa tabla originalmente (pedido explícito del usuario, 21/12/2026: "no lo hemos revisado en detalle"). *Por qué*: una primera verificación puntual, no exhaustiva, ya encontró un desajuste real: `relaciones_grafo_lod` usa `crm:P108_has_produced` (43 filas) para `actividad→actividad` en general — p. ej. `PRJ_0008` (Proyecto) → `PUB_0001` (Publicación) —, pero la ficha sellada cita literalmente que **P108** vincula una instancia de **E12 Production** con el **E24 Physical Human-Made Thing** resultante (`CB_412af0e7_b27ad5cf`), un dominio/rango más estrecho que "cualquier actividad produjo otra actividad": un proyecto de investigación no es necesariamente una `E12 Production`, y una publicación no es un objeto físico (sería más bien `E73 Information Object`, con su propia cadena de propiedades, no cubierta aquí). *Qué integrar*: no se puede completar esta auditoría solo con la ficha actual — tiene 14 citas literales verificadas, no la especificación completa (234 páginas); se necesitaría ampliar la ficha en `bibliografia_central` (o aceptar una lectura general no verificada, con ese límite declarado) antes de revisar el resto de la tabla de cruce (`P14_carried_out_by`, `P7_took_place_at`, `P102_has_title`, `P67_refers_to`, `E7_Activity` y sus subtipos). *Costo*: bajo si se limita a los casos con cita verificable disponible (como P108 arriba); alto si se exige verificar cada fila de la tabla de cruce contra una ficha ampliada.
 
-8. **Documentar la base teórica de los vocabularios `CHECK` cerrados** (`tipo_agente`,
+8. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
+   vez de una ontología propia implícita. Depende de (7): solo tiene sentido
+   nombrar formalmente en el TTL las clases/propiedades que (7) confirme
+   correctas; nombrar `P108_has_produced` tal como se usa hoy, por ejemplo,
+   propagaría al TTL exportado el desajuste que (7) ya encontró.
+
+9. **Documentar la base teórica de los vocabularios `CHECK` cerrados** (`tipo_agente`,
    `tipos_actividad`, `fuente_autoridad`) — recomendación de Hjørland (2013),
    explícita sobre la perspectiva crítica/decolonial/de género que el README ya
    declara. *Por qué*: estas listas se derivaron empíricamente de los valores que
@@ -198,15 +204,17 @@ por qué (no solo qué).
    reflexión/redacción, no de ingeniería — no se prioriza su implementación
    automática en esta pasada.
 
-9. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM
-   completo (ítem 7) resulta demasiado pesado de mantener. Sin cambio: sigue como
-   alternativa de respaldo, no como recomendación activa.
+10. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM
+    completo (ítem 8) resulta demasiado pesado de mantener. Sin cambio: sigue
+    como alternativa de respaldo, no como recomendación activa.
 
 **Nota de alcance**: esta lista es una evaluación y propuesta, no una
-implementación. Ningún ítem de 2–9 se ha tocado en el esquema (`db/schema.sql`)
-ni en el pipeline todavía; se documentan aquí priorizados, con el razonamiento
-de por qué cada uno importa y qué tocaría concretamente, para decidir con el
-usuario cuál abordar primero.
+implementación completa. Los ítems 2 (UNE-ISO 25964-1) y 5 (SHACL) ya se
+implementaron, parcial y totalmente respectivamente (ver arriba); el resto
+(3, 4, 6, 7, 8, 9, 10) no se ha tocado en el esquema (`db/schema.sql`) ni en el
+pipeline todavía — se documentan aquí priorizados, con el razonamiento de por
+qué cada uno importa y qué tocaría concretamente, para decidir con el usuario
+cuál abordar a continuación.
 
 ## 4. Procedencia de esta revisión
 

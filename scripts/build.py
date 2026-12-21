@@ -162,10 +162,40 @@ class ETLPipeline:
                 f.write(turtle_data)
             logger.info(f"  ✓ Written: {ttl_file}")
 
+            # Stage 6b: SHACL Validation (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5)
+            # Valida que el TTL exportado sea Turtle sintácticamente válido
+            # (rdflib.parse) y satisfaga las shapes de data/shapes.ttl
+            # (jcs:EntidadConLabelShape, jcs:ConceptoConFacetaShape,
+            # jcs:FacetaConPrefLabelShape). Nadie había parseado el TTL con
+            # una librería RDF real antes de esta validación (ver
+            # CHANGELOG.md [1.7.0] para los dos bugs que esto destapó:
+            # prefijo dcat: faltante y "[Varios]" usado como nodo).
+            logger.info("\n[STAGE 6b] SHACL VALIDATION - Validando TTL contra data/shapes.ttl...")
+            shapes_file = self.data_dir / 'shapes.ttl'
+            if shapes_file.exists():
+                import pyshacl
+                import rdflib
+
+                data_graph = rdflib.Graph()
+                data_graph.parse(data=turtle_data, format='turtle')
+                shapes_graph = rdflib.Graph()
+                shapes_graph.parse(str(shapes_file), format='turtle')
+
+                conforms, _, results_text = pyshacl.validate(
+                    data_graph, shacl_graph=shapes_graph, inference='none'
+                )
+                if conforms:
+                    logger.info("  ✓ SHACL: el TTL conforma con data/shapes.ttl")
+                else:
+                    logger.error(f"  ✗ SHACL VALIDATION FAILED:\n{results_text}")
+                    return False
+            else:
+                logger.warning("  ⚠ data/shapes.ttl no encontrado, se omite validación SHACL")
+
             # Copy outputs to dist/data/
             logger.info("\n[STAGE 7] DEPLOYING TO dist/...")
 
-            for filename in ['graph_data.json', 'cartografia.geojson', 'jaime_knowledge_graph.ttl', 'schema_jaime_cuevas.json', 'CV_Dataset_Maestro_Jaime_Cuevas.xlsx']:
+            for filename in ['graph_data.json', 'cartografia.geojson', 'jaime_knowledge_graph.ttl', 'shapes.ttl', 'schema_jaime_cuevas.json', 'CV_Dataset_Maestro_Jaime_Cuevas.xlsx']:
                 src = self.data_dir / filename
                 if src.exists():
                     dst = self.dist_data_dir / filename

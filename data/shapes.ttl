@@ -1,0 +1,59 @@
+# SHACL shapes para validar jaime_knowledge_graph.ttl (no solo los
+# diccionarios Python previos a exportar, que es todo lo que
+# scripts/etl/validation.py::DataValidator cubre hoy -- ver
+# BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5).
+#
+# Alcance deliberadamente mínimo para esta primera pasada: cada entidad
+# debe tener una etiqueta, y la estructura SKOS introducida por
+# UNE-ISO 25964-1 ([1.7.0]: tesauro_facetas / skos:ConceptScheme) debe
+# ser internamente consistente. No valida todavía predicados de
+# relaciones_grafo_lod (serían shapes SPARQL-based, no solo de forma) ni
+# coordenadas geográficas -- quedan para una pasada posterior si se
+# decide ampliar esto.
+
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix jcs:    <https://jaimecuevas.com/shapes/> .
+
+# Toda entidad de cualquier clase CIDOC-CRM o SKOS que este proyecto usa
+# debe tener al menos una rdfs:label -- sin eso no hay nodo legible en el
+# grafo ni en la visualización D3.
+jcs:EntidadConLabelShape
+    a sh:NodeShape ;
+    sh:targetClass crm:E21_Person, crm:E74_Group, crm:E53_Place, crm:E7_Activity,
+                   crm:E31_Document, crm:E73_Information_Object, skos:Concept ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype <http://www.w3.org/2001/XMLSchema#string> ;
+        sh:message "Toda entidad del grafo debe tener rdfs:label." ;
+    ] .
+
+# UNE-ISO 25964-1 ([1.7.0]): todo skos:Concept debe pertenecer a
+# exactamente una faceta (skos:ConceptScheme) -- esto es justamente lo que
+# tesauro_facetas con FK garantiza a nivel relacional; esta shape verifica
+# que esa garantía sobrevivió la exportación a TTL.
+jcs:ConceptoConFacetaShape
+    a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:class skos:ConceptScheme ;
+        sh:message "Todo skos:Concept debe pertenecer a una única faceta (skos:ConceptScheme)." ;
+    ] .
+
+# Toda faceta (tesauro_facetas) exportada como skos:ConceptScheme debe
+# tener su nombre como skos:prefLabel.
+jcs:FacetaConPrefLabelShape
+    a sh:NodeShape ;
+    sh:targetClass skos:ConceptScheme ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+        sh:datatype <http://www.w3.org/2001/XMLSchema#string> ;
+        sh:message "Toda faceta (skos:ConceptScheme) debe tener skos:prefLabel." ;
+    ] .

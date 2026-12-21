@@ -390,6 +390,11 @@ class DataTransformer:
                 'alt_terms': row.get('terminos_alternativos', '').strip() or None,
                 'skos_definition': row.get('definicion_alcance', '').strip() or None,
                 'aat_getty_uri': row.get('uri_aat_getty', '').strip() or None,
+                # UNE-ISO 25964-1: faceta/esquema de clasificación (antes
+                # tesauro_conceptos.esquema_clasificacion, TEXT libre sin
+                # tabla propia; ahora tesauro_facetas con FK).
+                'scheme': row.get('esquema_clasificacion', '').strip() or None,
+                'scheme_id': row.get('id_faceta', '').strip() or None,
                 '_sheet_name': 'Tesauro_SKOS',
             })
 
@@ -673,7 +678,14 @@ class DataTransformer:
 
             # Co-curators → Exhibition
             if exp_id and co_curators_field:
-                co_curator_ids = [cid.strip() for cid in str(co_curators_field).split('|') if cid.strip()]
+                # id_co_curadores mezcla id_agente real y nombre_libre (texto
+                # libre, p. ej. "Varios autores") cuando actividades_agentes
+                # no resolvió un agente -- solo el primero es un nodo real
+                # del grafo; nombre_libre no es un PNAME válido en TTL.
+                co_curator_ids = [
+                    cid.strip() for cid in str(co_curators_field).split('|')
+                    if cid.strip().startswith('PER_')
+                ]
                 for co_curator_id in co_curator_ids:
                     link = {
                         'id': f"IMPL_{link_counter:05d}",
@@ -689,8 +701,15 @@ class DataTransformer:
 
             # Artists → Exhibition
             if exp_id and artists_field:
-                # Parse pipe-delimited artist IDs (e.g., "PER_0031 | PER_0032")
-                artist_ids = [aid.strip() for aid in str(artists_field).split('|') if aid.strip()]
+                # Parse pipe-delimited artist IDs (e.g., "PER_0031 | PER_0032").
+                # id_artistas_involucrados mezcla id_agente real y nombre_libre
+                # (texto libre, p. ej. "[Varios]") cuando actividades_agentes
+                # no resolvió un agente -- solo lo primero es un nodo real del
+                # grafo; nombre_libre no es un PNAME válido en TTL.
+                artist_ids = [
+                    aid.strip() for aid in str(artists_field).split('|')
+                    if aid.strip().startswith('PER_')
+                ]
 
                 for artist_id in artist_ids:
                     link = {

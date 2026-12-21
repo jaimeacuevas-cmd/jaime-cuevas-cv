@@ -150,3 +150,69 @@ def test_actividades_periodo_dividido_no_queda_como_rango_crudo(grafo_completo):
     nodes = {n["id"]: n for n in grafo_completo["nodes"]}
     pub_0017 = nodes["PUB_0017"]
     assert pub_0017["year"] == 2014
+
+
+def test_concept_expone_alt_terms_y_faceta_une_iso_25964_1(grafo_completo):
+    """Regresión propia, introducida en [1.4.0] y nunca detectada hasta ahora:
+    al mover tesauro_conceptos.terminos_alternativos a
+    tesauro_conceptos_alt_labels, SQLiteReader nunca se actualizó para
+    reconstruirlo -- Concept.alt_terms quedaba siempre None en el grafo.
+    Además, UNE-ISO 25964-1: la faceta (antes esquema_clasificacion TEXT
+    libre, ahora tesauro_facetas con FK) debe llegar al nodo como 'scheme'."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+    voc_0001 = nodes["VOC_0001"]
+    assert voc_0001["alt_terms"] is not None
+    assert "Digital Humanities" in voc_0001["alt_terms"]
+    assert voc_0001["scheme"] == "Metodología Tecnológica"
+    assert voc_0001["scheme_id"] == "FAC_0016"
+
+
+def test_ttl_exportado_es_turtle_valido_y_sin_nombre_libre_como_nodo(grafo_completo):
+    """Regresión: el TTL exportado nunca se había parseado con una librería
+    RDF real. Dos defectos preexistentes solo visibles así: (1) 'dcat:' se
+    usaba en los links (crm:P108... no, dcat:produces) sin @prefix dcat
+    declarado -- Turtle inválido; (2) actividades_agentes.nombre_libre
+    (texto libre, p. ej. '[Varios]', cuando no hay id_agente) se usaba
+    igual que un id_agente real al generar P14i_performed Artists→Exhibition
+    y Co-curators→Exhibition, produciendo un nodo 'jc:[Varios]' no válido
+    como PNAME en Turtle. Ambos corregidos; este test evita que se
+    reintroduzcan en silencio."""
+    import rdflib
+
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    g = rdflib.Graph()
+    g.parse(data=ttl, format="turtle")  # no debe lanzar BadSyntax
+    assert len(g) > 0
+
+    assert "jc:[Varios]" not in ttl
+    assert "@prefix dcat:" in ttl
+
+
+def test_ttl_exportado_conforma_con_shacl_shapes(grafo_completo):
+    """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5 (SHACL para el TTL): el TTL
+    exportado debe satisfacer data/shapes.ttl (jcs:EntidadConLabelShape,
+    jcs:ConceptoConFacetaShape, jcs:FacetaConPrefLabelShape). Evita que un
+    Concept sin skos:inScheme, una faceta sin skos:prefLabel, o una entidad
+    CIDOC/SKOS sin rdfs:label lleguen a producción sin que el test falle."""
+    import pyshacl
+    import rdflib
+
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    data_graph = rdflib.Graph()
+    data_graph.parse(data=ttl, format="turtle")
+
+    shapes_graph = rdflib.Graph()
+    shapes_graph.parse(str(ROOT / "data" / "shapes.ttl"), format="turtle")
+
+    conforms, _, results_text = pyshacl.validate(
+        data_graph, shacl_graph=shapes_graph, inference="none"
+    )
+    assert conforms, f"El TTL no conforma con data/shapes.ttl:\n{results_text}"

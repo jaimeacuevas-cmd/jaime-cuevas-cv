@@ -162,20 +162,50 @@ CREATE TABLE lugares_autoridades (
 CREATE UNIQUE INDEX ux_lugares_autoridades_vigente
     ON lugares_autoridades(id_lugar, fuente_autoridad) WHERE estado_verificacion <> 'descartado';
 
+-- UNE-ISO 25964-1 (tesauros): faceta/esquema de clasificación de un concepto.
+-- Antes tesauro_conceptos.esquema_clasificacion era TEXT libre, 21/21 filas
+-- con un valor distinto cada una, sin tabla propia ni FK (mismo antipatrón
+-- H6 ya resuelto por coleccion_maturana -- ver
+-- DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §3.2).
+CREATE TABLE tesauro_facetas (
+    id_faceta     TEXT PRIMARY KEY,
+    nombre_faceta TEXT NOT NULL UNIQUE
+);
+
 CREATE TABLE tesauro_conceptos (
     id_concepto         TEXT PRIMARY KEY,
     termino_preferente   TEXT NOT NULL,   -- skos:prefLabel
     definicion_alcance   TEXT,            -- skos:scopeNote / skos:definition
     uri_aat_getty        TEXT,            -- skos:exactMatch / skos:closeMatch
-    esquema_clasificacion TEXT
+    id_faceta            TEXT REFERENCES tesauro_facetas(id_faceta) ON DELETE RESTRICT
 );
 
 -- Normaliza terminos_alternativos (antes TEXT '|'-separado, 21/21 filas;
--- ahora skos:altLabel real, multivaluado de verdad).
+-- ahora skos:altLabel real, multivaluado de verdad). En términos de
+-- UNE-ISO 25964-1 esta tabla ya cubre la relación de "equivalencia"
+-- (términos preferente/alternativo del mismo concepto); ver
+-- tesauro_conceptos_relaciones abajo para jerárquica/asociativa.
 CREATE TABLE tesauro_conceptos_alt_labels (
     id_concepto         TEXT NOT NULL REFERENCES tesauro_conceptos(id_concepto) ON DELETE RESTRICT,
     termino_alternativo TEXT NOT NULL,
     PRIMARY KEY (id_concepto, termino_alternativo)
+);
+
+-- UNE-ISO 25964-1: relaciones jerárquica (broader/narrower) y asociativa
+-- entre dos CONCEPTOS DISTINTOS del tesauro (no entre un concepto y su
+-- propia faceta, eso es tesauro_facetas arriba; no es "equivalencia",
+-- eso ya lo cubre tesauro_conceptos_alt_labels). Se crea vacía a
+-- propósito: no hay evidencia en el dataset actual de qué conceptos se
+-- relacionan jerárquica o asociativamente entre sí -- inventarlo violaría
+-- "nunca adivinado". Queda lista para que Jaime (criterio de historiador
+-- del arte, no de esta migración) la pueble cuando corresponda --
+-- ver BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 2.
+CREATE TABLE tesauro_conceptos_relaciones (
+    id_concepto             TEXT NOT NULL REFERENCES tesauro_conceptos(id_concepto) ON DELETE RESTRICT,
+    tipo_relacion           TEXT NOT NULL CHECK (tipo_relacion IN ('jerarquica', 'asociativa')),
+    id_concepto_relacionado TEXT NOT NULL REFERENCES tesauro_conceptos(id_concepto) ON DELETE RESTRICT,
+    PRIMARY KEY (id_concepto, tipo_relacion, id_concepto_relacionado),
+    CHECK (id_concepto <> id_concepto_relacionado)
 );
 
 -- =====================================================================

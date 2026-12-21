@@ -246,6 +246,32 @@ def test_tesauro_conceptos_no_tiene_terminos_alternativos_en_la_tabla_base(conn)
     assert "terminos_alternativos" not in columnas
 
 
+def test_tesauro_conceptos_no_tiene_esquema_clasificacion_en_texto_libre(conn):
+    """UNE-ISO 25964-1 (§3 ítem 2 de BIBLIOGRAFIA_FUNDAMENTOS.md): la faceta/
+    esquema de clasificación salió a tesauro_facetas con FK, dejó de ser
+    TEXT libre sin tabla propia (21/21 filas con un valor distinto, mismo
+    antipatrón H6 de coleccion_maturana)."""
+    columnas = {row[1] for row in conn.execute("PRAGMA table_info(tesauro_conceptos)")}
+    assert "esquema_clasificacion" not in columnas
+    assert "id_faceta" in columnas
+
+    n_facetas = conn.execute("SELECT COUNT(*) FROM tesauro_facetas").fetchone()[0]
+    assert n_facetas == 21
+
+
+def test_tesauro_conceptos_relaciones_existe_vacia_sin_relaciones_inventadas(conn):
+    """UNE-ISO 25964-1: tabla de relaciones jerárquica/asociativa entre
+    conceptos, creada lista para poblar pero sin filas -- no hay evidencia
+    en el dataset actual de qué conceptos se relacionan entre sí, e
+    inventarlo violaría "nunca adivinado" (ver db/schema.sql, comentario
+    de la tabla)."""
+    columnas = {row[1] for row in conn.execute("PRAGMA table_info(tesauro_conceptos_relaciones)")}
+    assert {"id_concepto", "tipo_relacion", "id_concepto_relacionado"} <= columnas
+
+    n = conn.execute("SELECT COUNT(*) FROM tesauro_conceptos_relaciones").fetchone()[0]
+    assert n == 0, "no se esperan relaciones inventadas sin evidencia editorial"
+
+
 def test_periodos_no_usan_guion_crudo_como_separador_de_rango(conn):
     """Auditoría §11 (EDTF): 'YYYY-YYYY'/'YYYY-presente' no es EDTF Level 0/1
     (el separador de intervalo es '/', el final abierto es '..'). Verifica

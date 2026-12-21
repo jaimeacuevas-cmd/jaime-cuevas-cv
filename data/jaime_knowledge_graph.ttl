@@ -7,9 +7,73 @@
 @prefix bibo:   <http://purl.org/ontology/bibo/> .
 @prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix jc:     <https://jaimecuevas.com/resource/> .
+
+jc:FAC_0001 a skos:ConceptScheme ;
+    skos:prefLabel "Archivística y Metadatos" .
+
+jc:FAC_0002 a skos:ConceptScheme ;
+    skos:prefLabel "Arquitectura de Datos" .
+
+jc:FAC_0003 a skos:ConceptScheme ;
+    skos:prefLabel "Conservación y Restauración" .
+
+jc:FAC_0004 a skos:ConceptScheme ;
+    skos:prefLabel "Economía del Arte" .
+
+jc:FAC_0005 a skos:ConceptScheme ;
+    skos:prefLabel "Estudios Visuales" .
+
+jc:FAC_0006 a skos:ConceptScheme ;
+    skos:prefLabel "Estudios de Género" .
+
+jc:FAC_0007 a skos:ConceptScheme ;
+    skos:prefLabel "Estándar Ontológico" .
+
+jc:FAC_0008 a skos:ConceptScheme ;
+    skos:prefLabel "Geografía Cultural" .
+
+jc:FAC_0009 a skos:ConceptScheme ;
+    skos:prefLabel "Gestión de Colecciones" .
+
+jc:FAC_0010 a skos:ConceptScheme ;
+    skos:prefLabel "Géneros Artísticos" .
+
+jc:FAC_0011 a skos:ConceptScheme ;
+    skos:prefLabel "Historia Urbana" .
+
+jc:FAC_0012 a skos:ConceptScheme ;
+    skos:prefLabel "Innovación Digital" .
+
+jc:FAC_0013 a skos:ConceptScheme ;
+    skos:prefLabel "Memoria y Política" .
+
+jc:FAC_0014 a skos:ConceptScheme ;
+    skos:prefLabel "Metodología Curatorial" .
+
+jc:FAC_0015 a skos:ConceptScheme ;
+    skos:prefLabel "Metodología Histórica" .
+
+jc:FAC_0016 a skos:ConceptScheme ;
+    skos:prefLabel "Metodología Tecnológica" .
+
+jc:FAC_0017 a skos:ConceptScheme ;
+    skos:prefLabel "Museología Crítica" .
+
+jc:FAC_0018 a skos:ConceptScheme ;
+    skos:prefLabel "Políticas Culturales" .
+
+jc:FAC_0019 a skos:ConceptScheme ;
+    skos:prefLabel "Sociología del Arte" .
+
+jc:FAC_0020 a skos:ConceptScheme ;
+    skos:prefLabel "Teoría Crítica" .
+
+jc:FAC_0021 a skos:ConceptScheme ;
+    skos:prefLabel "Teoría Crítica e Interdisciplina" .
 
 jc:PER_0001 a crm:E21_Person ;
     rdfs:label "Jaime Arnaldo Cuevas Pérez" ;
@@ -792,87 +856,171 @@ jc:LOC_0065 a crm:E53_Place ;
 
 jc:VOC_0001 a skos:Concept ;
     rdfs:label "Humanidades Digitales" ;
-    skos:definition "Campo metodológico que aplica herramientas computacionales, modelado de datos y visualizaciones al patrimonio y la cultura." .
+    skos:definition "Campo metodológico que aplica herramientas computacionales, modelado de datos y visualizaciones al patrimonio y la cultura." ;
+    skos:altLabel "Digital Humanities" ;
+    skos:altLabel "Informática Humanística" ;
+    skos:inScheme jc:FAC_0016 .
 
 jc:VOC_0002 a skos:Concept ;
     rdfs:label "Web Semántica y Linked Open Data (LOD)" ;
-    skos:definition "Publicación de datos interconectados bajo estándares W3C (RDF, SPARQL, Ontologías) para interoperabilidad abierta." .
+    skos:definition "Publicación de datos interconectados bajo estándares W3C (RDF, SPARQL, Ontologías) para interoperabilidad abierta." ;
+    skos:altLabel "Grafos de Conocimiento" ;
+    skos:altLabel "Linked Data" ;
+    skos:altLabel "RDF" ;
+    skos:inScheme jc:FAC_0002 .
 
 jc:VOC_0003 a skos:Concept ;
     rdfs:label "CIDOC-CRM (ISO 21127)" ;
-    skos:definition "Estándar ontológico formal para la integración y mediación de información sobre patrimonio cultural." .
+    skos:definition "Estándar ontológico formal para la integración y mediación de información sobre patrimonio cultural." ;
+    skos:altLabel "Conceptual Reference Model" ;
+    skos:altLabel "Ontología Patrimonial" ;
+    skos:inScheme jc:FAC_0007 .
 
 jc:VOC_0004 a skos:Concept ;
     rdfs:label "Microhistoria Urbana" ;
-    skos:definition "Análisis cualitativo y cuantitativo a escala micro de la arquitectura, nomenclatura y memoria en el espacio de la ciudad." .
+    skos:definition "Análisis cualitativo y cuantitativo a escala micro de la arquitectura, nomenclatura y memoria en el espacio de la ciudad." ;
+    skos:altLabel "Toponimia Crítica" ;
+    skos:altLabel "Urban Microhistory" ;
+    skos:inScheme jc:FAC_0011 .
 
 jc:VOC_0005 a skos:Concept ;
     rdfs:label "Pensamiento Decolonial" ;
-    skos:definition "Perspectiva crítica que deconstruye las narrativas eurocéntricas y la colonialidad del saber en colecciones y museos." .
+    skos:definition "Perspectiva crítica que deconstruye las narrativas eurocéntricas y la colonialidad del saber en colecciones y museos." ;
+    skos:altLabel "Decolonialidad" ;
+    skos:altLabel "Deconstrucción del Canon" ;
+    skos:inScheme jc:FAC_0020 .
 
 jc:VOC_0006 a skos:Concept ;
     rdfs:label "Subalternidad y Representación Afromestiza" ;
-    skos:definition "Estudio de las representaciones visuales y ausencias de sujetos racializados e indígenas en la construcción visual de la nación." .
+    skos:definition "Estudio de las representaciones visuales y ausencias de sujetos racializados e indígenas en la construcción visual de la nación." ;
+    skos:altLabel "Afrodescendencia" ;
+    skos:altLabel "Subaltern Studies" ;
+    skos:altLabel "Visualidad de la Negritud" ;
+    skos:inScheme jc:FAC_0005 .
 
 jc:VOC_0007 a skos:Concept ;
     rdfs:label "Perspectiva de Género y Discipulaje Femenino" ;
-    skos:definition "Revalorización de la agencia de mujeres artistas históricamente subordinadas bajo categorías androcéntricas." .
+    skos:definition "Revalorización de la agencia de mujeres artistas históricamente subordinadas bajo categorías androcéntricas." ;
+    skos:altLabel "Autoría Femenina" ;
+    skos:altLabel "Gender Studies" ;
+    skos:altLabel "Mujeres Artistas" ;
+    skos:inScheme jc:FAC_0006 .
 
 jc:VOC_0008 a skos:Concept ;
     rdfs:label "Geografía del Mercado del Arte" ;
-    skos:definition "Mapeo espacial de la oferta, tasación, especulación, coleccionismo y circulación de bienes artísticos." .
+    skos:definition "Mapeo espacial de la oferta, tasación, especulación, coleccionismo y circulación de bienes artísticos." ;
+    skos:altLabel "Art Market" ;
+    skos:altLabel "Circulación de Colecciones" ;
+    skos:altLabel "Falsificaciones" ;
+    skos:altLabel "Valor de Cambio" ;
+    skos:inScheme jc:FAC_0004 .
 
 jc:VOC_0009 a skos:Concept ;
     rdfs:label "Logística Clavo a Clavo y Conservación Preventiva" ;
-    skos:definition "Gestión integral del riesgo, embalaje, pólizas de seguro y traslado de alta complejidad de obras patrimoniales." .
+    skos:definition "Gestión integral del riesgo, embalaje, pólizas de seguro y traslado de alta complejidad de obras patrimoniales." ;
+    skos:altLabel "Condition Reports" ;
+    skos:altLabel "Nail-to-Nail Insurance" ;
+    skos:altLabel "Registrar" ;
+    skos:inScheme jc:FAC_0009 .
 
 jc:VOC_0010 a skos:Concept ;
     rdfs:label "Descentralización e Itinerancia Territorial" ;
-    skos:definition "Circulación de acervos artísticos estatales hacia regiones fuera de la capital para democratizar el acceso." .
+    skos:definition "Circulación de acervos artísticos estatales hacia regiones fuera de la capital para democratizar el acceso." ;
+    skos:altLabel "Mediación Regional" ;
+    skos:altLabel "Territorial Circulation" ;
+    skos:inScheme jc:FAC_0018 .
 
 jc:VOC_0011 a skos:Concept ;
     rdfs:label "Accesibilidad Universal Web (WCAG)" ;
-    skos:definition "Diseño de experiencias y plataformas digitales accesibles para personas con discapacidad bajo pautas W3C WCAG 2.1/2.2 AA." .
+    skos:definition "Diseño de experiencias y plataformas digitales accesibles para personas con discapacidad bajo pautas W3C WCAG 2.1/2.2 AA." ;
+    skos:altLabel "Accesibilidad Digital" ;
+    skos:altLabel "Inclusión" ;
+    skos:altLabel "Web Accessibility" ;
+    skos:inScheme jc:FAC_0012 .
 
 jc:VOC_0012 a skos:Concept ;
     rdfs:label "Retrato y Modos de Representación" ;
-    skos:definition "Género artístico centrado en la representación de la individualidad o el colectivo y sus implicancias ideológicas de poder y género." .
+    skos:definition "Género artístico centrado en la representación de la individualidad o el colectivo y sus implicancias ideológicas de poder y género." ;
+    skos:altLabel "Autorretrato" ;
+    skos:altLabel "Retrato Afromestizo" ;
+    skos:altLabel "Retrato Burgués" ;
+    skos:altLabel "Tipos y Estereotipos" ;
+    skos:inScheme jc:FAC_0010 .
 
 jc:VOC_0013 a skos:Concept ;
     rdfs:label "Catalogación Razonada y Catastro Curatorial" ;
-    skos:definition "Investigación sistemática y documental exhaustiva de la totalidad del corpus de un artista o acervo." .
+    skos:definition "Investigación sistemática y documental exhaustiva de la totalidad del corpus de un artista o acervo." ;
+    skos:altLabel "Atribución de Obras" ;
+    skos:altLabel "Catálogo Razonado" ;
+    skos:altLabel "Peritaje de Firmas" ;
+    skos:inScheme jc:FAC_0014 .
 
 jc:VOC_0014 a skos:Concept ;
     rdfs:label "Salones Oficiales y Construcción de Identidad Nacional" ;
-    skos:definition "Espacios seculares de consagración artística y legitimación ideológica del Estado-nación decimonónico." .
+    skos:definition "Espacios seculares de consagración artística y legitimación ideológica del Estado-nación decimonónico." ;
+    skos:altLabel "Modernización" ;
+    skos:altLabel "Salones de Arte" ;
+    skos:altLabel "Sociedad Nacional de Bellas Artes" ;
+    skos:inScheme jc:FAC_0019 .
 
 jc:VOC_0015 a skos:Concept ;
     rdfs:label "Memoria Política, Archivo y Derechos Humanos" ;
-    skos:definition "Uso testimonial y estético de la imagen para la denuncia, memoria histórica y resguardo de los derechos humanos." .
+    skos:definition "Uso testimonial y estético de la imagen para la denuncia, memoria histórica y resguardo de los derechos humanos." ;
+    skos:altLabel "Archivo Fotográfico" ;
+    skos:altLabel "Fotorreportaje" ;
+    skos:altLabel "Resistencia Visual" ;
+    skos:inScheme jc:FAC_0013 .
 
 jc:VOC_0016 a skos:Concept ;
     rdfs:label "Geografía Crítica y Redefinición del Paisaje" ;
-    skos:definition "Análisis espacial de las transformaciones territoriales, ecológicas y políticas a través del arte contemporáneo." .
+    skos:definition "Análisis espacial de las transformaciones territoriales, ecológicas y políticas a través del arte contemporáneo." ;
+    skos:altLabel "Acumulación de Capital" ;
+    skos:altLabel "Espacio Practicado" ;
+    skos:altLabel "Paisaje Corporativo" ;
+    skos:inScheme jc:FAC_0008 .
 
 jc:VOC_0017 a skos:Concept ;
     rdfs:label "Museografía Crítica y Pigmentocracia" ;
-    skos:definition "Prácticas expográficas que interpelan la jerarquización eurocéntrica y racializada en la exhibición del patrimonio." .
+    skos:definition "Prácticas expográficas que interpelan la jerarquización eurocéntrica y racializada en la exhibición del patrimonio." ;
+    skos:altLabel "Deconstrucción del Canon" ;
+    skos:altLabel "Depósito Visible" ;
+    skos:altLabel "Grillas de Almacenamiento" ;
+    skos:inScheme jc:FAC_0017 .
 
 jc:VOC_0018 a skos:Concept ;
     rdfs:label "Fuentes Primarias y Archivo Histórico" ;
-    skos:definition "Metodología historiográfica basada en la consulta directa, transcripción y análisis crítico de documentos originales." .
+    skos:definition "Metodología historiográfica basada en la consulta directa, transcripción y análisis crítico de documentos originales." ;
+    skos:altLabel "Actas Institucionales" ;
+    skos:altLabel "Correspondencia Manuscrita" ;
+    skos:altLabel "Prensa Decimonónica" ;
+    skos:inScheme jc:FAC_0015 .
 
 jc:VOC_0019 a skos:Concept ;
     rdfs:label "Imagenología y Peritaje Técnico Material" ;
-    skos:definition "Análisis físico-químico y óptico no destructivo de capas pictóricas y soportes para autenticación y conservación." .
+    skos:definition "Análisis físico-químico y óptico no destructivo de capas pictóricas y soportes para autenticación y conservación." ;
+    skos:altLabel "Macrofotografía PDI" ;
+    skos:altLabel "Pentimenti" ;
+    skos:altLabel "Peritaje de Firmas" ;
+    skos:altLabel "Radiografía" ;
+    skos:inScheme jc:FAC_0003 .
 
 jc:VOC_0020 a skos:Concept ;
     rdfs:label "Descripción Archivística y Norma ISAD(G)" ;
-    skos:definition "Estándar internacional de descripción de fondos y colecciones de archivos históricos para acceso abierto." .
+    skos:definition "Estándar internacional de descripción de fondos y colecciones de archivos históricos para acceso abierto." ;
+    skos:altLabel "Archivo Digital" ;
+    skos:altLabel "Decretos Oficiales" ;
+    skos:altLabel "Digitalización Patrimonial" ;
+    skos:altLabel "ISAD(G)" ;
+    skos:inScheme jc:FAC_0001 .
 
 jc:VOC_0021 a skos:Concept ;
     rdfs:label "Arte, Ciencia y Riesgo Socioambiental" ;
-    skos:definition "Prácticas transdisciplinares entre artes visuales y ciencias de la tierra para la denuncia y modelación de crisis." .
+    skos:definition "Prácticas transdisciplinares entre artes visuales y ciencias de la tierra para la denuncia y modelación de crisis." ;
+    skos:altLabel "Artivismo Ecológico" ;
+    skos:altLabel "Desastres Socionaturales" ;
+    skos:altLabel "Extractivismo" ;
+    skos:altLabel "Zonas de Sacrificio" ;
+    skos:inScheme jc:FAC_0021 .
 
 jc:EDU_0001 a crm:E7_Activity ;
     rdfs:label "Máster Universitario en Humanidades Digitales" .
@@ -2710,8 +2858,6 @@ jc:PER_0001 crm:P14i_performed jc:EXP_0004 .
 
 jc:PER_0004 crm:P14i_performed jc:EXP_0004 .
 
-jc:[Varios] crm:P14i_performed jc:EXP_0004 .
-
 jc:EXP_0004 crm:P7_took_place_at jc:LOC_0001 .
 
 jc:EXP_0004 crm:P7_took_place_at jc:LOC_0039 .
@@ -2747,8 +2893,6 @@ jc:EXP_0007 crm:P7_took_place_at jc:LOC_0002 .
 jc:PER_0001 crm:P14i_performed jc:EXP_0008 .
 
 jc:PER_0008 crm:P14i_performed jc:EXP_0008 .
-
-jc:53 Artistas emergentes UCH crm:P14i_performed jc:EXP_0008 .
 
 jc:EXP_0008 crm:P7_took_place_at jc:LOC_0002 .
 
@@ -2827,8 +2971,6 @@ jc:PER_0041 crm:P14i_performed jc:EXP_0012 .
 jc:PER_0042 crm:P14i_performed jc:EXP_0012 .
 
 jc:PER_0043 crm:P14i_performed jc:EXP_0012 .
-
-jc:Colección MUSAC crm:P14i_performed jc:EXP_0012 .
 
 jc:EXP_0012 crm:P7_took_place_at jc:LOC_0021 .
 

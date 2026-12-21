@@ -282,10 +282,15 @@ class OutputGenerator:
         ttl_lines.append('@prefix bibo:   <http://purl.org/ontology/bibo/> .')
         ttl_lines.append('@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .')
         ttl_lines.append('@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .')
+        ttl_lines.append('@prefix dcat:   <http://www.w3.org/ns/dcat#> .')
         ttl_lines.append('@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .')
         ttl_lines.append('@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .')
         ttl_lines.append('@prefix jc:     <https://jaimecuevas.com/resource/> .')
         ttl_lines.append('')
+
+        # UNE-ISO 25964-1: esquemas de clasificación (facetas) del tesauro,
+        # declarados una sola vez antes de los conceptos que los referencian.
+        ttl_lines.extend(self._faceta_schemes_to_turtle(nodes))
 
         # Entities
         for node in nodes:
@@ -411,6 +416,40 @@ class OutputGenerator:
         if definition:
             lines.append(f'    skos:definition "{self._escape_turtle_string(definition)}" ;')
 
+        alt_terms = node.get('alt_terms')
+        if alt_terms:
+            for term in alt_terms.split('|'):
+                term = term.strip()
+                if term:
+                    lines.append(f'    skos:altLabel "{self._escape_turtle_string(term)}" ;')
+
+        # UNE-ISO 25964-1: faceta/esquema de clasificación del concepto,
+        # modelada como skos:ConceptScheme (declarada aparte, ver
+        # _faceta_schemes_to_turtle).
+        scheme_id = node.get('scheme_id')
+        if scheme_id:
+            lines.append(f'    skos:inScheme jc:{scheme_id} ;')
+
+        return lines
+
+    def _faceta_schemes_to_turtle(self, nodes: List[Dict]) -> List[str]:
+        """Declara cada faceta de tesauro_facetas referenciada por algún
+        Concept como un skos:ConceptScheme propio, para que skos:inScheme
+        (arriba) apunte a un recurso real, no solo a un URI sin declarar."""
+        vistos: Dict[str, str] = {}
+        for node in nodes:
+            if node.get('type') != 'Concept':
+                continue
+            scheme_id = node.get('scheme_id')
+            scheme_label = node.get('scheme')
+            if scheme_id and scheme_id not in vistos:
+                vistos[scheme_id] = scheme_label or scheme_id
+
+        lines = []
+        for scheme_id, label in sorted(vistos.items()):
+            lines.append(f"jc:{scheme_id} a skos:ConceptScheme ;")
+            lines.append(f'    skos:prefLabel "{self._escape_turtle_string(label)}" .')
+            lines.append('')
         return lines
 
     def _link_to_turtle(self, link: Dict) -> List[str]:

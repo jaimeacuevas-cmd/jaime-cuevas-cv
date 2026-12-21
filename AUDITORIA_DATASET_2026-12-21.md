@@ -143,6 +143,39 @@ Aparte, al revisar `data/fuentes_del_proyecto.csv` para esta misma pregunta, se 
 
 → **Tratamiento**: ver `CHANGELOG.md [1.6.0]`. Pruebas de regresión nuevas: `tests/test_esquema_sqlite.py::test_periodos_no_usan_guion_crudo_como_separador_de_rango`, `tests/test_pipeline.py::test_periodo_actividad_edtf_se_parsea_correctamente`, `tests/test_pipeline.py::test_actividades_periodo_dividido_no_queda_como_rango_crudo`, `tests/test_fuentes_del_proyecto.py` (nuevo archivo, cubre la alineación de columnas de `fuentes_del_proyecto.csv`, sin cobertura previa).
 
+## 12. UNE-ISO 25964-1 para el tesauro, SHACL para el TTL, y dos bugs preexistentes hallados al validar el TTL por primera vez con una librería RDF real (21/12/2026)
+
+Siguiendo la propuesta de `BIBLIOGRAFIA_FUNDAMENTOS.md §3` (`[1.6.0]`), el usuario pidió empezar por dos ítems concretos: UNE-ISO 25964-1 para `tesauro_conceptos` y SHACL para `jaime_knowledge_graph.ttl`. Además pidió incorporar a la propuesta un ítem nuevo: auditar en detalle el cruce de clases/propiedades CIDOC-CRM ya adoptado (`MODELO_ENTIDAD_RELACION.md §3`), que nunca se había verificado contra la especificación primaria.
+
+### 12.1 UNE-ISO 25964-1
+
+`tesauro_conceptos.esquema_clasificacion` era una columna TEXT libre (21 filas, 21 valores distintos, sin tabla propia ni FK) — el mismo antipatrón de "columna libre sin FK" ya corregido antes para otros campos (`DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §3.2`, patrón H6). Se extrajo a `tesauro_facetas` (21 facetas) con FK `tesauro_conceptos.id_faceta`. Se añadió también `tesauro_conceptos_relaciones(id_concepto, tipo_relacion CHECK IN ('jerarquica','asociativa'), id_concepto_relacionado)` para las dos relaciones de UNE-ISO 25964-1 que faltaban (la de equivalencia ya la cubre `tesauro_conceptos_alt_labels`) — **se deja con 0 filas**: no hay en ningún campo del dataset una indicación de qué conceptos se relacionan entre sí jerárquica o asociativamente, y poblarla habría significado inventar esas relaciones. Queda como un juicio editorial de Jaime, no algo que esta migración deba suponer ("nunca adivinado").
+
+En el TTL, cada faceta se exporta como `skos:ConceptScheme` con `skos:prefLabel`, y cada `Concept` gana `skos:inScheme` (apuntando a su faceta) y `skos:altLabel` (ya existía el dato en `tesauro_conceptos_alt_labels`, pero nunca llegaba al grafo — ver 12.2).
+
+### 12.2 Regresión hallada: `Concept.alt_terms` siempre `None` desde `[1.4.0]`
+
+Al construir el nodo `Concept` para exponer la nueva faceta, se encontró que `alt_terms` ya venía siempre vacío. Causa: en `[1.4.0]`, `tesauro_conceptos.terminos_alternativos` se movió a su propia tabla (`tesauro_conceptos_alt_labels`), pero `SQLiteReader.read_all_sheets()` nunca se actualizó para reconstruirlo en el join de salida — exactamente la misma clase de bug ya corregida antes para `*_autoridades`/`personas_identificadores`, pero esta instancia nunca se había detectado porque ningún test comprobaba `alt_terms` directamente. Corregido con un nuevo método `SQLiteReader._conceptos()` que reconstruye `terminos_alternativos` (y ahora también `esquema_clasificacion`/`id_faceta`) en el join.
+
+### 12.3 SHACL — y dos bugs de sintaxis Turtle hallados al parsear el TTL por primera vez
+
+Antes de escribir las shapes SHACL, se intentó parsear `jaime_knowledge_graph.ttl` con `rdflib` como paso de sanidad — y falló. **Nadie había validado el TTL exportado con una librería RDF real antes de esta sesión**; la validación existente (`scripts/etl/validation.py::DataValidator`) solo corre sobre los diccionarios Python previos a la exportación, nunca sobre el archivo Turtle en sí. Dos defectos preexistentes, independientes de UNE-ISO 25964-1, salieron a la luz:
+
+1. **Prefijo `dcat:` nunca declarado**: `predicados_permitidos.csv` incluye `dcat:produces` (1 link: `PRJ_0008 dcat:produces DIG_0016`), pero `scripts/etl/output_generator.py::generate_turtle()` nunca emitía el `@prefix dcat:` correspondiente — Turtle inválido (prefijo sin enlazar). Corregido añadiendo la declaración.
+2. **`nombre_libre` tratado como si fuera un `id_agente` real**: al generar los enlaces implícitos Artistas→Exposición y Co-curadores→Exposición, el código trataba cada token de `actividades_agentes` separado por `|` como un ID de nodo del grafo, sin distinguir los casos donde no hay FK y el campo trae en su lugar un valor de respaldo en texto libre (`"[Varios]"`, `"53 Artistas emergentes UCH"`, `"Colección MUSAC"`). Esto producía un link con `source: "[Varios]"`, que en el TTL se exporta como `jc:[Varios]` — **no es un PNAME válido en Turtle** (los corchetes rompen la sintaxis), lo que impedía parsear el archivo completo, no solo esa entidad. Corregido filtrando a tokens que empiezan con `'PER_'`, siguiendo el mismo criterio ya usado en el archivo para `loc_origen_id.startswith('LOC_')`. Verificado contra los CSV: afecta exactamente 3 filas (`EXP_0004`, `EXP_0008`, `EXP_0012`); el conteo de links del grafo completo bajó de 878 a 875, coincidiendo exactamente con las 3 filas corregidas (sin pérdida de datos no relacionados).
+
+Con ambos corregidos, `rdflib.Graph().parse(..., format='turtle')` pasa de fallar por completo a parsear 1826 triples correctamente.
+
+Se escribió `data/shapes.ttl` con tres shapes (`jcs:EntidadConLabelShape`: toda entidad CIDOC/SKOS debe tener `rdfs:label`; `jcs:ConceptoConFacetaShape`: todo `skos:Concept` debe tener exactamente un `skos:inScheme` de clase `skos:ConceptScheme`; `jcs:FacetaConPrefLabelShape`: toda faceta debe tener `skos:prefLabel`), validado con `pyshacl.validate(inference='none')` — `conforms: True` contra el TTL ya corregido. Se verificó además que las shapes realmente detectan violaciones (no son vacuamente verdaderas): un `skos:Concept` de prueba sin `skos:inScheme` produce `conforms: False` con un `MinCountConstraintComponent` claro. La validación se integró en `scripts/build.py` como `[STAGE 6b]` (falla el build si el TTL no conforma) y se añadió `tests/test_pipeline.py::test_ttl_exportado_conforma_con_shacl_shapes` como regresión.
+
+Deliberadamente fuera de alcance de esta pasada de SHACL (documentado en `data/shapes.ttl`, no implementado): validación del vocabulario de predicados permitidos y de coordenadas geográficas contra rangos válidos — "queda para una pasada posterior".
+
+### 12.4 Hallazgo incidental: `crm:P108_has_produced` usado más ampliamente de lo que define CIDOC-CRM
+
+Al tocar el cruce CIDOC-CRM de `MODELO_ENTIDAD_RELACION.md §3` para documentar el ítem nuevo de auditoría pedido por el usuario, un primer spot-check contra la ficha sellada de CIDOC-CRM v7.1.3 (`bibliografia_central/fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`, cita `CB_412af0e7_b27ad5cf`) encontró que `crm:P108_has_produced` se usa en 43 filas de `relaciones_grafo_lod` para `actividad→actividad` genérica (p. ej. `PRJ_0008→PUB_0001`, un proyecto que produce una publicación), pero la especificación define su dominio/rango como `E12_Production → E24_Physical_Human-Made_Thing`, más estrecho que el uso real. **No se corrige aquí** — la ficha sellada solo tiene 14 citas verificadas, no la especificación completa (234 páginas), así que una auditoría completa del resto de la tabla de cruce necesita primero decidir si se amplía la ficha o se acepta una lectura general explícitamente marcada como no verificada. Documentado como hallazgo abierto en `MODELO_ENTIDAD_RELACION.md §3` y como ítem 7 de `BIBLIOGRAFIA_FUNDAMENTOS.md §3`.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.7.0]`.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

@@ -150,6 +150,28 @@ class SQLiteReader:
             "SELECT id_agente, valor FROM personas_identificadores WHERE tipo = ?", (tipo,)
         )}
 
+    def _conceptos(self) -> List[Dict[str, Any]]:
+        """tesauro_conceptos + nombre_faceta (antes esquema_clasificacion, TEXT
+        libre -- UNE-ISO 25964-1 §2.1) + terminos_alternativos reconstruido
+        desde tesauro_conceptos_alt_labels (antes columna directa; moverlo a
+        tabla propia en [1.4.0] rompió en silencio Concept.alt_terms, nunca
+        detectado hasta ahora)."""
+        alt_labels: Dict[str, List[str]] = {}
+        for r in self.conn.execute(
+            "SELECT id_concepto, termino_alternativo FROM tesauro_conceptos_alt_labels "
+            "ORDER BY id_concepto, termino_alternativo"
+        ):
+            alt_labels.setdefault(r[0], []).append(r[1])
+
+        filas = self._rows(
+            "SELECT tc.*, tf.nombre_faceta FROM tesauro_conceptos tc "
+            "LEFT JOIN tesauro_facetas tf ON tf.id_faceta = tc.id_faceta"
+        )
+        for f in filas:
+            f['esquema_clasificacion'] = f.pop('nombre_faceta') or ''
+            f['terminos_alternativos'] = ' | '.join(alt_labels.get(f['id_concepto'], []))
+        return filas
+
     # -----------------------------------------------------------------
     # Reconstrucción del bloque geoespacial (antes copiado en 7 hojas,
     # ahora una sola tabla eventos_geograficos con FK real a actividades).
@@ -360,7 +382,7 @@ class SQLiteReader:
             'Agent': personas,
             'Organization': organizaciones,
             'Location': lugares,
-            'Concept': self._rows("SELECT * FROM tesauro_conceptos"),
+            'Concept': self._conceptos(),
             'Education': self._formacion_academica(),
             'Position': self._trayectoria_laboral(),
             'Publication': self._publicaciones(),

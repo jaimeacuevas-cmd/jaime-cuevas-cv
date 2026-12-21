@@ -55,6 +55,8 @@ erDiagram
 | `organizaciones` | `E74_Group` (o `E40_Legal_Body` si se requiere persona jurídica) | `ciudad`/`pais` se mantienen como atributo descriptivo simple, no como FK a `lugares` — ver decisión en §5 |
 | `lugares` | `E53_Place` | identificadores externos en `lugares_autoridades`, no como columna directa (ver fila de arriba) |
 | `tesauro_conceptos` / `tesauro_conceptos_alt_labels` | `E55_Type` / `skos:Concept`, `skos:prefLabel`, `skos:altLabel` | primera vez que `terminos_alternativos` es realmente multivaluado en SKOS, no una celda `\|`-separada |
+| `tesauro_facetas` | `skos:ConceptScheme` (`tesauro_conceptos.id_faceta`→`skos:inScheme`) | UNE-ISO 25964-1 (`[1.6.0]`): antes `esquema_clasificacion` TEXT libre, 21/21 filas con un valor distinto, sin tabla propia — mismo antipatrón H6 ya resuelto por `coleccion_maturana` (`DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §3.2`) |
+| `tesauro_conceptos_relaciones` | relación jerárquica/asociativa de UNE-ISO 25964-1 entre dos `skos:Concept` distintos (equivalencia ya cubierta por `tesauro_conceptos_alt_labels`, arriba) | creada vacía a propósito: no hay evidencia en el dataset de qué conceptos se relacionan entre sí; poblarla es criterio editorial de Jaime, no de esta migración |
 | `tipos_actividad` | `E55_Type` aplicado a `E7_Activity` | vocabulario cerrado, mismo patrón que `predicados_permitidos` |
 | `actividades` | `E7_Activity` | `id_agente`→`P14_carried_out_by`; `id_organizacion`+`rol_organizacion`→`P14_carried_out_by`/`P11_had_participant` según rol; `periodo_inicio`/`periodo_fin`→`P4_has_time-span` (EDTF); `titulo`→`P102_has_title`; `id_organizacion` nulo + `institucion_libre`→ mismo patrón `nombre_libre` ya usado (texto libre documentado, nunca descartado) |
 | `actividades_formacion/_publicacion/_exposicion/_medio/_portafolio` | atributos específicos de la subclase de `E7_Activity` (sin subclase CRM 1:1 dedicada; CRM no obliga una clase distinta por cada tipo de currículum) | patrón "herencia de tablas": solo columnas que no generalizan |
@@ -64,6 +66,16 @@ erDiagram
 | `eventos_geograficos` | geometría de apoyo para `cartografia.geojson`; no es una clase CRM propia, es la proyección cartográfica de la actividad | FK real a `actividades` (antes polimórfica, validada solo en Python) |
 | `eventos_geograficos_escalas` / `_conceptos` | `P2_has_type` / `skos:Concept` (vía `tesauro_conceptos`, con `concepto_libre` como residuo no resuelto) | generaliza `escala_territorial`/`concepto_espacial` |
 | `relaciones_grafo_lod` | capa RDF genérica, superpuesta al modelo relacional — **no es una tabla CRM, es el mecanismo de exportación a grafo para relaciones que no tienen columna estructural propia** | ver §4 |
+
+> **Hallazgo de auditoría (21/12/2026, sin corregir todavía)**: `crm:P108_has_produced`
+> (43 filas de `relaciones_grafo_lod`, p. ej. `PRJ_0008`→`PUB_0001`) se usa hoy para
+> `actividad→actividad` en general. La ficha sellada de la especificación primaria
+> (`fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`, cita `CB_412af0e7_b27ad5cf`)
+> define P108 con un dominio/rango más estrecho: **E12 Production** → **E24 Physical
+> Human-Made Thing**. Un `PRJ_` no es necesariamente una `E12_Production`, y un `PUB_`
+> no es un objeto físico (sería `E73_Information_Object`, con su propia cadena de
+> propiedades). No se corrige aquí — ver `BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 7 para
+> el resto de esta tabla de cruce, pendiente de la misma verificación.
 
 ## 4. `relaciones_grafo_lod`: qué se deriva y qué sigue editable
 
