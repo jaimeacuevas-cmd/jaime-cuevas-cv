@@ -333,6 +333,9 @@ jc:ORG_0036 a crm:E74_Group ;
 jc:ORG_0037 a crm:E74_Group ;
     rdfs:label "Instituto de Estudios Secundarios, Facultad de Artes UCH" .
 
+jc:ORG_0038 a crm:E74_Group ;
+    rdfs:label "PUDU. Cultural Data Lab" .
+
 jc:ORG_0039 a crm:E74_Group ;
     rdfs:label "Museo Nacional de San Carlos" ;
     skos:exactMatch <https://www.wikidata.org/wiki/Q6940509> .
@@ -350,6 +353,9 @@ jc:ORG_0042 a crm:E74_Group ;
 
 jc:ORG_0043 a crm:E74_Group ;
     rdfs:label "Promoción del Arte" .
+
+jc:ORG_0044 a crm:E74_Group ;
+    rdfs:label "Instituto de Seguridad Laboral" .
 
 jc:LOC_0001 a crm:E53_Place ;
     rdfs:label "Museo Nacional de Bellas Artes (MNBA)" ;
@@ -674,8 +680,7 @@ jc:LOC_0047 a crm:E53_Place ;
     rdfs:label "Instituto de Seguridad Laboral (ISL)" ;
     geo:long -70.65 ;
     geo:lat -33.444 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q5918342> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0048 a crm:E53_Place ;
     rdfs:label "Centro de Estudios Judaicos, Universidad de Chile" ;
@@ -1286,6 +1291,9 @@ jc:COM_0027 a crm:E7_Activity ;
 jc:DIG_0001 a crm:E73_Information_Object ;
     rdfs:label "QUINSAC. Estudios razonados de arte y coleccionismo" .
 
+jc:DIG_0006 a crm:E73_Information_Object ;
+    rdfs:label "Monvoisin: huellas territoriales de un artista" .
+
 jc:DIG_0008 a crm:E73_Information_Object ;
     rdfs:label "Plataforma virtual Salón de Estudiantes" .
 
@@ -1309,6 +1317,9 @@ jc:DIG_0014 a crm:E73_Information_Object ;
 
 jc:DIG_0015 a crm:E73_Information_Object ;
     rdfs:label "Archivo de Conferencias y Webinars" .
+
+jc:DIG_0016 a crm:E73_Information_Object ;
+    rdfs:label "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América" .
 
 jc:ORG_0002 crm:P87_is_identified_by jc:LOC_0001 .
 
@@ -1377,6 +1388,8 @@ jc:ORG_0034 crm:P87_is_identified_by jc:LOC_0043 .
 jc:ORG_0035 crm:P87_is_identified_by jc:LOC_0044 .
 
 jc:ORG_0036 crm:P87_is_identified_by jc:LOC_0045 .
+
+jc:ORG_0044 crm:P87_is_identified_by jc:LOC_0047 .
 
 jc:ORG_0037 crm:P87_is_identified_by jc:LOC_0048 .
 
@@ -1512,7 +1525,7 @@ jc:PER_0001 crm:P14i_performed jc:ORG_0034 .
 
 jc:PER_0001 crm:P14i_performed jc:ORG_0037 .
 
-jc:PER_0001 crm:P14i_performed jc:ORG_0038 .
+jc:PER_0001 crm:P14i_performed jc:ORG_0044 .
 
 jc:PER_0001 crm:P14i_performed jc:ORG_0003 .
 
@@ -2004,7 +2017,7 @@ jc:EXP_0011_03 crm:P14i_performed jc:CAR_0013 .
 
 jc:PRJ_0007 crm:P7_took_place_at jc:LOC_0013 .
 
-jc:PRJ_0008 dcat:produces jc:DIG_0006 .
+jc:PRJ_0008 dcat:produces jc:DIG_0016 .
 
 jc:EXP_0001 crm:P14i_performed jc:PRJ_0008 .
 
@@ -2098,6 +2111,8 @@ jc:EDU_0015 crm:P87_is_identified_by jc:ORG_0007 .
 
 jc:PER_0001 crm:P14i_performed jc:EDU_0016 .
 
+jc:EDU_0016 crm:P87_is_identified_by jc:ORG_0044 .
+
 jc:PER_0001 crm:P14i_performed jc:CAR_0001 .
 
 jc:CAR_0001 crm:P14_carried_out_by jc:ORG_0002 .
@@ -2145,6 +2160,8 @@ jc:PER_0001 crm:P14i_performed jc:CAR_0011 .
 jc:CAR_0011 crm:P14_carried_out_by jc:ORG_0004 .
 
 jc:PER_0001 crm:P14i_performed jc:CAR_0012 .
+
+jc:CAR_0012 crm:P14_carried_out_by jc:ORG_0038 .
 
 jc:PER_0001 crm:P14i_performed jc:CAR_0013 .
 
@@ -2636,6 +2653,8 @@ jc:PER_0009 crm:P14i_performed jc:PRJ_0017 .
 
 jc:PER_0001 crm:P14i_performed jc:DIG_0001 .
 
+jc:PER_0001 crm:P14i_performed jc:DIG_0006 .
+
 jc:PER_0001 crm:P14i_performed jc:DIG_0008 .
 
 jc:PER_0001 crm:P14i_performed jc:DIG_0009 .
@@ -2651,6 +2670,8 @@ jc:PER_0001 crm:P14i_performed jc:DIG_0013 .
 jc:PER_0001 crm:P14i_performed jc:DIG_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:DIG_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0016 .
 
 jc:PUB_0017 crm:P7_took_place_at jc:LOC_0019 .
 
@@ -2675,3 +2696,5 @@ jc:EDU_0011 crm:P7_took_place_at jc:LOC_0044 .
 jc:EDU_0011 crm:P7_took_place_at jc:LOC_0065 .
 
 jc:EDU_0014 crm:P7_took_place_at jc:LOC_0042 .
+
+jc:EDU_0016 crm:P7_took_place_at jc:LOC_0047 .

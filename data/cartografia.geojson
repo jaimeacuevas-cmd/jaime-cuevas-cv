@@ -2,8 +2,8 @@
   "type": "FeatureCollection",
   "metadata": {
     "projection": "WGS84",
-    "feature_count": 57,
-    "filtered_count": 7
+    "feature_count": 58,
+    "filtered_count": 6
   },
   "features": [
     {
@@ -1152,6 +1152,31 @@
         "micro_summary": null,
         "is_core": false,
         "parent_org_id": null,
+        "is_user_primary": false,
+        "precision_type": "exact"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.65,
+          -33.444
+        ]
+      },
+      "properties": {
+        "id": "LOC_0047",
+        "name": "Instituto de Seguridad Laboral (ISL)",
+        "type": "Location",
+        "city": "Santiago",
+        "country": null,
+        "wikidata": null,
+        "description": null,
+        "why_relevant": null,
+        "micro_summary": null,
+        "is_core": false,
+        "parent_org_id": "ORG_0044",
         "is_user_primary": false,
         "precision_type": "exact"
       }

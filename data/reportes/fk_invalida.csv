@@ -1,5 +1,2 @@
 hoja,id_fila,columna,valor_original,texto_libre_preservado
-Lugares_y_Sedes,LOC_0047,parent_org_id,ORG_0038,
-Formacion_Academica,EDU_0016,id_organizacion,ORG_0038,Instituto de Seguridad Laboral (ISL)
-Trayectoria_Laboral,CAR_0012,id_organizacion,ORG_0038,PUDU. Cultural Data Lab
 Exposiciones_Curadurias,EXP_0006,id_organizacion_sede,https://www.cultura.gob.cl/eventos-actividades/en-emotivo-homenaje-la-imagen-de-rodrigo-rojas-de-negri-recorrio-las-calles-de-santiago/; https://radio.uchile.cl/agenda_cultural/a-30-anos-rodrigo-rojas-de-negri/,"Museo de la Memoria y los DDHH, Estación Metro - Av. Matucana 501, Santiago"
