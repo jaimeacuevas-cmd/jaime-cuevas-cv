@@ -152,6 +152,25 @@ def test_actividades_periodo_dividido_no_queda_como_rango_crudo(grafo_completo):
     assert pub_0017["year"] == 2014
 
 
+def test_education_exhibition_project_media_exponen_period_real(grafo_completo):
+    """Defecto preexistente detectado al revisar hallazgos pendientes de la
+    auditoría (21/12/2026): _transform_education/_exhibition/_project leían
+    normalize_period(row.get('periodo')), pero esas filas nunca traen esa
+    clave -- traen periodo_inicio/periodo_fin por separado (ver
+    _transform_position, que ya usaba las columnas correctas). 'period'
+    quedaba siempre None y la UI (index.html, campo 'Temporalidad') nunca
+    mostraba nada para estos 4 tipos, pese a tener el dato real. Media
+    (Medios_y_Congresos) ni siquiera lo intentaba. Corregido con
+    normalize_period_range(), que arma el dict a partir de las dos
+    columnas en vez de parsear una sola cadena combinada."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+
+    for node_id in ["EDU_0001", "EXP_0001", "PRJ_0001", "COM_0001"]:
+        node = nodes[node_id]
+        assert node["period"] is not None, f"{node_id}.period no debe ser None"
+        assert node["period"]["start"] is not None
+
+
 def test_concept_expone_alt_terms_y_faceta_une_iso_25964_1(grafo_completo):
     """Regresión propia, introducida en [1.4.0] y nunca detectada hasta ahora:
     al mover tesauro_conceptos.terminos_alternativos a

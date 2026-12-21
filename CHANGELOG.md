@@ -6,6 +6,20 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.18.0] - 2026-12-21
+
+### Fixed
+- **`period` siempre `None` en Education/Exhibition/Project (y nunca intentado en Media)**: defecto preexistente, ya documentado como tal en `AUDITORIA_DATASET_2026-12-21.md §11` desde la corrección de EDTF en `[1.6.0]`, pero recién evaluado a fondo ahora a pedido explícito del usuario ("revisa el defecto preexistente que indicas"). `_transform_education`/`_transform_exhibition`/`_transform_project` llamaban `normalize_period(row.get('periodo'))`, pero esas filas nunca traen la clave `'periodo'` — traen `periodo_inicio`/`periodo_fin` por separado (a diferencia de `_transform_position`, que sí usaba las columnas correctas desde el inicio). Resultado real, no solo teórico: **las 16 Education + 30 Exhibition + 21 Project del grafo mostraban "Temporalidad" vacía en la ficha de `index.html`**, pese a tener la fecha en la base. `_transform_media` directamente nunca intentaba extraer ningún dato temporal (27 filas también sin fecha visible).
+- `scripts/etl/utils.py`: nueva función `normalize_period_range(inicio, fin)` — arma el dict `{'start','end','display'}` a partir de dos columnas EDTF ya separadas (distinto de `normalize_period()`, que sigue parseando una sola cadena combinada `'YYYY/YYYY'`, uso correcto para `personas.periodo_actividad`). Si `inicio`/`fin` son el mismo año, `end` se deja en `None` (evita mostrar `"2025/2025"` en vez de `"2025"`).
+- `scripts/etl/transformation.py`: los 4 `_transform_*` afectados pasan a usar `normalize_period_range(row.get('periodo_inicio'), row.get('periodo_fin'))` (las columnas originales siguen disponibles en la fila reconstruida por `SQLiteReader`, vía el `**f` que ya incluye `periodo_inicio`/`periodo_fin` sin alias).
+- `index.html`: `data.period` pasó de ser un string (nunca lo fue realmente, por el bug anterior) a ser siempre el dict `{start,end,display}` — la línea de "Temporalidad" en la ficha ahora lee `data.period.display`, no el objeto completo (que habría renderizado `[object Object]`).
+- `tests/test_pipeline.py::test_education_exhibition_project_media_exponen_period_real` (regresión): confirma `period` no-`None` para un nodo de cada uno de los 4 tipos.
+
+### Verified
+- 67/67 tests, `scripts/build.py` con SHACL conforms + `ALL VALIDATIONS PASSED`. Confirmado en `data/graph_data.json`: 16/16 Education, 30/30 Exhibition, 21/21 Project y 27/27 Media ahora exponen `period` con `start` real.
+
+---
+
 ## [1.17.0] - 2026-12-21
 
 ### Added

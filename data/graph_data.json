@@ -3327,7 +3327,11 @@
       "source_sheet": "",
       "row_number": 1,
       "institution": "Universitat de Barcelona",
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": 2026,
+        "display": "2025/2026"
+      },
       "field": null,
       "coordinates": [
         2.1734,
@@ -3347,7 +3351,11 @@
       "source_sheet": "",
       "row_number": 2,
       "institution": "Ministerio de Ciencia, Innovación y Universidades",
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "field": null,
       "coordinates": [
         -3.7038,
@@ -3367,7 +3375,11 @@
       "source_sheet": "",
       "row_number": 3,
       "institution": "Universidad Adolfo Ibáñez",
-      "period": null,
+      "period": {
+        "start": 2015,
+        "end": 2017,
+        "display": "2015/2017"
+      },
       "field": null,
       "coordinates": [
         -70.5516,
@@ -3387,7 +3399,11 @@
       "source_sheet": "",
       "row_number": 4,
       "institution": "Universidad de Chile",
-      "period": null,
+      "period": {
+        "start": 2008,
+        "end": 2011,
+        "display": "2008/2011"
+      },
       "field": null,
       "coordinates": [
         -70.682,
@@ -3407,7 +3423,11 @@
       "source_sheet": "",
       "row_number": 5,
       "institution": "Universidad Alberto Hurtado",
-      "period": null,
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "field": null,
       "coordinates": [
         -70.6615,
@@ -3427,7 +3447,11 @@
       "source_sheet": "",
       "row_number": 6,
       "institution": "Universidad de Chile (IEI)",
-      "period": null,
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "field": null,
       "coordinates": [
         -70.65,
@@ -3447,7 +3471,11 @@
       "source_sheet": "",
       "row_number": 7,
       "institution": "IDEA - Universidad de Santiago de Chile",
-      "period": null,
+      "period": {
+        "start": 2014,
+        "end": 2015,
+        "display": "2014/2015"
+      },
       "field": null,
       "coordinates": [
         -70.6789,
@@ -3467,7 +3495,11 @@
       "source_sheet": "",
       "row_number": 8,
       "institution": "Universidad Adolfo Ibáñez",
-      "period": null,
+      "period": {
+        "start": 2012,
+        "end": 2013,
+        "display": "2012/2013"
+      },
       "field": null,
       "coordinates": [
         -70.5516,
@@ -3487,7 +3519,11 @@
       "source_sheet": "",
       "row_number": 9,
       "institution": "Ministerio de Educación, Cultura y Deporte (España)",
-      "period": null,
+      "period": {
+        "start": 2012,
+        "end": null,
+        "display": "2012"
+      },
       "field": null,
       "coordinates": [
         -3.703136525126451,
@@ -3507,7 +3543,11 @@
       "source_sheet": "",
       "row_number": 10,
       "institution": "Instituto Mexicano de Curaduría y Restauración",
-      "period": null,
+      "period": {
+        "start": 2020,
+        "end": null,
+        "display": "2020"
+      },
       "field": null,
       "coordinates": [
         -99.1332,
@@ -3527,7 +3567,11 @@
       "source_sheet": "",
       "row_number": 11,
       "institution": "CENFOTO UDP",
-      "period": null,
+      "period": {
+        "start": 2020,
+        "end": null,
+        "display": "2020"
+      },
       "field": null,
       "coordinates": [
         -70.65,
@@ -3547,7 +3591,11 @@
       "source_sheet": "",
       "row_number": 12,
       "institution": "Centro de Estudios Judaicos, Universidad de Chile",
-      "period": null,
+      "period": {
+        "start": 2010,
+        "end": null,
+        "display": "2010"
+      },
       "field": null,
       "coordinates": [
         -70.65,
@@ -3567,7 +3615,11 @@
       "source_sheet": "",
       "row_number": 13,
       "institution": "Centro de Estudios Árabes, Universidad de Chile",
-      "period": null,
+      "period": {
+        "start": 2008,
+        "end": null,
+        "display": "2008"
+      },
       "field": null,
       "coordinates": [
         -70.65,
@@ -3587,7 +3639,11 @@
       "source_sheet": "",
       "row_number": 14,
       "institution": "Pontificia Universidad Católica de Chile (PUC)",
-      "period": null,
+      "period": {
+        "start": 2020,
+        "end": null,
+        "display": "2020"
+      },
       "field": null,
       "coordinates": [
         -70.6406,
@@ -3607,7 +3663,11 @@
       "source_sheet": "",
       "row_number": 15,
       "institution": "SERPAT / Programa BiblioRedes",
-      "period": null,
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "field": null,
       "coordinates": [
         -70.6439,
@@ -3627,7 +3687,11 @@
       "source_sheet": "",
       "row_number": 16,
       "institution": "Instituto de Seguridad Laboral (ISL)",
-      "period": null,
+      "period": {
+        "start": 2021,
+        "end": null,
+        "display": "2021"
+      },
       "field": null,
       "coordinates": [
         -70.65,
@@ -4240,7 +4304,11 @@
       "source_sheet": "",
       "row_number": 1,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador General | Productor",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4256,7 +4324,11 @@
       "source_sheet": "",
       "row_number": 2,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4272,7 +4344,11 @@
       "source_sheet": "",
       "row_number": 3,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4288,7 +4364,11 @@
       "source_sheet": "",
       "row_number": 4,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4304,7 +4384,11 @@
       "source_sheet": "",
       "row_number": 5,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4320,7 +4404,11 @@
       "source_sheet": "",
       "row_number": 6,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4336,7 +4424,11 @@
       "source_sheet": "",
       "row_number": 7,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4352,7 +4444,11 @@
       "source_sheet": "",
       "row_number": 8,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4368,7 +4464,11 @@
       "source_sheet": "",
       "row_number": 9,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4384,7 +4484,11 @@
       "source_sheet": "",
       "row_number": 10,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4400,7 +4504,11 @@
       "source_sheet": "",
       "row_number": 11,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4416,7 +4524,11 @@
       "source_sheet": "",
       "row_number": 12,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4432,7 +4544,11 @@
       "source_sheet": "",
       "row_number": 13,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4448,7 +4564,11 @@
       "source_sheet": "",
       "row_number": 14,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Coordinador Logístico Clavo a Clavo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4464,7 +4584,11 @@
       "source_sheet": "",
       "row_number": 15,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Co-Curador | Investigador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4480,7 +4604,11 @@
       "source_sheet": "",
       "row_number": 16,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "role": "Co-Curador | Investigador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4496,7 +4624,11 @@
       "source_sheet": "",
       "row_number": 17,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2022,
+        "end": 2023,
+        "display": "2022/2023"
+      },
       "role": "Co-Curador | Coordinador Editorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4512,7 +4644,11 @@
       "source_sheet": "",
       "row_number": 18,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "role": "Co-Curador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4528,7 +4664,11 @@
       "source_sheet": "",
       "row_number": 19,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2016,
+        "end": null,
+        "display": "2016"
+      },
       "role": "Curador Principal | Investigador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4544,7 +4684,11 @@
       "source_sheet": "",
       "row_number": 20,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2013,
+        "end": null,
+        "display": "2013"
+      },
       "role": "Asistente de Investigación Curatorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4560,7 +4704,11 @@
       "source_sheet": "",
       "row_number": 21,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2013,
+        "end": null,
+        "display": "2013"
+      },
       "role": "Coordinador | Productor | Gestor General",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4576,7 +4724,11 @@
       "source_sheet": "",
       "row_number": 22,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2013,
+        "end": null,
+        "display": "2013"
+      },
       "role": "Asistente Curatorial y Operativo",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4592,7 +4744,11 @@
       "source_sheet": "",
       "row_number": 23,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "role": "Coordinador de Itinerancia Territorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4608,7 +4764,11 @@
       "source_sheet": "",
       "row_number": 24,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "role": "Coordinador de Itinerancia Territorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4624,7 +4784,11 @@
       "source_sheet": "",
       "row_number": 25,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Coordinador de Itinerancia Territorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4640,7 +4804,11 @@
       "source_sheet": "",
       "row_number": 26,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Coordinador de Itinerancia Territorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4656,7 +4824,11 @@
       "source_sheet": "",
       "row_number": 27,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2019,
+        "end": null,
+        "display": "2019"
+      },
       "role": "Coordinador de Itinerancia Territorial",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4672,7 +4844,11 @@
       "source_sheet": "",
       "row_number": 28,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2016,
+        "end": null,
+        "display": "2016"
+      },
       "role": "Curador Asistente",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4688,7 +4864,11 @@
       "source_sheet": "",
       "row_number": 29,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2022,
+        "end": null,
+        "display": "2022"
+      },
       "role": "Curador Principal | Investigador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4704,7 +4884,11 @@
       "source_sheet": "",
       "row_number": 30,
       "location": null,
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Artista Featured",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4720,7 +4904,11 @@
       "source_sheet": "",
       "row_number": 1,
       "funder": "FONDART Regional",
-      "period": null,
+      "period": {
+        "start": 2026,
+        "end": null,
+        "display": "2026"
+      },
       "role": "Investigador Responsable",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4736,7 +4924,11 @@
       "source_sheet": "",
       "row_number": 2,
       "funder": "ANID / FONDECYT Regular",
-      "period": null,
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "role": "Asistente de Investigación",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4752,7 +4944,11 @@
       "source_sheet": "",
       "row_number": 3,
       "funder": "Fundación TyPA / Wikimedia Argentina",
-      "period": null,
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "role": "Autor Galardonado (Ensayo El canon revisitado)",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4768,7 +4964,11 @@
       "source_sheet": "",
       "row_number": 4,
       "funder": "ANID / FONDECYT Regular",
-      "period": null,
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "role": "Asistente de Investigación",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4784,7 +4984,11 @@
       "source_sheet": "",
       "row_number": 5,
       "funder": "FAIP / SERPAT",
-      "period": null,
+      "period": {
+        "start": 2021,
+        "end": null,
+        "display": "2021"
+      },
       "role": "Investigador Responsable",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4800,7 +5004,11 @@
       "source_sheet": "",
       "row_number": 6,
       "funder": "FAIP / DIBAM",
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Coinvestigador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4816,7 +5024,11 @@
       "source_sheet": "",
       "row_number": 7,
       "funder": "Harvard University / Universidad Adolfo Ibáñez",
-      "period": null,
+      "period": {
+        "start": 2018,
+        "end": null,
+        "display": "2018"
+      },
       "role": "Investigador Colaborador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4832,7 +5044,11 @@
       "source_sheet": "",
       "row_number": 8,
       "funder": "MNBA | CNCR | MHN | UAI | UPLA",
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": 2025,
+        "display": "2017/2025"
+      },
       "role": "Investigador y Equipo Coordinador",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4848,7 +5064,11 @@
       "source_sheet": "",
       "row_number": 9,
       "funder": "Museo Provincial Franklin Rawson / U. de San Juan",
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": 2025,
+        "display": "2017/2025"
+      },
       "role": "Equipo Coordinador Transnacional",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4864,7 +5084,11 @@
       "source_sheet": "",
       "row_number": 10,
       "funder": "IIPC-TAREA, Universidad Nacional de San Martín",
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": 2025,
+        "display": "2017/2025"
+      },
       "role": "Equipo Coordinador Transnacional",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4880,7 +5104,11 @@
       "source_sheet": "",
       "row_number": 11,
       "funder": "Museo de Arte de Lima (MALI)",
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": 2025,
+        "display": "2017/2025"
+      },
       "role": "Equipo Coordinador Transnacional",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4896,7 +5124,11 @@
       "source_sheet": "",
       "row_number": 12,
       "funder": "Pinacoteca do Estado de São Paulo",
-      "period": null,
+      "period": {
+        "start": 2017,
+        "end": 2025,
+        "display": "2017/2025"
+      },
       "role": "Equipo Coordinador Transnacional",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4912,7 +5144,11 @@
       "source_sheet": "",
       "row_number": 13,
       "funder": "Consejo Nacional de la Cultura y las Artes (CNCA) / FONDART",
-      "period": null,
+      "period": {
+        "start": 2015,
+        "end": null,
+        "display": "2015"
+      },
       "role": "Investigador Responsable",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4928,7 +5164,11 @@
       "source_sheet": "",
       "row_number": 14,
       "funder": "Fondo Valentín Letelier / Universidad de Chile",
-      "period": null,
+      "period": {
+        "start": 2011,
+        "end": null,
+        "display": "2011"
+      },
       "role": "Responsable General",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4944,7 +5184,11 @@
       "source_sheet": "",
       "row_number": 15,
       "funder": "Ministerio de Educación y Formación Profesional (España)",
-      "period": null,
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "role": "Becario de Excelencia",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4960,7 +5204,11 @@
       "source_sheet": "",
       "row_number": 16,
       "funder": "Fondo de Desarrollo Institucional / Ministerio de Educación",
-      "period": null,
+      "period": {
+        "start": 2012,
+        "end": null,
+        "display": "2012"
+      },
       "role": "Co-responsable",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4976,7 +5224,11 @@
       "source_sheet": "",
       "row_number": 17,
       "funder": "Ministerio de Educación, Cultura y Deporte (España)",
-      "period": null,
+      "period": {
+        "start": 2012,
+        "end": null,
+        "display": "2012"
+      },
       "role": "Becario de Formación",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -4992,7 +5244,11 @@
       "source_sheet": "",
       "row_number": 18,
       "funder": "CORFO / Duoc UC",
-      "period": null,
+      "period": {
+        "start": 2014,
+        "end": null,
+        "display": "2014"
+      },
       "role": "Becario de Idiomas",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -5008,7 +5264,11 @@
       "source_sheet": "",
       "row_number": 19,
       "funder": "Ministerio de Educación / Universidad de Chile",
-      "period": null,
+      "period": {
+        "start": 2008,
+        "end": 2011,
+        "display": "2008/2011"
+      },
       "role": "Becario de Excelencia Pregrado",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -5024,7 +5284,11 @@
       "source_sheet": "",
       "row_number": 20,
       "funder": "Consejo Nacional de la Cultura y las Artes (CNCA) / FONDART Nacional",
-      "period": null,
+      "period": {
+        "start": 2014,
+        "end": null,
+        "display": "2014"
+      },
       "role": "Co-Editor | Gestor de Proyecto (Editora Principal: Montserrat Rojas Corradi)",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -5040,7 +5304,11 @@
       "source_sheet": "",
       "row_number": 21,
       "funder": "Proyecto Colaborativo",
-      "period": null,
+      "period": {
+        "start": 2019,
+        "end": null,
+        "display": "2019"
+      },
       "role": "Desarrolladora Digital | Investigadora",
       "cidoc_class": "crm:E7_Activity"
     },
@@ -5056,6 +5324,11 @@
       "source_sheet": "",
       "row_number": 1,
       "event_or_media": "Programa El Semáforo, Radio Universidad de Chile",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5070,6 +5343,11 @@
       "source_sheet": "",
       "row_number": 2,
       "event_or_media": "La Hora del Museo, Museo Histórico Nacional",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5084,6 +5362,11 @@
       "source_sheet": "",
       "row_number": 3,
       "event_or_media": "XIV Jornadas de Historia del Arte. América Latina, siglos XVIII - XIX. UAI",
+      "period": {
+        "start": 2022,
+        "end": null,
+        "display": "2022"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5098,6 +5381,11 @@
       "source_sheet": "",
       "row_number": 4,
       "event_or_media": "Laboratorio Circulación, mercado de arte y coleccionismo, UAI",
+      "period": {
+        "start": 2019,
+        "end": null,
+        "display": "2019"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5112,6 +5400,11 @@
       "source_sheet": "",
       "row_number": 5,
       "event_or_media": "Laboratorio género y discipulaje. El Taller Monvoisin. MNBA",
+      "period": {
+        "start": 2019,
+        "end": null,
+        "display": "2019"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5126,6 +5419,11 @@
       "source_sheet": "",
       "row_number": 6,
       "event_or_media": "XIV Jornadas Nacionales de Historia de las Mujeres, Universidad Nacional de Mar del Plata",
+      "period": {
+        "start": 2019,
+        "end": null,
+        "display": "2019"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5140,6 +5438,11 @@
       "source_sheet": "",
       "row_number": 7,
       "event_or_media": "X Jornadas de história da arte política(s) na história da arte, UNIFESP",
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5154,6 +5457,11 @@
       "source_sheet": "",
       "row_number": 8,
       "event_or_media": "II Congreso Nacional e Internacional de Historia del Arte, Universidad Autónoma de Chile",
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5168,6 +5476,11 @@
       "source_sheet": "",
       "row_number": 9,
       "event_or_media": "Seminario: Circulaciones, coleccionismo, apropiaciones en el siglo XIX, UAI",
+      "period": {
+        "start": 2017,
+        "end": null,
+        "display": "2017"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5182,6 +5495,11 @@
       "source_sheet": "",
       "row_number": 10,
       "event_or_media": "VI Simposio Internacional de Estética: Estéticas del poder y contra-poder, PUC",
+      "period": {
+        "start": 2016,
+        "end": null,
+        "display": "2016"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5196,6 +5514,11 @@
       "source_sheet": "",
       "row_number": 11,
       "event_or_media": "III Encuentro de Jóvenes Investigadores en Arte, CAIA / UBA",
+      "period": {
+        "start": 2016,
+        "end": null,
+        "display": "2016"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5210,6 +5533,11 @@
       "source_sheet": "",
       "row_number": 12,
       "event_or_media": "Artistas del Acero, Concepción, Chile",
+      "period": {
+        "start": 2015,
+        "end": null,
+        "display": "2015"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5224,6 +5552,11 @@
       "source_sheet": "",
       "row_number": 13,
       "event_or_media": "Instituto de Estudios Avanzados IDEA, USACH",
+      "period": {
+        "start": 2014,
+        "end": null,
+        "display": "2014"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5238,6 +5571,11 @@
       "source_sheet": "",
       "row_number": 14,
       "event_or_media": "Museo Benjamín Vicuña Mackenna",
+      "period": {
+        "start": 2014,
+        "end": null,
+        "display": "2014"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5252,6 +5590,11 @@
       "source_sheet": "",
       "row_number": 15,
       "event_or_media": "Diario El Mercurio (Cultura)",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5266,6 +5609,11 @@
       "source_sheet": "",
       "row_number": 16,
       "event_or_media": "Artes y Letras, Diario El Mercurio",
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5280,6 +5628,11 @@
       "source_sheet": "",
       "row_number": 17,
       "event_or_media": "Diario El Sur (Concepción)",
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5294,6 +5647,11 @@
       "source_sheet": "",
       "row_number": 18,
       "event_or_media": "Archivo Central Andrés Bello, Universidad de Chile",
+      "period": {
+        "start": 2013,
+        "end": null,
+        "display": "2013"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5308,6 +5666,11 @@
       "source_sheet": "",
       "row_number": 19,
       "event_or_media": "Promoción del Arte, MECD España",
+      "period": {
+        "start": 2012,
+        "end": null,
+        "display": "2012"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5322,6 +5685,11 @@
       "source_sheet": "",
       "row_number": 20,
       "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "period": {
+        "start": 2020,
+        "end": null,
+        "display": "2020"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5336,6 +5704,11 @@
       "source_sheet": "",
       "row_number": 21,
       "event_or_media": "Museo Nacional de Bellas Artes (YouTube)",
+      "period": {
+        "start": 2021,
+        "end": null,
+        "display": "2021"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5350,6 +5723,11 @@
       "source_sheet": "",
       "row_number": 22,
       "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "period": {
+        "start": 2020,
+        "end": null,
+        "display": "2020"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5364,6 +5742,11 @@
       "source_sheet": "",
       "row_number": 23,
       "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5378,6 +5761,11 @@
       "source_sheet": "",
       "row_number": 24,
       "event_or_media": "Sala Chile, Museo Nacional de Bellas Artes",
+      "period": {
+        "start": 2023,
+        "end": null,
+        "display": "2023"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5392,6 +5780,11 @@
       "source_sheet": "",
       "row_number": 25,
       "event_or_media": "Salón Blanco, Museo Nacional de Bellas Artes",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5406,6 +5799,11 @@
       "source_sheet": "",
       "row_number": 26,
       "event_or_media": "Jornadas de Declaración de Significado (CNCR - MNBA)",
+      "period": {
+        "start": 2021,
+        "end": null,
+        "display": "2021"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5420,6 +5818,11 @@
       "source_sheet": "",
       "row_number": 27,
       "event_or_media": "Instagram Reel Oficial MNBA",
+      "period": {
+        "start": 2025,
+        "end": null,
+        "display": "2025"
+      },
       "cidoc_class": "crm:E7_Activity"
     },
     {

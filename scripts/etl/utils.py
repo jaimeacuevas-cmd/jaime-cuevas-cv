@@ -168,3 +168,38 @@ def normalize_period(period: Optional[str]) -> Optional[dict]:
         'end': end_year,
         'display': period_str,
     }
+
+
+def normalize_period_range(inicio: Optional[str], fin: Optional[str]) -> Optional[dict]:
+    """
+    Normalize a period given as two separate EDTF year strings
+    (periodo_inicio/periodo_fin columns), as opposed to normalize_period()
+    which parses a single combined 'YYYY/YYYY' field. Returns dict with
+    'start', 'end' and 'display', or None if there is no start year.
+    """
+    inicio_str = str(inicio).strip() if inicio else ''
+    if not inicio_str or inicio_str in ('[N/A]', 'N/A'):
+        return None
+
+    try:
+        start_year = int(inicio_str[:4])
+    except ValueError:
+        return None
+
+    fin_str = str(fin).strip() if fin else ''
+    end_year = None
+    if fin_str and fin_str not in ('[N/A]', 'N/A', '..'):
+        try:
+            end_year = int(fin_str[:4])
+        except ValueError:
+            end_year = None
+
+    if end_year == start_year:
+        end_year = None
+
+    display = f"{start_year}/{end_year}" if end_year else str(start_year)
+    return {
+        'start': start_year,
+        'end': end_year,
+        'display': display,
+    }

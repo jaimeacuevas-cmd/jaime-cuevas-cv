@@ -6,7 +6,8 @@ from datetime import datetime
 
 from .utils import (
     validate_orcid, validate_wikidata_qid, validate_id_format,
-    validate_coordinates, normalize_na_values, normalize_url, normalize_period
+    validate_coordinates, normalize_na_values, normalize_url, normalize_period,
+    normalize_period_range
 )
 
 logger = logging.getLogger(__name__)
@@ -236,7 +237,7 @@ class DataTransformer:
                 'label': row.get('nombre_programa', '').strip(),
                 'category': row.get('nivel_formativo', '').strip() or None,
                 'institution': row.get('institucion', '').strip() or None,
-                'period': normalize_period(row.get('periodo')),
+                'period': normalize_period_range(row.get('periodo_inicio'), row.get('periodo_fin')),
                 'field': row.get('campo_estudio', '').strip() or None,
                 'coordinates': list(coordinates) if coordinates else None,
                 '_sheet_name': 'Formacion_Academica',
@@ -316,7 +317,7 @@ class DataTransformer:
             node.update({
                 'label': row.get('titulo_exposicion', '').strip(),
                 'location': row.get('lugar', '').strip() or None,
-                'period': normalize_period(row.get('periodo')),
+                'period': normalize_period_range(row.get('periodo_inicio'), row.get('periodo_fin')),
                 'role': row.get('rol_desempenado', '').strip() or None,
                 'description': row.get('descripcion', '').strip() or None,
                 '_sheet_name': 'Exposiciones_Curadurias',
@@ -336,7 +337,7 @@ class DataTransformer:
             node.update({
                 'label': row.get('nombre_proyecto_o_premio', '').strip(),
                 'funder': row.get('institucion_agencia_financiamiento', '').strip() or None,
-                'period': normalize_period(row.get('periodo')),
+                'period': normalize_period_range(row.get('periodo_inicio'), row.get('periodo_fin')),
                 'role': row.get('rol_desempenado', '').strip() or None,
                 'description': row.get('descripcion', '').strip() or None,
                 '_sheet_name': 'Proyectos_y_Fondos',
@@ -357,6 +358,7 @@ class DataTransformer:
                 'label': row.get('tema_titulo', '').strip(),
                 'category': row.get('formato', '').strip() or None,
                 'event_or_media': row.get('evento_o_medio', '').strip() or None,
+                'period': normalize_period_range(row.get('periodo_inicio'), row.get('periodo_fin')),
                 'description': row.get('descripcion', '').strip() or None,
                 '_sheet_name': 'Medios_y_Congresos',
             })
