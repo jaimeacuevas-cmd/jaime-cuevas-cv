@@ -191,11 +191,18 @@ class DataTransformer:
 
             # Generate ORG→LOC link if parent_org_id is present
             if node['parent_org_id']:
+                # Auditoría CIDOC-CRM (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 7): P87 está
+                # deprecada en CIDOC-CRM v7.1.3 (Apéndice de propiedades deprecadas: "use
+                # P1 is identified by" / "use P168i defines place" en su lugar) y nunca
+                # significó "organización tiene sede en un lugar". El predicado correcto
+                # es P74_has_current_or_former_residence (dominio E39_Actor, rango
+                # E53_Place; E74_Group ⊑ E39_Actor), ya usado con ese mismo sentido en
+                # otras filas de relaciones_grafo_lod.
                 org_loc_link = {
                     'id': f"REL_ORG_LOC_{idx+1:04d}",
                     'source': node['parent_org_id'],
                     'target': node['id'],
-                    'predicate': 'crm:P87_is_identified_by',
+                    'predicate': 'crm:P74_has_current_or_former_residence',
                     'description': f"Organization {node['parent_org_id']} has location {node['id']}",
                     '_sheet_name': 'Lugares_y_Sedes_GENERATED',
                 }
@@ -558,12 +565,17 @@ class DataTransformer:
 
             # Education → Organization (if organization exists and has valid format)
             if edu_id and org_id and org_id.startswith('ORG_'):
+                # Auditoría CIDOC-CRM (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 7): mismo fix
+                # que Media→Organization más abajo. P87 está deprecada y nunca significó
+                # "actividad ofrecida/impartida por una institución"; P11_had_participant
+                # (E5_Event→E39_Actor) sí calza para la institución que participa sin
+                # ser el agente principal (ese rol ya lo cubre Agent→Education arriba).
                 link = {
                     'id': f"IMPL_{link_counter:05d}",
                     'source': edu_id,
                     'target': org_id,
-                    'predicate': 'crm:P87_is_identified_by',
-                    'predicate_label': 'Ofrecida por',
+                    'predicate': 'crm:P11_had_participant',
+                    'predicate_label': 'Participó en',
                     'description': f"Education at: {edu_row.get('institucion', '')}",
                     '_sheet_name': 'Formacion_Academica',
                 }
@@ -788,12 +800,18 @@ class DataTransformer:
 
             # Media → Organization (if media has associated organization)
             if media_id and org_id:
+                # Auditoría CIDOC-CRM (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 7): P61 no
+                # existe en CIDOC-CRM v7.1.3 (ni como propiedad activa ni deprecada); es
+                # un código inventado. P11_had_participant (dominio E5_Event, rango
+                # E39_Actor) sí calza: Media ⊑ E7_Activity ⊑ E5_Event, Organización ⊑
+                # E74_Group ⊑ E39_Actor — mismo criterio que actividades.id_organizacion
+                # + rol_organizacion en el modelo unificado (Fase 4).
                 link = {
                     'id': f"IMPL_{link_counter:05d}",
                     'source': media_id,
                     'target': org_id,
-                    'predicate': 'crm:P61_occurred_at',
-                    'predicate_label': 'Ocurrió en',
+                    'predicate': 'crm:P11_had_participant',
+                    'predicate_label': 'Participó en',
                     'description': f"Congress/Media hosted at organization",
                     '_sheet_name': 'Medios_y_Congresos',
                 }

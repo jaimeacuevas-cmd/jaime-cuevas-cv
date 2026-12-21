@@ -229,7 +229,30 @@ por qué (no solo qué).
    `_transform_location`. No bloquea esto (ninguna fila de `geonames` tiene
    fecha todavía) pero queda anotado para una futura pasada.
 
-7. **Auditar en detalle las clases y propiedades CIDOC-CRM que `MODELO_ENTIDAD_RELACION.md §3` ya cruza** contra la especificación primaria (ficha sellada `fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`), no solo contra el conocimiento general del estándar con el que se escribió esa tabla originalmente (pedido explícito del usuario, 21/12/2026: "no lo hemos revisado en detalle"). *Por qué*: una primera verificación puntual, no exhaustiva, ya encontró un desajuste real: `relaciones_grafo_lod` usa `crm:P108_has_produced` (43 filas) para `actividad→actividad` en general — p. ej. `PRJ_0008` (Proyecto) → `PUB_0001` (Publicación) —, pero la ficha sellada cita literalmente que **P108** vincula una instancia de **E12 Production** con el **E24 Physical Human-Made Thing** resultante (`CB_412af0e7_b27ad5cf`), un dominio/rango más estrecho que "cualquier actividad produjo otra actividad": un proyecto de investigación no es necesariamente una `E12 Production`, y una publicación no es un objeto físico (sería más bien `E73 Information Object`, con su propia cadena de propiedades, no cubierta aquí). *Qué integrar*: no se puede completar esta auditoría solo con la ficha actual — tiene 14 citas literales verificadas, no la especificación completa (234 páginas); se necesitaría ampliar la ficha en `bibliografia_central` (o aceptar una lectura general no verificada, con ese límite declarado) antes de revisar el resto de la tabla de cruce (`P14_carried_out_by`, `P7_took_place_at`, `P102_has_title`, `P67_refers_to`, `E7_Activity` y sus subtipos). *Costo*: bajo si se limita a los casos con cita verificable disponible (como P108 arriba); alto si se exige verificar cada fila de la tabla de cruce contra una ficha ampliada.
+7. ~~**Auditar en detalle las clases y propiedades CIDOC-CRM que `MODELO_ENTIDAD_RELACION.md §3` ya cruza** contra la especificación primaria~~ **Hecho
+   (`CHANGELOG.md [1.11.0]`, `AUDITORIA_DATASET_2026-12-21.md §16`)**: se
+   descargó el PDF oficial de CIDOC-CRM v7.1.3 (hash SHA-256 idéntico al ya
+   sellado en `fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`),
+   confirmando que es exactamente el mismo documento; se extrajo su texto
+   completo (234 páginas) y se verificaron, contra ese texto completo y no
+   solo contra las 14 citas ya selladas, los 20 términos del cruce. Diez
+   confirmados sin discrepancia; `P108_has_produced` se mantiene como
+   hallazgo ya conocido, sin corregir (sin alternativa de una sola
+   propiedad CRM limpia); `P102_has_title` resultó ser otro mismatch de
+   dominio (`E71_Human-Made_Thing`, no `E7_Activity`), pero nunca se había
+   implementado en el TTL — solo se corrigió la nota documental. Se
+   encontraron y **sí se corrigieron** tres usos reales, activos en el
+   código que genera el TTL publicado (no solo en la tabla documental):
+   `crm:P87_is_identified_by` (propiedad **deprecada** en la propia
+   especificación, usada dos veces con un significado que nunca tuvo:
+   "organización tiene sede en lugar" y "formación/medio ofrecido por
+   organización"), `crm:P61_occurred_at` (código que **no existe en
+   absoluto** en CIDOC-CRM) y `crm:P355_is_area_of` (tampoco existe;
+   CIDOC-CRM no modela jerarquías internas de una organización).
+   Corregidos a `P74_has_current_or_former_residence`,
+   `P11_had_participant` (ambos ya en el vocabulario del proyecto) y
+   `org:subOrganizationOf` (W3C Organization Ontology, namespace nuevo)
+   respectivamente, con 4 tests de regresión nuevos.
 
 8. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
    vez de una ontología propia implícita. Depende de (7): solo tiene sentido

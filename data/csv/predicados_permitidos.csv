@@ -7,10 +7,8 @@ crm:P9_consists_of,crm,Evento compuesto por sub-eventos
 crm:P14_carried_out_by,crm,Actividad llevada a cabo por un agente
 crm:P67_refers_to,crm,Documento que se refiere a una entidad
 crm:P11_had_participant,crm,Evento con participación de un agente
-crm:P61_occurred_at,crm,Evento que ocurrió en un lugar
-crm:P355_is_area_of,crm,Relación de área/ámbito
 crm:P74_has_current_or_former_residence,crm,Agente con residencia en un lugar
-crm:P87_is_identified_by,crm,Entidad identificada por un apelativo/código
+org:subOrganizationOf,org,Organización que es subdivisión de otra organización
 schema:funder,schema,Entidad financiadora
 dcat:produces,dcat,Actividad/proyecto que produce un recurso catalogado
 rdfs:seeAlso,rdfs,Referencia genérica a otra entidad relacionada

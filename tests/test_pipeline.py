@@ -347,3 +347,74 @@ def test_ttl_exportado_conforma_con_shacl_shapes(grafo_completo):
         data_graph, shacl_graph=shapes_graph, inference="none"
     )
     assert conforms, f"El TTL no conforma con data/shapes.ttl:\n{results_text}"
+
+
+def test_no_usa_predicados_cidoc_inexistentes_o_deprecados(grafo_completo):
+    """Auditoría CIDOC-CRM (BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 7, verificada contra
+    el texto completo de la especificacion v7.1.3, no solo las citas ya selladas):
+    P87_is_identified_by esta deprecada (y nunca significo lo que aqui se usaba para),
+    P61_occurred_at y P355_is_area_of no existen en absoluto en CIDOC-CRM. Los tres
+    fueron sustituidos por P74_has_current_or_former_residence, P11_had_participant
+    y org:subOrganizationOf respectivamente -- este test evita que una regresion
+    futura los reintroduzca en silencio."""
+    predicados_prohibidos = {
+        "crm:P87_is_identified_by",
+        "crm:P61_occurred_at",
+        "crm:P355_is_area_of",
+    }
+    usados = {l["predicate"] for l in grafo_completo["links"] if "predicate" in l}
+    interseccion = usados & predicados_prohibidos
+    assert not interseccion, (
+        f"Predicados CIDOC-CRM inexistentes/deprecados en uso: {interseccion}"
+    )
+
+
+def test_org_loc_usa_p74_residencia(grafo_completo):
+    """Organizacion->Lugar debe usar P74 (E39_Actor->E53_Place; E74_Group⊑E39_Actor),
+    no la P87 deprecada que antes se usaba aqui con un sentido que nunca tuvo."""
+    links_org_loc = [
+        l for l in grafo_completo["links"]
+        if l.get("_sheet_name") == "Lugares_y_Sedes_GENERATED"
+    ]
+    assert links_org_loc, "No se generó ningún enlace Organización→Lugar"
+    for l in links_org_loc:
+        assert l["predicate"] == "crm:P74_has_current_or_former_residence"
+
+
+def test_media_y_formacion_usan_p11_con_organizacion(grafo_completo):
+    """Medio/Congreso->Organizacion y Formacion->Organizacion deben usar
+    P11_had_participant (E5_Event->E39_Actor), no el P61 inexistente ni la P87
+    deprecada que antes se usaban aqui."""
+    links_media_org = [
+        l for l in grafo_completo["links"]
+        if l.get("_sheet_name") == "Medios_y_Congresos" and l["target"].startswith("ORG_")
+    ]
+    links_edu_org = [
+        l for l in grafo_completo["links"]
+        if l.get("_sheet_name") == "Formacion_Academica" and l["target"].startswith("ORG_")
+    ]
+    assert links_media_org, "No se generó ningún enlace Medio/Congreso→Organización"
+    assert links_edu_org, "No se generó ningún enlace Formación→Organización"
+    for l in links_media_org + links_edu_org:
+        assert l["predicate"] == "crm:P11_had_participant"
+
+
+def test_ttl_declara_prefijo_org_para_suborganizationof(grafo_completo):
+    """relaciones_grafo_lod.csv usa org:subOrganizationOf (W3C Organization Ontology)
+    para ORG_0043->ORG_0013 en vez del P355 inexistente; el TTL debe declarar su
+    namespace y la relación debe parsear correctamente con rdflib."""
+    import rdflib
+
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    assert "@prefix org:" in ttl
+    assert "org:subOrganizationOf" in ttl
+
+    data_graph = rdflib.Graph()
+    data_graph.parse(data=ttl, format="turtle")
+    org_ns = rdflib.Namespace("http://www.w3.org/ns/org#")
+    jc = rdflib.Namespace("https://jaimecuevas.com/resource/")
+    assert (jc.ORG_0043, org_ns.subOrganizationOf, jc.ORG_0013) in data_graph

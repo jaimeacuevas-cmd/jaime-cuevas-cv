@@ -58,7 +58,7 @@ erDiagram
 | `tesauro_facetas` | `skos:ConceptScheme` (`tesauro_conceptos.id_faceta`→`skos:inScheme`) | UNE-ISO 25964-1 (`[1.6.0]`): antes `esquema_clasificacion` TEXT libre, 21/21 filas con un valor distinto, sin tabla propia — mismo antipatrón H6 ya resuelto por `coleccion_maturana` (`DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §3.2`) |
 | `tesauro_conceptos_relaciones` | relación jerárquica/asociativa de UNE-ISO 25964-1 entre dos `skos:Concept` distintos (equivalencia ya cubierta por `tesauro_conceptos_alt_labels`, arriba) | creada vacía a propósito: no hay evidencia en el dataset de qué conceptos se relacionan entre sí; poblarla es criterio editorial de Jaime, no de esta migración |
 | `tipos_actividad` | `E55_Type` aplicado a `E7_Activity` | vocabulario cerrado, mismo patrón que `predicados_permitidos` |
-| `actividades` | `E7_Activity` | `id_agente`→`P14_carried_out_by`; `id_organizacion`+`rol_organizacion`→`P14_carried_out_by`/`P11_had_participant` según rol; `periodo_inicio`/`periodo_fin`→`P4_has_time-span` (EDTF); `titulo`→`P102_has_title`; `id_organizacion` nulo + `institucion_libre`→ mismo patrón `nombre_libre` ya usado (texto libre documentado, nunca descartado) |
+| `actividades` | `E7_Activity` | `id_agente`→`P14_carried_out_by`; `id_organizacion`+`rol_organizacion`→`P14_carried_out_by`/`P11_had_participant` según rol; `periodo_inicio`/`periodo_fin`→`P4_has_time-span` (EDTF, dominio real `E2_Temporal_Entity`, heredado por `E7_Activity ⊑ E5_Event ⊑ E4_Period ⊑ E2_Temporal_Entity` — verificado contra el texto completo de la especificación, ítem 7); `titulo`→ **sin propiedad CRM**, ver nota de auditoría abajo (antes se citaba `P102_has_title`, dominio real `E71_Human-Made_Thing`, incompatible); `id_organizacion` nulo + `institucion_libre`→ mismo patrón `nombre_libre` ya usado (texto libre documentado, nunca descartado) |
 | `actividades_formacion/_publicacion/_exposicion/_medio/_portafolio` | atributos específicos de la subclase de `E7_Activity` (sin subclase CRM 1:1 dedicada; CRM no obliga una clase distinta por cada tipo de currículum) | patrón "herencia de tablas": solo columnas que no generalizan |
 | `actividades_agentes` | `P14i_performed` con rol (`P14.1_in_the_role_of`: autor / co-curador / artista) | generaliza `publicaciones_autores` + `exposiciones_cocuradores` + `exposiciones_artistas` |
 | `actividades_palabras_clave` | `P67_refers_to` / `P2_has_type` | generaliza `palabras_clave`, `palabras_clave_curatoria`, `competencias_y_herramientas`, `logros_destacados`, `tipo_proyecto` (portafolio) |
@@ -74,8 +74,51 @@ erDiagram
 > define P108 con un dominio/rango más estrecho: **E12 Production** → **E24 Physical
 > Human-Made Thing**. Un `PRJ_` no es necesariamente una `E12_Production`, y un `PUB_`
 > no es un objeto físico (sería `E73_Information_Object`, con su propia cadena de
-> propiedades). No se corrige aquí — ver `BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 7 para
-> el resto de esta tabla de cruce, pendiente de la misma verificación.
+> propiedades). **No se corrige** (impacto: 43 filas editables, sin alternativa CRM
+> limpia de 1 sola propiedad para "actividad produjo otra actividad/obra" en general;
+> corregirlo exigiría distinguir caso a caso, lo que el proyecto no tiene evidencia
+> para hacer hoy).
+
+> **Auditoría completa del resto de esta tabla de cruce (ítem 7, 21/12/2026)**: se
+> descargó el PDF oficial de CIDOC-CRM v7.1.3 (hash SHA-256 idéntico al ya sellado en
+> `fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`) y se extrajo su texto completo
+> (234 páginas, 240 bloques de definición de clase/propiedad) para verificar cada
+> término de esta tabla contra la especificación primaria completa, no solo las 14
+> citas ya selladas. Confirmados sin discrepancia: `P1_is_identified_by` (dominio
+> `E1_CRM_Entity`, rango `E41_Appellation` — `E42_Identifier ⊑ E41_Appellation`,
+> verificado), `P2_has_type` (`E1_CRM_Entity`→`E55_Type`), `P4_has_time-span`,
+> `P7_took_place_at`, `P9_consists_of` (ambos extremos `E4_Period`, verificado con las
+> 8 filas reales: `EXP_0001`/`PRJ_0008` y sus sub-actividades son todas `E7_Activity`),
+> `P11_had_participant` (`E5_Event`→`E39_Actor`), `P14_carried_out_by`/`P14i_performed`
+> (subpropiedad de `P11_had_participant`), `P67_refers_to` y `P129_is_about`/`P129i`
+> (ambas `E89_Propositional_Object`↔`E1_CRM_Entity`), `P74_has_current_or_former_residence`
+> (`E39_Actor`→`E53_Place`; `E74_Group ⊑ E39_Actor`, verificado).
+>
+> Se encontraron y **corrigieron** tres usos reales de predicados inexistentes o
+> deprecados, activos en el pipeline (no solo en esta tabla documental):
+> - **`crm:P87_is_identified_by`** (usado dos veces: `Organización→Lugar` en
+>   `_transform_location` y `Formación/Medio→Organización` en
+>   `_generate_implicit_links`): P87 está **deprecada** en v7.1.3 — el Apéndice de
+>   propiedades deprecadas indica "use `P1 is identified by`" o "use `P168i defines
+>   place`" en su lugar, y su significado original (cuando existía) era "lugar
+>   identificado por una Place Appellation o Spatial Coordinates", nunca "organización
+>   tiene sede en un lugar" ni "actividad ofrecida por una institución". Corregido a
+>   `P74_has_current_or_former_residence` (caso `Organización→Lugar`) y a
+>   `P11_had_participant` (caso `Formación/Medio→Organización`).
+> - **`crm:P61_occurred_at`** (`Medio/Congreso→Organización`): P61 **no existe en
+>   absoluto** en CIDOC-CRM v7.1.3, ni activa ni deprecada — código inventado. Corregido
+>   a `P11_had_participant`.
+> - **`crm:P355_is_area_of`** (1 fila de `relaciones_grafo_lod`, subdivisión
+>   departamental entre dos organizaciones): P355 tampoco existe en CIDOC-CRM, que no
+>   modela jerarquías internas de una organización. Corregido a `org:subOrganizationOf`
+>   (W3C Organization Ontology, `http://www.w3.org/ns/org#`, dominio y rango
+>   `org:Organization`, verificado en vivo contra `https://www.w3.org/ns/org#`), añadido
+>   como nuevo prefijo/namespace del proyecto.
+>
+> Los tres casos están ahora documentados con comentarios en el código fuente
+> (`scripts/etl/transformation.py`), verificados con tests de regresión, y reflejados
+> en `data/csv/predicados_permitidos.csv` (P87/P61/P355 retirados del vocabulario;
+> `org:subOrganizationOf` añadido). Ver `AUDITORIA_DATASET_2026-12-21.md §16`.
 
 ## 4. `relaciones_grafo_lod`: qué se deriva y qué sigue editable
 

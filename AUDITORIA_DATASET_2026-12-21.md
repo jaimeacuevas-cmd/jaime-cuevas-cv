@@ -227,6 +227,22 @@ Diseño aplicado: por cada una de las 18 filas, una `prov:Activity` (`prov:ended
 
 → **Tratamiento**: ver `CHANGELOG.md [1.10.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_read_verificaciones_autoridades_trae_solo_filas_con_fecha`, `::test_ttl_formaliza_provo_para_verificaciones_de_autoridad`.
 
+## 16. Auditoría completa del cruce CIDOC-CRM contra la especificación primaria (ítem 7, 21/12/2026)
+
+`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 7 pedía revisar en detalle, no solo de forma puntual, cada clase/propiedad CIDOC-CRM que el proyecto usa, contra el texto completo de la especificación v7.1.3 (234 páginas), no solo contra las 14 citas ya selladas en `bibliografia_central/fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`. Se descargó el PDF oficial (`https://cidoc-crm.org/sites/default/files/cidoc_crm_version_7.1.3.pdf`), se confirmó por hash SHA-256 que es idéntico al ya sellado, se extrajo su texto completo con `pdftotext -layout` y se escribió un extractor propio (regex sobre encabezados `Pxxx`/`Exxx` seguidos de `Domain:`/`Subclass of:`/etc., corregido para saltos de página con form-feed) que localizó 240 bloques de definición completos.
+
+Se verificaron contra ese texto, uno por uno, los 20 términos del cruce de `MODELO_ENTIDAD_RELACION.md §3` y de `data/csv/predicados_permitidos.csv`. Diez confirmados sin discrepancia (`P1`, `P2`, `P4`, `P7`, `P9`, `P11`, `P14`/`P14i`, `P67`, `P129`/`P129i`, `P74`), uno ya conocido y documentado sin corregir (`P108_has_produced`, dominio/rango real más estrecho que su uso, hallazgo de `§14`), uno con mismatch puramente documental nunca implementado en el TTL (`P102_has_title`, dominio real `E71_Human-Made_Thing`; `actividades` es `E7_Activity`, rama distinta — corregida solo la nota del crosswalk).
+
+**Tres hallazgos graves, activos en el código que genera el TTL publicado** (no solo en la tabla documental, a diferencia de `P108`/`P102`):
+
+1. **`crm:P87_is_identified_by`**, usado dos veces: `_transform_location` (Organización→Lugar, "organización tiene sede en lugar") y `_generate_implicit_links` (Formación/Medio→Organización, "ofrecida/participó en"). P87 figura en el Apéndice de propiedades deprecadas de la propia especificación v7.1.3 — "use `P1 is identified by`" o "use `P168i defines place`" en su lugar — y su significado original, cuando existía, era "lugar identificado por una Place Appellation o unas Spatial Coordinates": nunca significó ninguna de las dos cosas para las que aquí se reutilizó su código.
+2. **`crm:P61_occurred_at`**, usado en `_generate_implicit_links` (Medio/Congreso→Organización). P61 **no existe en absoluto** en CIDOC-CRM v7.1.3 — ni como propiedad activa ni deprecada. Se confirmó con `grep` directo sobre el texto completo extraído: ningún encabezado, ninguna mención, en ninguna de las 234 páginas.
+3. **`crm:P355_is_area_of`**, 1 fila de `relaciones_grafo_lod` (`ORG_0043→ORG_0013`, "Promoción del Arte es un área del Ministerio"). Tampoco existe P355 en la especificación — y, a diferencia de los dos anteriores, CIDOC-CRM genuinamente no modela jerarquías internas de una organización (no es un vacío de búsqueda, es un vacío de alcance del propio modelo).
+
+**Corrección aplicada** (no solo documentada, porque los tres afectaban triples reales ya exportados): `P87`→`P74_has_current_or_former_residence` (dominio `E39_Actor`, rango `E53_Place`; `E74_Group ⊑ E39_Actor`, verificado) en ambos usos salvo el de Formación/Medio, donde se usó en cambio `P11_had_participant` (dominio `E5_Event`, rango `E39_Actor`) por ser más preciso para "institución que participó sin ser el agente principal" que una relación de residencia; `P61`→`P11_had_participant` igual; `P355`→`org:subOrganizationOf` (W3C Organization Ontology, `http://www.w3.org/ns/org#`, dominio y rango `org:Organization`, verificado en vivo). `data/csv/predicados_permitidos.csv` quedó con los tres códigos retirados y `org:subOrganizationOf` añadido; `scripts/etl/output_generator.py` ganó el prefijo `org:`.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.11.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_no_usa_predicados_cidoc_inexistentes_o_deprecados`, `::test_org_loc_usa_p74_residencia`, `::test_media_y_formacion_usan_p11_con_organizacion`, `::test_ttl_declara_prefijo_org_para_suborganizationof`.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

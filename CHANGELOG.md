@@ -6,6 +6,24 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.11.0] - 2026-12-21
+
+### Fixed — Auditoría completa del cruce CIDOC-CRM contra la especificación primaria (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 7)
+Se descargó el PDF oficial de CIDOC-CRM v7.1.3 (hash SHA-256 idéntico al ya sellado en `bibliografia_central/fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`), se extrajo su texto completo (234 páginas) y se verificó, mediante un extractor propio de bloques de definición (240 encontrados), cada clase/propiedad del cruce de `MODELO_ENTIDAD_RELACION.md §3`, no solo las 14 citas ya selladas. Se encontraron y corrigieron tres usos reales de predicados inexistentes o deprecados, **activos en el pipeline** (generaban triples reales en el TTL publicado, no solo en la tabla documental):
+- **`crm:P87_is_identified_by`** (dos usos: `Organización→Lugar` en `_transform_location`, y `Formación/Medio→Organización` en `_generate_implicit_links`): P87 está **deprecada** desde una versión anterior de CIDOC-CRM (el Apéndice de propiedades deprecadas de la propia especificación indica "use `P1 is identified by`" / "use `P168i defines place`" en su lugar) y nunca significó lo que aquí se usaba para expresar. Corregido a `crm:P74_has_current_or_former_residence` (`Organización→Lugar`) y a `crm:P11_had_participant` (`Formación/Medio→Organización`).
+- **`crm:P61_occurred_at`** (`Medio/Congreso→Organización`): **no existe en absoluto** en CIDOC-CRM v7.1.3, ni activa ni deprecada. Corregido a `crm:P11_had_participant`.
+- **`crm:P355_is_area_of`** (1 fila de `relaciones_grafo_lod`, `ORG_0043→ORG_0013`): tampoco existe en CIDOC-CRM, que no modela jerarquías internas de una organización. Corregido a `org:subOrganizationOf` (W3C Organization Ontology, dominio/rango `org:Organization`, verificado en vivo contra `https://www.w3.org/ns/org#`), nuevo namespace `org:` añadido al TTL.
+- `data/csv/predicados_permitidos.csv`: P87/P61/P355 retirados del vocabulario cerrado; `org:subOrganizationOf` añadido.
+- `scripts/etl/output_generator.py`: nuevo prefijo `org: http://www.w3.org/ns/org#`.
+- `tests/test_pipeline.py`: 4 tests nuevos de regresión (`test_no_usa_predicados_cidoc_inexistentes_o_deprecados`, `test_org_loc_usa_p74_residencia`, `test_media_y_formacion_usan_p11_con_organizacion`, `test_ttl_declara_prefijo_org_para_suborganizationof`).
+
+### Documented (sin corrección de datos — ver nota en `MODELO_ENTIDAD_RELACION.md §3`)
+- `actividades.titulo → P102_has_title` (fila del crosswalk, nunca implementado en el TTL): P102 tiene dominio real `E71_Human-Made_Thing`; `actividades` es `E7_Activity`, rama jerárquica distinta. Corregida la nota del crosswalk; no hay hoy una propiedad CIDOC-CRM de una sola pieza para "título de una actividad" que la reemplace limpiamente.
+- `P108_has_produced` (43 filas, dominio/rango real `E12_Production`→`E24_Physical_Human-Made_Thing`, hallazgo de una versión anterior): se mantiene sin corregir, documentado por qué (sin alternativa de una sola propiedad CRM para "actividad produjo actividad/obra" en general).
+- Confirmados sin discrepancia contra el texto completo de la especificación: `P1_is_identified_by`, `P2_has_type`, `P4_has_time-span` (dominio real `E2_Temporal_Entity`, heredado por `E7_Activity`), `P7_took_place_at`, `P9_consists_of`, `P11_had_participant`, `P14_carried_out_by`/`P14i_performed`, `P67_refers_to`, `P129_is_about`/`P129i`, `P74_has_current_or_former_residence`.
+
+---
+
 ## [1.10.0] - 2026-12-21
 
 ### Added

@@ -32,6 +32,7 @@ class OutputGenerator:
         'bibo': 'http://purl.org/ontology/bibo/',
         'geo': 'http://www.w3.org/2003/01/geo/wgs84_pos#',
         'skos': 'http://www.w3.org/2004/02/skos/core#',
+        'org': 'http://www.w3.org/ns/org#',
         'rdfs': 'http://www.w3.org/2000/01/rdf-schema#',
         'xsd': 'http://www.w3.org/2001/XMLSchema#',
         'jc': 'https://jaimecuevas.com/resource/',
@@ -314,6 +315,7 @@ class OutputGenerator:
         ttl_lines.append('@prefix bibo:   <http://purl.org/ontology/bibo/> .')
         ttl_lines.append('@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .')
         ttl_lines.append('@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .')
+        ttl_lines.append('@prefix org:    <http://www.w3.org/ns/org#> .')
         ttl_lines.append('@prefix dcat:   <http://www.w3.org/ns/dcat#> .')
         ttl_lines.append('@prefix prov:   <http://www.w3.org/ns/prov#> .')
         ttl_lines.append('@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .')

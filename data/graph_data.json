@@ -5311,7 +5311,7 @@
       "id": "REL_ORG_LOC_0001",
       "source": "ORG_0002",
       "target": "LOC_0001",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0002 has location LOC_0001",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5319,7 +5319,7 @@
       "id": "REL_ORG_LOC_0002",
       "source": "ORG_0001",
       "target": "LOC_0002",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0001 has location LOC_0002",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5327,7 +5327,7 @@
       "id": "REL_ORG_LOC_0003",
       "source": "ORG_0034",
       "target": "LOC_0003",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0034 has location LOC_0003",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5335,7 +5335,7 @@
       "id": "REL_ORG_LOC_0004",
       "source": "ORG_0004",
       "target": "LOC_0004",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0004 has location LOC_0004",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5343,7 +5343,7 @@
       "id": "REL_ORG_LOC_0005",
       "source": "ORG_0005",
       "target": "LOC_0005",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0005 has location LOC_0005",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5351,7 +5351,7 @@
       "id": "REL_ORG_LOC_0006",
       "source": "ORG_0006",
       "target": "LOC_0006",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0006 has location LOC_0006",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5359,7 +5359,7 @@
       "id": "REL_ORG_LOC_0007",
       "source": "ORG_0008",
       "target": "LOC_0007",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0008 has location LOC_0007",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5367,7 +5367,7 @@
       "id": "REL_ORG_LOC_0008",
       "source": "ORG_0009",
       "target": "LOC_0008",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0009 has location LOC_0008",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5375,7 +5375,7 @@
       "id": "REL_ORG_LOC_0009",
       "source": "ORG_0010",
       "target": "LOC_0009",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0010 has location LOC_0009",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5383,7 +5383,7 @@
       "id": "REL_ORG_LOC_0010",
       "source": "ORG_0011",
       "target": "LOC_0010",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0011 has location LOC_0010",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5391,7 +5391,7 @@
       "id": "REL_ORG_LOC_0011",
       "source": "ORG_0012",
       "target": "LOC_0011",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0012 has location LOC_0011",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5399,7 +5399,7 @@
       "id": "REL_ORG_LOC_0012",
       "source": "ORG_0013",
       "target": "LOC_0012",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0013 has location LOC_0012",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5407,7 +5407,7 @@
       "id": "REL_ORG_LOC_0013",
       "source": "ORG_0015",
       "target": "LOC_0013",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0015 has location LOC_0013",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5415,7 +5415,7 @@
       "id": "REL_ORG_LOC_0014",
       "source": "ORG_0016",
       "target": "LOC_0014",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0016 has location LOC_0014",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5423,7 +5423,7 @@
       "id": "REL_ORG_LOC_0015",
       "source": "ORG_0018",
       "target": "LOC_0015",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0018 has location LOC_0015",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5431,7 +5431,7 @@
       "id": "REL_ORG_LOC_0016",
       "source": "ORG_0019",
       "target": "LOC_0016",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0019 has location LOC_0016",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5439,7 +5439,7 @@
       "id": "REL_ORG_LOC_0017",
       "source": "ORG_0020",
       "target": "LOC_0017",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0020 has location LOC_0017",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5447,7 +5447,7 @@
       "id": "REL_ORG_LOC_0018",
       "source": "ORG_0021",
       "target": "LOC_0018",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0021 has location LOC_0018",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5455,7 +5455,7 @@
       "id": "REL_ORG_LOC_0019",
       "source": "ORG_0022",
       "target": "LOC_0019",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0022 has location LOC_0019",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5463,7 +5463,7 @@
       "id": "REL_ORG_LOC_0020",
       "source": "ORG_0023",
       "target": "LOC_0020",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0023 has location LOC_0020",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5471,7 +5471,7 @@
       "id": "REL_ORG_LOC_0021",
       "source": "ORG_0024",
       "target": "LOC_0021",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0024 has location LOC_0021",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5479,7 +5479,7 @@
       "id": "REL_ORG_LOC_0022",
       "source": "ORG_0018",
       "target": "LOC_0022",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0018 has location LOC_0022",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5487,7 +5487,7 @@
       "id": "REL_ORG_LOC_0023",
       "source": "ORG_0026",
       "target": "LOC_0023",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0026 has location LOC_0023",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5495,7 +5495,7 @@
       "id": "REL_ORG_LOC_0024",
       "source": "ORG_0027",
       "target": "LOC_0024",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0027 has location LOC_0024",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5503,7 +5503,7 @@
       "id": "REL_ORG_LOC_0025",
       "source": "ORG_0028",
       "target": "LOC_0025",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0028 has location LOC_0025",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5511,7 +5511,7 @@
       "id": "REL_ORG_LOC_0029",
       "source": "ORG_0018",
       "target": "LOC_0029",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0018 has location LOC_0029",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5519,7 +5519,7 @@
       "id": "REL_ORG_LOC_0036",
       "source": "ORG_0009",
       "target": "LOC_0036",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0009 has location LOC_0036",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5527,7 +5527,7 @@
       "id": "REL_ORG_LOC_0039",
       "source": "ORG_0039",
       "target": "LOC_0039",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0039 has location LOC_0039",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5535,7 +5535,7 @@
       "id": "REL_ORG_LOC_0040",
       "source": "ORG_0030",
       "target": "LOC_0040",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0030 has location LOC_0040",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5543,7 +5543,7 @@
       "id": "REL_ORG_LOC_0041",
       "source": "ORG_0032",
       "target": "LOC_0041",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0032 has location LOC_0041",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5551,7 +5551,7 @@
       "id": "REL_ORG_LOC_0042",
       "source": "ORG_0033",
       "target": "LOC_0042",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0033 has location LOC_0042",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5559,7 +5559,7 @@
       "id": "REL_ORG_LOC_0043",
       "source": "ORG_0034",
       "target": "LOC_0043",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0034 has location LOC_0043",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5567,7 +5567,7 @@
       "id": "REL_ORG_LOC_0044",
       "source": "ORG_0035",
       "target": "LOC_0044",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0035 has location LOC_0044",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5575,7 +5575,7 @@
       "id": "REL_ORG_LOC_0045",
       "source": "ORG_0036",
       "target": "LOC_0045",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0036 has location LOC_0045",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5583,7 +5583,7 @@
       "id": "REL_ORG_LOC_0047",
       "source": "ORG_0044",
       "target": "LOC_0047",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0044 has location LOC_0047",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5591,7 +5591,7 @@
       "id": "REL_ORG_LOC_0048",
       "source": "ORG_0037",
       "target": "LOC_0048",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0037 has location LOC_0048",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5599,7 +5599,7 @@
       "id": "REL_ORG_LOC_0056",
       "source": "ORG_0040",
       "target": "LOC_0056",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0040 has location LOC_0056",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5607,7 +5607,7 @@
       "id": "REL_ORG_LOC_0059",
       "source": "ORG_0043",
       "target": "LOC_0059",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0043 has location LOC_0059",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -5615,7 +5615,7 @@
       "id": "REL_ORG_LOC_0065",
       "source": "ORG_0035",
       "target": "LOC_0065",
-      "predicate": "crm:P87_is_identified_by",
+      "predicate": "crm:P74_has_current_or_former_residence",
       "description": "Organization ORG_0035 has location LOC_0065",
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
@@ -8098,7 +8098,7 @@
       "id": "REL_0330",
       "source": "ORG_0043",
       "target": "ORG_0013",
-      "predicate": "crm:P355_is_area_of",
+      "predicate": "org:subOrganizationOf",
       "year": "2025",
       "description": "Promoción del Arte es un área del Ministerio de Educación, Cultura y Deporte",
       "_sheet_name": "Relaciones_Grafo_LOD"
@@ -10105,8 +10105,8 @@
       "id": "IMPL_01001",
       "source": "EDU_0001",
       "target": "ORG_0005",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universitat de Barcelona",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10123,8 +10123,8 @@
       "id": "IMPL_01003",
       "source": "EDU_0002",
       "target": "ORG_0014",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Ministerio de Ciencia, Innovación y Universidades",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10141,8 +10141,8 @@
       "id": "IMPL_01005",
       "source": "EDU_0003",
       "target": "ORG_0004",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universidad Adolfo Ibáñez",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10159,8 +10159,8 @@
       "id": "IMPL_01007",
       "source": "EDU_0004",
       "target": "ORG_0003",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universidad de Chile",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10177,8 +10177,8 @@
       "id": "IMPL_01009",
       "source": "EDU_0005",
       "target": "ORG_0009",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universidad Alberto Hurtado",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10195,8 +10195,8 @@
       "id": "IMPL_01011",
       "source": "EDU_0006",
       "target": "ORG_0003",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universidad de Chile (IEI)",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10213,8 +10213,8 @@
       "id": "IMPL_01013",
       "source": "EDU_0007",
       "target": "ORG_0010",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: IDEA - Universidad de Santiago de Chile",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10231,8 +10231,8 @@
       "id": "IMPL_01015",
       "source": "EDU_0008",
       "target": "ORG_0004",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Universidad Adolfo Ibáñez",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10249,8 +10249,8 @@
       "id": "IMPL_01017",
       "source": "EDU_0009",
       "target": "ORG_0043",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Ministerio de Educación, Cultura y Deporte (España)",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10267,8 +10267,8 @@
       "id": "IMPL_01019",
       "source": "EDU_0010",
       "target": "ORG_0036",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Instituto Mexicano de Curaduría y Restauración",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10285,8 +10285,8 @@
       "id": "IMPL_01021",
       "source": "EDU_0011",
       "target": "ORG_0035",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: CENFOTO UDP",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10303,8 +10303,8 @@
       "id": "IMPL_01023",
       "source": "EDU_0012",
       "target": "ORG_0003",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Centro de Estudios Judaicos, Universidad de Chile",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10321,8 +10321,8 @@
       "id": "IMPL_01025",
       "source": "EDU_0013",
       "target": "ORG_0003",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Centro de Estudios Árabes, Universidad de Chile",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10339,8 +10339,8 @@
       "id": "IMPL_01027",
       "source": "EDU_0014",
       "target": "ORG_0033",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Pontificia Universidad Católica de Chile (PUC)",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10357,8 +10357,8 @@
       "id": "IMPL_01029",
       "source": "EDU_0015",
       "target": "ORG_0007",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: SERPAT / Programa BiblioRedes",
       "_sheet_name": "Formacion_Academica"
     },
@@ -10375,8 +10375,8 @@
       "id": "IMPL_01031",
       "source": "EDU_0016",
       "target": "ORG_0044",
-      "predicate": "crm:P87_is_identified_by",
-      "predicate_label": "Ofrecida por",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Education at: Instituto de Seguridad Laboral (ISL)",
       "_sheet_name": "Formacion_Academica"
     },
@@ -11950,8 +11950,8 @@
       "id": "IMPL_01206",
       "source": "COM_0001",
       "target": "ORG_0003",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -11968,8 +11968,8 @@
       "id": "IMPL_01208",
       "source": "COM_0002",
       "target": "ORG_0007",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -11986,8 +11986,8 @@
       "id": "IMPL_01210",
       "source": "COM_0003",
       "target": "ORG_0004",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12004,8 +12004,8 @@
       "id": "IMPL_01212",
       "source": "COM_0004",
       "target": "ORG_0004",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12022,8 +12022,8 @@
       "id": "IMPL_01214",
       "source": "COM_0005",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12040,8 +12040,8 @@
       "id": "IMPL_01216",
       "source": "COM_0006",
       "target": "ORG_0032",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12058,8 +12058,8 @@
       "id": "IMPL_01218",
       "source": "COM_0007",
       "target": "ORG_0030",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12076,8 +12076,8 @@
       "id": "IMPL_01220",
       "source": "COM_0008",
       "target": "ORG_0003",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12094,8 +12094,8 @@
       "id": "IMPL_01222",
       "source": "COM_0009",
       "target": "ORG_0004",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12112,8 +12112,8 @@
       "id": "IMPL_01224",
       "source": "COM_0010",
       "target": "ORG_0033",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12130,8 +12130,8 @@
       "id": "IMPL_01226",
       "source": "COM_0011",
       "target": "ORG_0031",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12148,8 +12148,8 @@
       "id": "IMPL_01228",
       "source": "COM_0012",
       "target": "ORG_0026",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12166,8 +12166,8 @@
       "id": "IMPL_01230",
       "source": "COM_0013",
       "target": "ORG_0010",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12184,8 +12184,8 @@
       "id": "IMPL_01232",
       "source": "COM_0014",
       "target": "ORG_0007",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12202,8 +12202,8 @@
       "id": "IMPL_01234",
       "source": "COM_0015",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12220,8 +12220,8 @@
       "id": "IMPL_01236",
       "source": "COM_0016",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12238,8 +12238,8 @@
       "id": "IMPL_01238",
       "source": "COM_0017",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12256,8 +12256,8 @@
       "id": "IMPL_01240",
       "source": "COM_0018",
       "target": "ORG_0003",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12274,8 +12274,8 @@
       "id": "IMPL_01242",
       "source": "COM_0019",
       "target": "ORG_0013",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12292,8 +12292,8 @@
       "id": "IMPL_01244",
       "source": "COM_0020",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12310,8 +12310,8 @@
       "id": "IMPL_01246",
       "source": "COM_0021",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12328,8 +12328,8 @@
       "id": "IMPL_01248",
       "source": "COM_0022",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12346,8 +12346,8 @@
       "id": "IMPL_01250",
       "source": "COM_0023",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12364,8 +12364,8 @@
       "id": "IMPL_01252",
       "source": "COM_0024",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12382,8 +12382,8 @@
       "id": "IMPL_01254",
       "source": "COM_0025",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12400,8 +12400,8 @@
       "id": "IMPL_01256",
       "source": "COM_0026",
       "target": "ORG_0006",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
@@ -12418,8 +12418,8 @@
       "id": "IMPL_01258",
       "source": "COM_0027",
       "target": "ORG_0002",
-      "predicate": "crm:P61_occurred_at",
-      "predicate_label": "Ocurrió en",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
       "description": "Congress/Media hosted at organization",
       "_sheet_name": "Medios_y_Congresos"
     },
