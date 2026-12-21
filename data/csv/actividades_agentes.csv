@@ -1,0 +1,91 @@
+id_actividad,orden,rol,id_agente,nombre_libre
+PUB_0001,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0001,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0002,1,autor,PER_0005,Milencka Vidal Consiglieri
+PUB_0002,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0003,1,autor,,Varios autores
+PUB_0003,2,autor,PER_0001,Jaime Cuevas (Co-investigador)
+PUB_0004,1,autor,PER_0004,Manuel Alvarado Cornejo
+PUB_0004,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0005,1,autor,PER_0004,Manuel Alvarado Cornejo
+PUB_0005,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0006,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0006,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0007,1,autor,PER_0010,Daniela Colleoni
+PUB_0007,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0010,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0010,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0011,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0011,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0012,1,autor,PER_0003,Marcela Drien Fábregas
+PUB_0012,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0013,1,autor,PER_0004,Manuel Alvarado Cornejo
+PUB_0013,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0014,1,autor,,Juan Manuel Martínez Silva
+PUB_0014,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0015,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0015,2,autor,PER_0001,Jaime Cuevas Pérez
+PUB_0017,1,autor,PER_0011,Montserrat Rojas Corradi (Editora Principal)
+PUB_0017,2,autor,PER_0001,Jaime Cuevas (Co-editor)
+PUB_0017,3,autor,,Varios autores
+PUB_0018,1,autor,PER_0002,Gloria Cortés Aliaga
+PUB_0018,2,autor,PER_0001,Jaime Cuevas Pérez
+EXP_0002,1,cocurador,PER_0008,PER_0008
+EXP_0003,1,cocurador,PER_0004,PER_0004
+EXP_0004,1,cocurador,PER_0004,PER_0004
+EXP_0007,1,cocurador,PER_0011,PER_0011
+EXP_0008,1,cocurador,PER_0008,PER_0008
+EXP_0009,1,cocurador,PER_0011,PER_0011
+EXP_0001,1,artista,PER_0015,PER_0015
+EXP_0001,2,artista,PER_0016,PER_0016
+EXP_0001,3,artista,PER_0017,PER_0017
+EXP_0001,4,artista,PER_0018,PER_0018
+EXP_0001,5,artista,PER_0019,PER_0019
+EXP_0001_M01,1,artista,PER_0015,PER_0015
+EXP_0001_M02,1,artista,PER_0015,PER_0015
+EXP_0001_M03,1,artista,PER_0015,PER_0015
+EXP_0001_M04,1,artista,PER_0015,PER_0015
+EXP_0001_M05,1,artista,PER_0015,PER_0015
+EXP_0001_M06,1,artista,PER_0015,PER_0015
+EXP_0001_M07,1,artista,PER_0015,PER_0015
+EXP_0001_M08,1,artista,PER_0015,PER_0015
+EXP_0001_M09,1,artista,PER_0015,PER_0015
+EXP_0001_M10,1,artista,PER_0015,PER_0015
+EXP_0001_M11,1,artista,PER_0015,PER_0015
+EXP_0001_M12,1,artista,PER_0018,PER_0018
+EXP_0001_M13,1,artista,PER_0015,PER_0015
+EXP_0002,1,artista,PER_0031,PER_0031
+EXP_0002,2,artista,PER_0032,PER_0032
+EXP_0003,1,artista,PER_0026,PER_0026
+EXP_0003,2,artista,PER_0027,PER_0027
+EXP_0003,3,artista,PER_0028,PER_0028
+EXP_0003,4,artista,PER_0029,PER_0029
+EXP_0003,5,artista,PER_0030,PER_0030
+EXP_0004,1,artista,,[Varios]
+EXP_0005,1,artista,PER_0033,PER_0033
+EXP_0005,2,artista,PER_0034,PER_0034
+EXP_0005,3,artista,PER_0035,PER_0035
+EXP_0006,1,artista,PER_0022,PER_0022
+EXP_0007,1,artista,PER_0022,PER_0022
+EXP_0008,1,artista,,53 Artistas emergentes UCH
+EXP_0009,1,artista,PER_0023,PER_0023
+EXP_0010,1,artista,PER_0021,PER_0021
+EXP_0010,2,artista,PER_0036,PER_0036
+EXP_0010,3,artista,PER_0037,PER_0037
+EXP_0010,4,artista,PER_0038,PER_0038
+EXP_0010,5,artista,PER_0039,PER_0039
+EXP_0010_1,1,artista,PER_0021,PER_0021
+EXP_0010_1,2,artista,PER_0036,PER_0036
+EXP_0010_1,3,artista,PER_0037,PER_0037
+EXP_0010_1,4,artista,PER_0038,PER_0038
+EXP_0010_1,5,artista,PER_0039,PER_0039
+EXP_0011_01,1,artista,PER_0020,PER_0020
+EXP_0011_02,1,artista,PER_0020,PER_0020
+EXP_0011_03,1,artista,PER_0020,PER_0020
+EXP_0012,1,artista,PER_0040,PER_0040
+EXP_0012,2,artista,PER_0041,PER_0041
+EXP_0012,3,artista,PER_0042,PER_0042
+EXP_0012,4,artista,PER_0043,PER_0043
+EXP_0012,5,artista,,Colección MUSAC
+EXP_0013,1,artista,PER_0031,PER_0031
+EXP_0014,1,artista,PER_0038,PER_0038

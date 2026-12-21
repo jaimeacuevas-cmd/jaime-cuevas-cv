@@ -1,0 +1,16 @@
+predicado,namespace,descripcion
+crm:P14i_performed,crm,Agente que desempeñó una actividad
+crm:P108_has_produced,crm,Actividad que produjo un objeto/obra
+crm:P7_took_place_at,crm,Evento que tuvo lugar en un sitio
+crm:P129i_is_subject_of,crm,Entidad que es tema de un documento (forma canónica; unifica P129_is_subject_of/P129_subject_of)
+crm:P9_consists_of,crm,Evento compuesto por sub-eventos
+crm:P14_carried_out_by,crm,Actividad llevada a cabo por un agente
+crm:P67_refers_to,crm,Documento que se refiere a una entidad
+crm:P11_had_participant,crm,Evento con participación de un agente
+crm:P61_occurred_at,crm,Evento que ocurrió en un lugar
+crm:P355_is_area_of,crm,Relación de área/ámbito
+crm:P74_has_current_or_former_residence,crm,Agente con residencia en un lugar
+crm:P87_is_identified_by,crm,Entidad identificada por un apelativo/código
+schema:funder,schema,Entidad financiadora
+dcat:produces,dcat,Actividad/proyecto que produce un recurso catalogado
+rdfs:seeAlso,rdfs,Referencia genérica a otra entidad relacionada

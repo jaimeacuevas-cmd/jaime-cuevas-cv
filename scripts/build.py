@@ -2,10 +2,12 @@
 """
 ETL Pipeline Orchestrator for CV Dataset Consolidation.
 
-El .xlsx (data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx) sigue siendo la interfaz
-de edición humana. Antes de leer, este pipeline lo migra a db/jaime_cuevas.db
-(scripts/migrar_xlsx_a_sqlite.py: esquema 3FN con FK e índices reales, ver
-db/schema.sql y AUDITORIA_DATASET_2026-12-21.md) y lee desde ahí.
+La interfaz de edición humana es data/csv/*.csv (un archivo por tabla de
+db/schema.sql, ver MODELO_ENTIDAD_RELACION.md). Antes de leer, este pipeline
+los migra a db/jaime_cuevas.db (scripts/migrar_csv_a_sqlite.py: esquema 3FN
+con FK e índices reales) y lee desde ahí. El .xlsx histórico
+(data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx) queda archivado, fuera del
+pipeline (ver CHANGELOG.md [1.4.0]).
 Generates:
   - data/graph_data.json (D3.js visualization data)
   - data/cartografia.geojson (Leaflet map data)
@@ -65,12 +67,13 @@ class ETLPipeline:
             logger.info("Starting ETL Pipeline: Pipeline Fuente Única")
             logger.info("=" * 70)
 
-            # Stage 0: Migrar el .xlsx a SQLite (fuente validada: FK, vocabulario
-            # cerrado de predicados, sin IDs duplicados -- ver migrar_xlsx_a_sqlite.py
-            # y AUDITORIA_DATASET_2026-12-21.md). Así "un solo comando" sigue
-            # regenerando todo desde el .xlsx, que es la interfaz de edición humana.
-            logger.info("\n[STAGE 0] MIGRACIÓN - Regenerando db/jaime_cuevas.db desde el .xlsx...")
-            migrar_script = self.base_dir / 'scripts' / 'migrar_xlsx_a_sqlite.py'
+            # Stage 0: Migrar data/csv/*.csv a SQLite (fuente validada: FK,
+            # vocabulario cerrado de predicados, sin IDs duplicados -- ver
+            # migrar_csv_a_sqlite.py y MODELO_ENTIDAD_RELACION.md). Así "un
+            # solo comando" sigue regenerando todo desde la interfaz de
+            # edición humana (ahora CSV por tabla, antes el .xlsx).
+            logger.info("\n[STAGE 0] MIGRACIÓN - Regenerando db/jaime_cuevas.db desde data/csv/...")
+            migrar_script = self.base_dir / 'scripts' / 'migrar_csv_a_sqlite.py'
             import subprocess
             migracion = subprocess.run([sys.executable, str(migrar_script)], capture_output=False, text=True)
             if migracion.returncode != 0:

@@ -68,10 +68,10 @@ class OutputGenerator:
             return {
                 'metadata': {
                     'version': '2.0',
-                    'source': 'CV_Dataset_Maestro_Jaime_Cuevas.xlsx',
+                    'source': 'data/csv/*.csv (via db/jaime_cuevas.db)',
                     'node_count': len(clean_nodes),
                     'link_count': 0,
-                    'sheet_count': 12,
+                    'sheet_count': 21,
                 },
                 'nodes': clean_nodes,
                 'links': [],
@@ -132,10 +132,10 @@ class OutputGenerator:
         output = {
             'metadata': {
                 'version': '2.0',
-                'source': 'CV_Dataset_Maestro_Jaime_Cuevas.xlsx',
+                'source': 'data/csv/*.csv (via db/jaime_cuevas.db)',
                 'node_count': len(filtered_nodes),
                 'link_count': len(filtered_links),
-                'sheet_count': 12,
+                'sheet_count': 21,
                 'validation_status': validation_report.get('status', 'UNKNOWN'),
                 'validation_warnings': validation_report.get('warning_count', 0),
                 'filtered_nodes': excluded_count,
@@ -274,7 +274,7 @@ class OutputGenerator:
 
         # Prefixes
         ttl_lines.append('# Generated RDF/Turtle Knowledge Graph')
-        ttl_lines.append('# Source: CV_Dataset_Maestro_Jaime_Cuevas.xlsx')
+        ttl_lines.append('# Source: data/csv/*.csv (via db/jaime_cuevas.db)')
         ttl_lines.append('')
         ttl_lines.append('@prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .')
         ttl_lines.append('@prefix schema: <https://schema.org/> .')

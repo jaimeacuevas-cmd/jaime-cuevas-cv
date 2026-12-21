@@ -1,0 +1,353 @@
+id_actividad,categoria,palabra
+CAR_0001,competencia,Administración de colecciones
+CAR_0001,competencia,Análisis histórico-artístico
+CAR_0001,competencia,Catalogación
+CAR_0001,competencia,Conservación preventiva
+CAR_0001,competencia,Gestión de autoridades
+CAR_0001,competencia,Tramitación ante Consejo de Monumentos Nacionales
+CAR_0001,logro,Análisis exhaustivo del acervo MNBA; ingreso y control de autoridades en bases de datos nacionales; tramitación de préstamos interinstitucionales; supervisión de conservación preventiva en sala durante montaje y exhibición
+CAR_0002,competencia,Análisis de Viabilidad Técnica
+CAR_0002,competencia,Evaluación de Políticas Públicas
+CAR_0002,competencia,Planificación
+CAR_0002,competencia,Presupuestos
+CAR_0002,logro,Presidente de Comisión Técnica de Evaluación en convocatorias nacionales FONDART
+CAR_0003,competencia,Análisis Bibliográfico
+CAR_0003,competencia,Arbitraje Doble Ciego
+CAR_0003,competencia,Revisión Crítica
+CAR_0003,logro,Evaluación científica de artículos de investigación para indexación académica
+CAR_0004,competencia,Diseño Curricular
+CAR_0004,competencia,Docencia Universitaria
+CAR_0004,competencia,Pedagogía Crítica
+CAR_0004,logro,Cátedras disciplinares: Historia de Chile en imágenes
+CAR_0004,logro,La imagen del otro
+CAR_0004,logro,La revolución permanente en el arte del siglo XX
+CAR_0005,competencia,Curaduría de Contenidos
+CAR_0005,competencia,Formulación de Fondos Competitivos
+CAR_0005,competencia,Gestión Editorial
+CAR_0005,logro,Edición y circulación nacional de publicación bianual (FONDART Difusión)
+CAR_0006,competencia,Circulación Interna de Obras
+CAR_0006,competencia,Enlace Curaduría-Museografía
+CAR_0006,competencia,Organización de Montaje
+CAR_0006,logro,Coordinación operativa Sala Fotografía Emergente y retrospectiva Antología de Luis Camnitzer
+CAR_0007,competencia,Docencia Secundaria Especializada en Artes
+CAR_0007,competencia,Evaluación Pedagógica
+CAR_0007,logro,Clases lectivas de historia del arte universal para III y IV medio
+CAR_0008,competencia,Fichaje de Archivos de Arte y Política
+CAR_0008,competencia,Investigación Documental
+CAR_0008,logro,Catalogación de archivos fundacionales e institucionales del museo
+CAR_0009,competencia,Catalogación de Arte Popular Latinoamericano
+CAR_0009,competencia,Investigación
+CAR_0009,competencia,Museografía
+CAR_0009,logro,Catalogación y montaje de exposiciones fundacionales Tesoros Chilenos y Latinoamericanos en GAM
+CAR_0010,competencia,Informes Técnicos de Conservación
+CAR_0010,competencia,Investigación Histórica Aplicada
+CAR_0010,logro,Estudio histórico y contextual de los murales de Nemesio Antúnez (Monumentos Nacionales)
+CAR_0011,competencia,Apoyo Docente
+CAR_0011,competencia,Corrección de Evaluaciones
+CAR_0011,competencia,Preparación Bibliográfica
+CAR_0011,logro,Arte Occidental
+CAR_0011,logro,Ayudantías en Historia de Chile (s. XIX)
+CAR_0011,logro,Historia Universal (1815-1940)
+CAR_0012,competencia,CIDOC-CRM
+CAR_0012,competencia,Curaduría Algorítmica
+CAR_0012,competencia,Descolonización Digital
+CAR_0012,competencia,Gobernanza de Datos Culturales
+CAR_0012,competencia,Humanidades Digitales
+CAR_0012,competencia,Infraestructura Patrimonial
+CAR_0012,competencia,LOD
+CAR_0012,logro,Arquitectura de sistemas de información patrimonial
+CAR_0012,logro,Dirección de laboratorio de investigación en datos culturales
+CAR_0012,logro,Innovación en metodologías de catalogación digital
+CAR_0013,competencia,Conservación preventiva
+CAR_0013,competencia,Coordinación territorial
+CAR_0013,competencia,Embalaje especializado
+CAR_0013,competencia,Montaje de exposiciones
+CAR_0013,competencia,Planificación
+CAR_0013,logro,"Coordinación nacional de itinerancias: Exposiciones del Centenario de Nemesio Antúnez (Pinacoteca UdeC, CECAL Chillán); *Violeta y sus contemporáneas* (Museo de Linares, Pinacoteca UdeC). Especialización en logística, conservación preventiva y circulación descentralizada de patrimonio visual."
+CAR_0014,competencia,Catalogación transnacional
+CAR_0014,competencia,Desarrollo de plataformas digitales
+CAR_0014,competencia,Gestión de datos patrimoniales
+CAR_0014,competencia,Investigación histórico-artística
+CAR_0014,logro,"Co-liderazgo en catastro transnacional de obra pictórica de Raymond Monvoisin y sus discípulos (Clara Filleul, Procesa Sarmiento, Gregorio Torres, Francisco Javier Mandiola) en museos y colecciones privadas de 4 países. Director técnico en desarrollo de producto digital QUINSAC para gestión y consulta del catálogo razonado."
+CAR_0015,competencia,Administración de seguros
+CAR_0015,competencia,Conservación preventiva
+CAR_0015,competencia,Gestión presupuestaria
+CAR_0015,competencia,Licitaciones de servicios museológicos
+CAR_0015,competencia,Logística especializada
+CAR_0015,logro,"Liderazgo crítico en coordinación logística de la exposición ""Episodio Monvoisin"": 74 obras de gran formato desde 6 regiones, provenientes de 14 instituciones distintas. Gestión de transporte, embalaje especializado y seguros contra todo riesgo."
+CAR_0016,competencia,Estrategia de Patrimonios Digitales
+CAR_0016,competencia,Gestión de colecciones digitales
+CAR_0016,competencia,Humanidades Digitales
+CAR_0016,competencia,Políticas públicas de digitalización
+CAR_0016,competencia,Representación institucional
+CAR_0016,logro,Liderazgo como Punto Focal en delineación de la Estrategia Nacional de Patrimonios Digitales. Alineación del MNBA con Plan de Acción ENPD 2024-2029. Representante oficial ante Subsecretaría del Patrimonio Cultural para reportería y rendición de cuentas (período enero-junio 2025).
+CAR_0017,competencia,Análisis histórico de acervos públicos
+CAR_0017,competencia,Historia del arte feminista
+CAR_0017,competencia,Investigación curatorial
+CAR_0017,logro,"Asistencia de investigación bajo dirección de Gloria Cortés Aliaga para la exposición ""Desacatos. Prácticas artísticas femeninas 1835-1938"", orientada a subvertir la omisión androcéntrica en el acervo público chileno."
+DIG_0001,tematica,Plataforma Web / Catálogo Razonado Semántico
+DIG_0006,tematica,Plataforma Web / Cartografía Interactiva
+DIG_0008,tematica,Plataforma Web / Archivo Digital
+DIG_0009,tematica,Infraestructura Crítica de Datos / Grafo Semántico LOD
+DIG_0010,tematica,Ecosistema Digital Semántico y Catálogo Web
+DIG_0011,tematica,Base de Datos Semántica e Interfaz Analítica
+DIG_0012,tematica,Entrevistas
+DIG_0012,tematica,Podcast
+DIG_0013,tematica,Participaciones
+DIG_0013,tematica,Radio
+DIG_0014,tematica,Instagram Live
+DIG_0014,tematica,Transmisiones
+DIG_0015,tematica,Conferencias
+DIG_0015,tematica,Video
+DIG_0016,tematica,Base de datos
+DIG_0016,tematica,Catálogo digital
+DIG_0016,tematica,Plataforma de investigación
+EXP_0001,tematica,Catálogo razonado
+EXP_0001,tematica,Circulación internacional
+EXP_0001,tematica,Raymond Monvoisin
+EXP_0001,tematica,Retrato decimonónico
+EXP_0001,tematica,Taller Monvoisin
+EXP_0001_M01,tematica,Conservación preventiva
+EXP_0001_M01,tematica,Descentralización
+EXP_0001_M01,tematica,Pintura religiosa
+EXP_0001_M01,tematica,Traslado patrimonial
+EXP_0001_M02,tematica,Coleccionismo regional
+EXP_0001_M02,tematica,Retrato histórico
+EXP_0001_M02,tematica,Trazabilidad territorial
+EXP_0001_M03,tematica,Conservación preventiva
+EXP_0001_M03,tematica,Logística urbana
+EXP_0001_M03,tematica,Seguros clavo a clavo
+EXP_0001_M04,tematica,Historia de Chile
+EXP_0001_M04,tematica,Logística urbana
+EXP_0001_M04,tematica,Préstamo institucional
+EXP_0001_M05,tematica,Coleccionismo privado
+EXP_0001_M05,tematica,Conservación preventiva
+EXP_0001_M05,tematica,Retrato burgués
+EXP_0001_M06,tematica,Coleccionismo periurbano
+EXP_0001_M06,tematica,Elisa Bravo
+EXP_0001_M06,tematica,Naufragio
+EXP_0001_M07,tematica,Coleccionismo privado
+EXP_0001_M07,tematica,Retrato
+EXP_0001_M07,tematica,Transporte especializado
+EXP_0001_M08,tematica,Coleccionismo privado
+EXP_0001_M08,tematica,Logística
+EXP_0001_M08,tematica,Retrato diplomático
+EXP_0001_M09,tematica,Coleccionismo
+EXP_0001_M09,tematica,Retrato femenino
+EXP_0001_M09,tematica,Seguros clavo a clavo
+EXP_0001_M10,tematica,Coleccionismo privado
+EXP_0001_M10,tematica,Conservación
+EXP_0001_M10,tematica,Retrato
+EXP_0001_M11,tematica,Coleccionismo
+EXP_0001_M11,tematica,Retrato familiar
+EXP_0001_M11,tematica,Transporte especializado
+EXP_0001_M12,tematica,Descentralización
+EXP_0001_M12,tematica,Gregorio Torres
+EXP_0001_M12,tematica,Retrato regional
+EXP_0001_M13,tematica,Coleccionismo regional
+EXP_0001_M13,tematica,Retrato femenino
+EXP_0001_M13,tematica,Seguros
+EXP_0002,tematica,Artesanía y arte contemporáneo
+EXP_0002,tematica,CCE Guatemala
+EXP_0002,tematica,Coleccionismo decolonial
+EXP_0002,tematica,Museo del Mundo
+EXP_0002,tematica,Prácticas de reiteración
+EXP_0002,tematica,Serialidad y proceso
+EXP_0003,tematica,Coleccionismo estatal
+EXP_0003,tematica,Mediación patrimonial
+EXP_0003,tematica,Patrimonio pictórico chileno
+EXP_0003,tematica,Salones de arte
+EXP_0003,tematica,Sociedad Nacional de Bellas Artes
+EXP_0004,tematica,Arte europeo
+EXP_0004,tematica,Coleccionismo académico
+EXP_0004,tematica,Decolonialidad
+EXP_0004,tematica,Desjerarquización del museo
+EXP_0004,tematica,Museografía crítica
+EXP_0004,tematica,Pigmentocracia
+EXP_0005,tematica,Arte contemporáneo chileno
+EXP_0005,tematica,Colección corporativa
+EXP_0005,tematica,Geografía crítica
+EXP_0005,tematica,Paisaje
+EXP_0005,tematica,Redefinición territorial
+EXP_0006,tematica,Derechos humanos
+EXP_0006,tematica,Espacio público
+EXP_0006,tematica,Fotorreportaje
+EXP_0006,tematica,Memoria urbana
+EXP_0006,tematica,Rodrigo Rojas De Negri
+EXP_0007,tematica,Archivo fotográfico
+EXP_0007,tematica,Exilio
+EXP_0007,tematica,Fotografía documental
+EXP_0007,tematica,Memoria política
+EXP_0008,tematica,Archivo universitario
+EXP_0008,tematica,Arte contemporáneo emergente
+EXP_0008,tematica,Matriz imaginada
+EXP_0008,tematica,Salón de Estudiantes
+EXP_0009,tematica,Arte conceptual
+EXP_0009,tematica,Fotografía emergente
+EXP_0009,tematica,Luis Camnitzer
+EXP_0009,tematica,Museografía
+EXP_0010,tematica,Circulación regional
+EXP_0010,tematica,Descentralización
+EXP_0010,tematica,Mujeres artistas
+EXP_0010,tematica,Violeta Parra
+EXP_0010_1,tematica,Descentralización
+EXP_0010_1,tematica,Itinerancia territorial
+EXP_0010_1,tematica,Mediación regional
+EXP_0011_01,tematica,CECAL UdeC
+EXP_0011_01,tematica,Centenario
+EXP_0011_01,tematica,Descentralización
+EXP_0011_01,tematica,Grabado
+EXP_0011_01,tematica,Nemesio Antúnez
+EXP_0011_01,tematica,Taller de grabado
+EXP_0011_02,tematica,Circulación territorial
+EXP_0011_02,tematica,Grabadores del Biobío
+EXP_0011_02,tematica,Nemesio Antúnez
+EXP_0011_02,tematica,Pinacoteca UdeC
+EXP_0011_03,tematica,Descentralización
+EXP_0011_03,tematica,Mediación regional
+EXP_0011_03,tematica,Museo de Linares
+EXP_0011_03,tematica,Nemesio Antúnez
+EXP_0012,tematica,Arte y ciencia
+EXP_0012,tematica,Colección MUSAC
+EXP_0012,tematica,Diáspora mapuche
+EXP_0012,tematica,Núcleo Milenio
+EXP_0012,tematica,Riesgo socioambiental
+EXP_0012,tematica,Zonas de sacrificio
+EXP_0013,tematica,Empaste matérico
+EXP_0013,tematica,Ficción estética
+EXP_0013,tematica,Galería Isabel Croxatto
+EXP_0013,tematica,Identidad digital
+EXP_0013,tematica,Retrato contemporáneo
+EXP_0013,tematica,Sonata
+EXP_0013,tematica,Wladymir Bernechea
+PUB_0001,tematica,Atribución de obras
+PUB_0001,tematica,Catálogo razonado
+PUB_0001,tematica,Circulaciones artísticas
+PUB_0001,tematica,Decolonialidad
+PUB_0001,tematica,Mercado del arte
+PUB_0001,tematica,Raymond Monvoisin
+PUB_0001,tematica,Siglo XIX
+PUB_0002,tematica,Afrodescendencia en Chile
+PUB_0002,tematica,Colección MNBA
+PUB_0002,tematica,Decolonialidad del ser
+PUB_0002,tematica,Estereotipos raciales
+PUB_0002,tematica,Racismo sistémico
+PUB_0002,tematica,Retrato afromestizo
+PUB_0002,tematica,Siglo XIX
+PUB_0002,tematica,Visualidad de la negritud
+PUB_0003,tematica,Archivo fotográfico
+PUB_0003,tematica,Derechos humanos
+PUB_0003,tematica,Dictadura militar
+PUB_0003,tematica,Fotorreportaje
+PUB_0003,tematica,Memoria política
+PUB_0003,tematica,Resistencia visual
+PUB_0003,tematica,Rodrigo Rojas De Negri
+PUB_0004,tematica,Coleccionismo estatal
+PUB_0004,tematica,Fuentes primarias
+PUB_0004,tematica,Mediación patrimonial
+PUB_0004,tematica,Patrimonio pictórico chileno
+PUB_0004,tematica,Primera mitad del siglo XX
+PUB_0004,tematica,Salones de arte
+PUB_0004,tematica,Sociedad Nacional de Bellas Artes
+PUB_0005,tematica,Arte europeo
+PUB_0005,tematica,Bellas Artes
+PUB_0005,tematica,Coleccionismo académico
+PUB_0005,tematica,Decolonialidad
+PUB_0005,tematica,Desjerarquización del museo
+PUB_0005,tematica,Museografía crítica
+PUB_0005,tematica,Pigmentocracia
+PUB_0005,tematica,Siglo XIX
+PUB_0006,tematica,Acumulación de capital
+PUB_0006,tematica,Arte contemporáneo chileno
+PUB_0006,tematica,Colección corporativa
+PUB_0006,tematica,Geografía crítica
+PUB_0006,tematica,Paisaje
+PUB_0006,tematica,Redefinición territorial
+PUB_0007,tematica,Archivo de memoria
+PUB_0007,tematica,Arte contemporáneo
+PUB_0007,tematica,MAC Quinta Normal
+PUB_0007,tematica,Matriz imaginada
+PUB_0007,tematica,Salón de Estudiantes
+PUB_0007,tematica,Universidad de Chile
+PUB_0008,tematica,Afrodescendencia
+PUB_0008,tematica,Escenas de batalla
+PUB_0008,tematica,Independencia
+PUB_0008,tematica,Modos de representación
+PUB_0008,tematica,Nacionalismo
+PUB_0008,tematica,Retrato afromestizo
+PUB_0008,tematica,Siglo XIX
+PUB_0008,tematica,Tipos y estereotipos
+PUB_0009,tematica,Hegemonía oligárquica
+PUB_0009,tematica,Identidad nacional
+PUB_0009,tematica,Imaginario social
+PUB_0009,tematica,Modernización
+PUB_0009,tematica,Salón de 1885
+PUB_0009,tematica,Sistema de las artes
+PUB_0010,tematica,América del siglo XIX
+PUB_0010,tematica,Catalogación razonada
+PUB_0010,tematica,Historiografía del arte
+PUB_0010,tematica,Mercado del arte
+PUB_0010,tematica,Raymond Monvoisin
+PUB_0010,tematica,Retrato y autorretrato
+PUB_0010,tematica,Trayectos de investigación
+PUB_0011,tematica,Clara Filleul
+PUB_0011,tematica,Coleccionismo decimonónico
+PUB_0011,tematica,Falsificaciones de arte
+PUB_0011,tematica,Firmas de artistas
+PUB_0011,tematica,Historia del mercado del arte
+PUB_0011,tematica,Raymond Monvoisin
+PUB_0011,tematica,Retrato burgués
+PUB_0011,tematica,Valor de cambio
+PUB_0012,tematica,Catastro patrimonial
+PUB_0012,tematica,Coleccionismo privado
+PUB_0012,tematica,Filantropía decimonónica
+PUB_0012,tematica,Fuentes primarias
+PUB_0012,tematica,Marcos Segundo Maturana
+PUB_0012,tematica,Museo Nacional de Bellas Artes
+PUB_0012,tematica,Retrato y pinacoteca
+PUB_0013,tematica,Arte chileno
+PUB_0013,tematica,Blanqueamiento
+PUB_0013,tematica,Decolonialidad
+PUB_0013,tematica,Indígenas americanos
+PUB_0013,tematica,Milicias de pardos
+PUB_0013,tematica,Representación visual
+PUB_0013,tematica,Retrato republicano
+PUB_0013,tematica,Siglo XIX
+PUB_0013,tematica,Subalternidad
+PUB_0014,tematica,Catastro curatorial
+PUB_0014,tematica,Elisa Bravo
+PUB_0014,tematica,José Miguel Infante
+PUB_0014,tematica,Metodologías de catalogación
+PUB_0014,tematica,Pintura chilena del siglo XIX
+PUB_0014,tematica,Raymond Monvoisin
+PUB_0014,tematica,Retrato histórico
+PUB_0015,tematica,Clara Filleul
+PUB_0015,tematica,Colecciones públicas chilenas
+PUB_0015,tematica,Decolonialidad del saber
+PUB_0015,tematica,Mujeres artistas del siglo XIX
+PUB_0015,tematica,Perspectiva de género
+PUB_0015,tematica,Procesa Sarmiento
+PUB_0015,tematica,Retrato femenino
+PUB_0015,tematica,Taller Monvoisin
+PUB_0016,tematica,Alessandro Ciccarelli
+PUB_0016,tematica,Colonialismo
+PUB_0016,tematica,Fuerte Bulnes
+PUB_0016,tematica,Magallanes
+PUB_0016,tematica,Pedagogía de la imagen
+PUB_0016,tematica,Pintura de paisaje
+PUB_0016,tematica,Siglo XIX
+PUB_0016,tematica,Viaje
+PUB_0017,tematica,Archivo visual
+PUB_0017,tematica,Cultura visual
+PUB_0017,tematica,Edición editorial
+PUB_0017,tematica,Ensayo fotográfico
+PUB_0017,tematica,FONDART Nacional Folio 89451
+PUB_0017,tematica,Fotografía contemporánea
+PUB_0017,tematica,LOM Ediciones
+PUB_0018,tematica,Colección MNBA
+PUB_0018,tematica,Mujeres afrodescendientes
+PUB_0018,tematica,Perspectiva de género
+PUB_0018,tematica,Representación visual
+PUB_0018,tematica,Retrato
+PUB_0018,tematica,Siglo XIX
+PUB_0018,tematica,Subalternidad

@@ -1,0 +1,66 @@
+id_lugar,toponimo,tipo_lugar,comuna_distrito,ciudad,pais,latitud,longitud,geonames_id,wikidata_id,parent_org_id,is_user_primary,precision_type,descripcion,why_relevant,micro_summary,is_core
+LOC_0001,Museo Nacional de Bellas Artes (MNBA),Sede Institucional / Museo,Santiago Centro,Santiago,Chile,-33.43515306708146,-70.64354723358485,3871336,Q1138865,ORG_0002,0,exact,,,,0
+LOC_0002,Museo de Arte Contemporáneo (MAC Quinta Normal),Sede Institucional / Museo,Quinta Normal,Santiago,Chile,-33.44198933167025,-70.68037428569774,3871336,Q3329153,ORG_0001,1,exact,,,,0
+LOC_0003,Casa Central Universidad de Chile / Archivo Andrés Bello,Sede Universitaria,Santiago Centro,Santiago,Chile,-33.44432093080183,-70.65069471823976,3871336,Q232438,ORG_0034,0,exact,,,,0
+LOC_0004,Universidad Adolfo Ibáñez (Campus Peñalolén),Sede Universitaria,Peñalolén,Santiago,Chile,-33.4975,-70.5516,3871336,Q1465225,ORG_0004,0,exact,,,,0
+LOC_0005,FIMA - Facultad de Información y Medios Audiovisuales (Universitat de Barcelona),Sede Universitaria,Eixample / Raval,Barcelona,España,41.38154687801553,2.139053349698989,3128760,Q219615,ORG_0005,0,exact,,,,0
+LOC_0006,Centro Nacional de Conservación y Restauración (CNCR),Sede Técnica,Recoleta,Santiago,Chile,-33.4216,-70.6475,3871336,Q5761404,ORG_0006,0,exact,,,,0
+LOC_0007,"Ministerio de las Culturas, las Artes y el Patrimonio (MINCAP / FONDART)",Sede Gubernamental,Santiago Centro,Santiago,Chile,-33.4428,-70.6538,3871336,Q50682283,ORG_0008,0,exact,,,,0
+LOC_0008,Universidad Alberto Hurtado (UAH),Sede Universitaria,Santiago Centro,Santiago,Chile,-33.4445,-70.6615,3871336,Q7894229,ORG_0009,0,exact,,,,0
+LOC_0009,IDEA - Universidad de Santiago de Chile (USACH),Sede Universitaria,Estación Central / Providencia,Santiago,Chile,-33.4468,-70.6789,3871336,Q1138767,ORG_0010,0,exact,,,,0
+LOC_0010,Museo de Arte Popular Americano Tomás Lago (GAM / MAPA),Sede Institucional / Museo,Santiago Centro,Santiago,Chile,-33.4392,-70.6394,3871336,Q6034177,ORG_0011,0,exact,,,,0
+LOC_0011,Museo de la Solidaridad Salvador Allende (MSSA),Sede Institucional / Museo,Barrio República,Santiago,Chile,-33.4503,-70.6667,3871336,Q6034346,ORG_0012,0,exact,,,,0
+LOC_0012,MICIU / Ministerio de Cultura (Madrid),Sede Gubernamental,Centro,Madrid,España,40.4168,-3.7038,3117735,Q54865181,ORG_0013,0,exact,,,,0
+LOC_0013,Harvard University (Cambridge),Sede Universitaria,Middlesex County,"Cambridge, MA",Estados Unidos,42.377,-71.1167,4931972,Q13371,ORG_0015,0,exact,,,,0
+LOC_0014,Fundación TyPA / CAIA UBA (Buenos Aires),Sede Institucional,Comuna 1,Buenos Aires,Argentina,-34.62815117682938,-58.44653347584588,3435910,,ORG_0016,0,exact,,,,0
+LOC_0015,Museo de Arte de Lima (MALI),Sede Institucional / Museo,Cercado de Lima,Lima,Perú,-12.0601,-77.0369,3936456,Q6940540,ORG_0018,0,exact,,,,0
+LOC_0016,Pinacoteca do Estado de São Paulo,Sede Institucional / Museo,Luz / Bom Retiro,São Paulo,Brasil,-23.53422346887216,-46.63368673405564,3448439,Q1464673,ORG_0019,0,exact,,,,0
+LOC_0017,Museo Provincial de Bellas Artes Franklin Rawson,Sede Institucional / Museo,Capital,San Juan,Argentina,-31.5375,-68.5364,3837213,Q16609935,ORG_0020,0,exact,,,,0
+LOC_0018,"IIPC-TAREA, Universidad Nacional de San Martín (UNSAM)",Sede de Investigación,San Martín,Buenos Aires,Argentina,-34.5796,-58.5286,3435910,Q1486,ORG_0021,0,exact,,,,0
+LOC_0019,LOM Ediciones (Barrio Concha y Toro),Sede Editorial,Santiago Centro,Santiago,Chile,-33.445,-70.665,3871336,Q5961605,ORG_0022,0,exact,,,,0
+LOC_0020,Centro Cultural de España en Guatemala,Sede Cultural AECID,Zona 1,Ciudad de Guatemala,Guatemala,14.63829337820492,-90.51453891900114,3598132,Q5761159,ORG_0023,0,exact,,,,0
+LOC_0021,Centro Cultural Matucana 100 (M100),Sede Cultural,Estación Central,Santiago,Chile,-33.4445,-70.682,3871336,Q5763160,ORG_0024,0,exact,,,,0
+LOC_0022,Sala de Arte CCU (Vitacura),Sede Corporativa / Galería,Vitacura,Santiago,Chile,-33.415,-70.6,3871336,Q2931448,ORG_0018,0,exact,,,,0
+LOC_0023,Museo de la Memoria y los Derechos Humanos (MMDH),Sede Institucional / Museo,Yungay / Matucana,Santiago,Chile,-33.43993915856012,-70.67955889415381,3871336,Q2006767,ORG_0026,0,exact,,,,0
+LOC_0024,Museo de Arte y Artesanía de Linares,Sede Regional SERPAT,Linares,Linares,Chile,-35.84964236458835,-71.59618571625025,3883167,Q6033842,ORG_0027,0,exact,,,,0
+LOC_0025,Pinacoteca Universidad de Concepción (Casa del Arte),Sede Universitaria,Concepción,Concepción,Chile,-36.82713507857586,-73.0394315045538,3893894,Q5047879,ORG_0028,0,exact,,,,0
+LOC_0026,Catedral Metropolitana de la Santísima Concepción,Sede Eclesiástica,Concepción,Concepción,Chile,-36.8261,-73.0503,3893894,Q1050516,,0,exact,,,,0
+LOC_0027,Colección Privada Victoria (La Araucanía),Colección Privada,Victoria,Victoria,Chile,-38.2305,-72.3323,3868633,Q201016,,0,centroid,,,,0
+LOC_0028,Palacio Cousiño (Santiago Centro),Inmueble Patrimonial,Dieciocho / Parque Almagro,Santiago,Chile,-33.4522,-70.6569,3871336,Q7126294,,0,exact,,,,0
+LOC_0029,Museo del Carmen de Maipú,Sede Institucional / Museo,Rinconada,Maipú,Chile,-33.51,-70.7575,3880468,Q6034388,ORG_0018,0,exact,,,,0
+LOC_0030,Colección Privada Vitacura,Colección Privada,Vitacura,Santiago,Chile,-33.38,-70.6,3871336,Q2931448,,0,centroid,,,,0
+LOC_0031,Colección Privada Calera de Tango,Colección Privada,Calera de Tango,Calera de Tango,Chile,-33.6333,-70.7833,3896587,Q3691,,0,centroid,,,,0
+LOC_0032,Colección Privada Recoleta,Colección Privada,Recoleta,Santiago,Chile,-33.4,-70.6333,3871336,Q56125,,0,centroid,,,,0
+LOC_0033,Colección Privada Huechuraba,Colección Privada,Huechuraba,Santiago,Chile,-33.3667,-70.65,3871336,Q14424,,0,centroid,,,,0
+LOC_0034,Colección Privada Providencia,Colección Privada,Providencia,Santiago,Chile,-33.4333,-70.6167,3871336,Q51594,,0,centroid,,,,0
+LOC_0035,Colección Privada Las Condes,Colección Privada,Las Condes,Santiago,Chile,-33.4167,-70.5833,3871336,Q14484,,0,centroid,,,,0
+LOC_0036,Colección Privada Padre Hurtado,Colección Privada,Padre Hurtado,Padre Hurtado,Chile,-33.5667,-70.8167,3878411,Q51079,ORG_0009,0,centroid,,,,0
+LOC_0037,Colección Privada Graneros,Colección Privada,Graneros,Graneros,Chile,-34.0667,-70.7333,3888364,Q13063,,0,centroid,,,,0
+LOC_0038,Colección Privada Nancagua,Colección Privada,Nancagua,Nancagua,Chile,-34.6667,-71.2,3877685,Q51048,,0,centroid,,,,0
+LOC_0039,Museo Nacional de San Carlos (Ciudad de México),Sede Institucional / Museo,Cuauhtémoc / Tabacalera,Ciudad de México,México,19.4326,-99.1332,3530597,Q6940509,ORG_0039,0,exact,,,,0
+LOC_0040,Universidade Federal de São Paulo (UNIFESP),Sede Universitaria,Vila Clementino,São Paulo,Brasil,-23.5505,-46.6333,3448439,Q1142270,ORG_0030,0,exact,,,,0
+LOC_0041,Universidad Nacional de Mar del Plata (UNMDP),Sede Universitaria,Centro,Mar del Plata,Argentina,-38.0055,-57.5426,3430863,Q3551676,ORG_0032,0,exact,,,,0
+LOC_0042,Campus Oriente UC,Sede Universitaria,Providencia,Santiago,Chile,-33.44584429023698,-70.5935286335842,3871336,Q287900,ORG_0033,0,exact,,,,0
+LOC_0043,Universidad Andrés Bello (UNAB Bellavista / República),Sede Universitaria,Recoleta / Santiago,Santiago,Chile,-33.4372,-70.6506,3871336,Q7894220,ORG_0034,0,exact,,,,0
+LOC_0044,CENFOTO UDP (Barrio Universitario),Sede Universitaria,Santiago Centro,Santiago,Chile,-33.45,-70.65,3871336,Q50682284,ORG_0035,0,exact,,,,0
+LOC_0045,Instituto Mexicano de Curaduría y Restauración (IMCR),Sede Institucional,Cuauhtémoc,Ciudad de México,México,19.4326,-99.1332,3530597,,ORG_0036,0,exact,,,,0
+LOC_0046,ISUCH (Instituto de Estudios Secundarios),Sede Educativa,Santiago Centro,Santiago,Chile,-33.439,-70.653,3871336,,,0,exact,,,,0
+LOC_0047,Instituto de Seguridad Laboral (ISL),Sede Gubernamental,Santiago Centro,Santiago,Chile,-33.444,-70.65,3871336,,ORG_0044,0,exact,,,,0
+LOC_0048,"Centro de Estudios Judaicos, Universidad de Chile",Sede Universitaria,Santiago,Santiago,Chile,-33.43553605588056,-70.64569885871492,3871336,Q232438,ORG_0037,0,exact,,,,0
+LOC_0049,Biblioteca Nacional Digital / Biblioteca Nacional de Chile,Sede Patrimonial,Santiago Centro,Santiago,Chile,-33.4352,-70.6439,3871336,Q2478544,ORG_0029,0,exact,,,,0
+LOC_0050,Plaza de la Constitución (Santiago),Espacio Público,Santiago Centro,Santiago,Chile,-33.4410215508963,-70.65409015407023,3871336,Q7203673,,0,approximate,,,,0
+LOC_0051,Artistas del Acero (Concepción),Centro Cultural,Centro,Concepción,Chile,-36.82410307907857,-73.04222691804569,3893894,,,0,exact,,,,0
+LOC_0052,Museo Benjamín Vicuña Mackenna,Sede Institucional / Museo,Providencia,Santiago,Chile,-33.4385,-70.6329,3871336,Q6033182,,0,exact,,,,0
+LOC_0053,Washington D.C. (Exilio Rodrigo Rojas De Negri),Espacio Urbano Internacional,District of Columbia,Washington D.C.,Estados Unidos,38.9072,-77.0369,4140963,Q61,,0,exact,,,,0
+LOC_0054,Roma / Florencia / Carrara (Italia - Redes Escultóricas),Espacio Urbano Internacional,Lazio / Toscana,Roma / Florencia,Italia,41.8719,12.5673,3169070,Q38,,0,exact,,,,0
+LOC_0055,Livingston (Guatemala - Red Prácticas de Reiteración),Espacio Comunitario / Puerto,Izabal,Livingston,Guatemala,15.8286,-88.7514,3594042,Q954318,,0,exact,,,,0
+LOC_0056,Galería Isabel Croxatto (Vitacura),Galería de Arte Contemporáneo,Vitacura,Santiago,Chile,-33.398,-70.588,3871336,,ORG_0040,0,exact,,,,0
+LOC_0057,CECAL UdeC (Chillán),Centro de Extensión Universitario,Chillán,Ñuble,Chile,-36.60655467138508,-72.09909088922245,3894406,Q113665601,,0,exact,,,,0
+LOC_0058,Colección Privada Nancagua,Colección / Patrimonio,,Nancagua,Chile,,,,,,0,,,,,0
+LOC_0059,"Tabacalera, Calle de Embajadores 51",Centro Cultural / Espacio Experimental,Lavapiés,Madrid,España,40.40663337469876,-3.703136525126451,,Q9256,ORG_0043,0,exact,,,,0
+LOC_0060,UAI Sede Presidente Errázuriz,Sede Universitaria,Santiago,Chile,,-33.42121365946592,-70.59154788940485,,,,0,exact,,,,0
+LOC_0061,UAI Campus Peñalolén,Sede Universitaria,Santiago,Chile,,-33.48439393710956,-70.5182663382937,,,,0,exact,,,,0
+LOC_0062,UChile Campus Juan Gomez Millas,Sede Universitaria,Santiago,Chile,,-33.46665877200571,-70.59598366056628,,,,0,exact,,,,0
+LOC_0063,"Centro de Estudios Árabes ""Eugenio Chahuán"", Universidad de Chile",Centro de Investigación,Ñuñoa,Santiago,Chile,-33.46513656821872,-70.59510712009342,,,,0,exact,,,,0
+LOC_0064,Instituto de Estudios Internacionales de la Universidad de Chile,Departamento Universitario,Providencia,Chile,,-33.43714059270721,-70.62813240660158,,,,0,exact,,,,0
+LOC_0065,"Facultad de Filosofía y Letras, Universidad de Buenos Aires",Sede Académica,Caballito,Buenos Aires,Argentina,-34.6372,-58.4531,,Q457188,ORG_0035,0,exact,"Facultad de Filosofía y Letras de la Universidad de Buenos Aires, ubicada en Puán 480",,,0

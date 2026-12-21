@@ -1,6 +1,6 @@
 # Data Dictionary
 
-Especificación completa de la estructura de `CV_Dataset_Maestro_Jaime_Cuevas.xlsx` y sus relaciones con los artefactos generados.
+Especificación completa de la estructura del dataset maestro y sus relaciones con los artefactos generados. Describe las hojas del `.xlsx` histórico (archivado desde `CHANGELOG.md [1.4.0]`, ver §"Esquema SQLite 3FN v2" más abajo) y el esquema v2 que las reemplaza como interfaz de edición (`data/csv/*.csv`).
 
 ---
 
@@ -278,53 +278,79 @@ Estos archivos se generan automáticamente por `scripts/build.py`:
 
 ---
 
-## Esquema SQLite (3FN) — `db/schema.sql`
+## Esquema SQLite 3FN v2 — `db/schema.sql`
 
-Desde la migración documentada en `AUDITORIA_DATASET_2026-12-21.md` y
-`CHANGELOG.md [1.3.0]`, el `.xlsx` sigue siendo **la interfaz de edición
-humana**, pero deja de ser la fuente que lee el pipeline. Antes de
-transformar, `scripts/build.py` ejecuta `scripts/migrar_xlsx_a_sqlite.py`,
-que regenera `db/jaime_cuevas.db` (no versionado, ver `.gitignore`) contra
-un esquema en Tercera Forma Normal con:
+> Esta sección resume el esquema actual. El diagrama entidad-relación con
+> cardinalidades explícitas y el cruce completo con clases/propiedades
+> CIDOC-CRM viven en [`MODELO_ENTIDAD_RELACION.md`](./MODELO_ENTIDAD_RELACION.md)
+> — ese documento es la referencia normativa, no esta sección.
 
-- **Claves foráneas reales** (`REFERENCES ... ON DELETE RESTRICT`), no solo
-  convención de nombres: `id_organizacion`, `id_agente`, `id_lugar_origen`,
-  `parent_org_id`, etc. se verifican con `PRAGMA foreign_key_check` en cada
-  migración y en `tests/test_esquema_sqlite.py`.
-- **Vocabulario cerrado de predicados** (`predicados_permitidos`, con FK
-  desde `relaciones_grafo_lod.predicado_cidoc`): un predicado fuera de esa
-  lista no puede insertarse — es lo que, a nivel de esquema, impide que
-  vuelva a pasar inadvertido el bug de columna desplazada que afectaba a
-  93/324 relaciones (auditoría §1).
-- **Tablas de unión** en vez de campos `|`-separados: `publicaciones_autores`,
-  `exposiciones_cocuradores`, `exposiciones_artistas` (auditoría §4). Cada
-  una admite un `id_agente` NULL con un valor de texto libre obligatorio,
-  para no perder ni inventar datos cuando el coautor/artista no tiene una
-  ficha en `personas` (caso real: solo 12/34 coautores de `Publicaciones`
-  calzan por nombre exacto con `Agentes_y_Artistas`).
-- **`eventos_geograficos`**: una sola tabla con FK polimórfica
-  (`tipo_entidad`, `id_entidad`) en vez del bloque de 7 columnas
-  geoespaciales copiado idéntico en 7 hojas (auditoría §5).
+Desde `CHANGELOG.md [1.4.0]`, **el `.xlsx` queda archivado** como fuente
+histórica y deja de ser la interfaz de edición. La interfaz de edición
+humana pasa a ser **`data/csv/*.csv`, un archivo por tabla** de este esquema
+(incluidas las tablas de extensión y de unión) — ver
+`AUDITORIA_DATASET_2026-12-21.md §9` para el diagnóstico que motivó el
+cambio. `scripts/build.py` ejecuta `scripts/migrar_csv_a_sqlite.py`, que
+regenera `db/jaime_cuevas.db` (no versionado, ver `.gitignore`) contra el
+esquema en Tercera Forma Normal.
+
+Cambios clave respecto a la v1 (`CHANGELOG.md [1.3.0]`):
+
+- **`actividades`** (E7_Activity de CIDOC-CRM) unifica las 7 tablas de
+  "evento biográfico" (`formacion_academica`, `trayectoria_laboral`,
+  `publicaciones`, `exposiciones_curadurias`, `proyectos_y_fondos`,
+  `medios_y_congresos`, `portafolio_digital`), que repetían el mismo patrón
+  de columnas bajo nombres distintos. `id_actividad` conserva el prefijo
+  histórico (`EDU_/CAR_/PUB_/EXP_/PRJ_/COM_/DIG_`) — no se renumeró nada, así
+  ningún `id_origen`/`id_destino` de `relaciones_grafo_lod` necesitó
+  remapeo. Las columnas específicas de un tipo viven en tablas de extensión
+  (`actividades_formacion`, `actividades_publicacion`, etc.).
+- **1FN completada**: `personas_identificadores` (reemplaza las 5 columnas
+  `linkedin_url`/`academia_edu_url`/`google_scholar_url`/`arteinformado_url`/
+  `github_url`, un grupo repetido disfrazado de columnas), `actividades_agentes`
+  (fusiona `publicaciones_autores` + `exposiciones_cocuradores` +
+  `exposiciones_artistas` con un discriminador `rol`), `actividades_palabras_clave`
+  (fusiona los campos `|`-separados `palabras_clave`, `palabras_clave_curatoria`,
+  `competencias_y_herramientas`, `logros_destacados`, `tipo_proyecto`, con un
+  discriminador `categoria` para no perder de qué campo original viene cada
+  palabra), `actividades_lugares`, `tesauro_conceptos_alt_labels`.
+- **`eventos_geograficos`**: pierde la FK polimórfica (`tipo_entidad`,
+  `id_entidad`) validada solo en Python y gana una **FK real** a
+  `actividades(id_actividad)`, ahora que existe una sola tabla de
+  actividades. `escala_territorial`/`concepto_espacial` salen a
+  `eventos_geograficos_escalas`/`eventos_geograficos_conceptos`.
+- **Claves foráneas reales** (`REFERENCES ... ON DELETE RESTRICT`) en toda la
+  base, verificadas con `PRAGMA foreign_key_check` en cada migración y en
+  `tests/test_esquema_sqlite.py`.
+- **Vocabulario cerrado de predicados y de tipos de actividad**
+  (`predicados_permitidos`, `tipos_actividad`), cargados desde
+  `data/csv/predicados_permitidos.csv`/`tipos_actividad.csv` — ya no se
+  insertan a fuego en `schema.sql`.
+- **`relaciones_grafo_lod` reducida**: el 15% de las relaciones (47/324) que
+  coincidían, fila por fila, con una columna estructural de `actividades`
+  (quién la realizó, en qué sede) ya no se mantiene a mano: se deriva
+  automáticamente en `scripts/etl/ingestion.py::SQLiteReader._relaciones_derivadas()`.
+  Ver `MODELO_ENTIDAD_RELACION.md §4` para la cifra y la corrección
+  metodológica (la primera estimación, por nombre de predicado, fue 43% y
+  resultó incorrecta al verificar fila por fila).
 - **Columnas gemelas colapsadas**: `anio_edtf` (ano/año, auditoría §2) y
   `lugares.wikidata_id` (wikidata_id/wikidata, auditoría §6).
 
 `scripts/etl/ingestion.py::SQLiteReader` reconstruye desde esta base la
-misma forma de filas que el antiguo `ExcelReader` (mismo bloque geoespacial
-denormalizado, mismos campos `|`-separados), para que
-`scripts/etl/transformation.py::DataTransformer` no tenga que cambiar: lo
-único que cambia es que los datos ya llegan validados.
+misma forma de filas que el antiguo `ExcelReader` (mismos campos
+`|`-separados reconstruidos desde las tablas normalizadas), para que
+`scripts/etl/transformation.py::DataTransformer` no tenga que cambiar.
 
-Dos IDs quedaron detectados como duplicados y **excluidos deliberadamente**
-de la base hasta que se corrijan a mano en el `.xlsx` (nunca se elige una
-copia al azar): `ORG_0038` (dos organizaciones distintas con el mismo ID) y
-`DIG_0006` (una fila con columnas desplazadas que en realidad describe
-QUINSAC). Ver `data/reportes/ids_duplicados.csv` y auditoría §8.
+Los dos IDs duplicados detectados en la auditoría (`ORG_0038`, `DIG_0006`)
+ya fueron corregidos directamente en el `.xlsx` histórico antes de exportarlo
+a CSV — ver auditoría §8.1 — así que ya no aparecen excluidos en la base
+actual.
 
 ---
 
 ## Integridad Referencial
 
-Validaciones clave (ahora reales, no solo de convención — ver sección anterior):
+Validaciones clave (reales, no solo de convención — ver sección anterior):
 
 1. **FK en `relaciones_grafo_lod`**: `id_origen`/`id_destino` son texto libre
    (relación polimórfica, no declarable en SQL puro) pero `predicado_cidoc`
@@ -333,7 +359,7 @@ Validaciones clave (ahora reales, no solo de convención — ver sección anteri
    si no existe o es ambiguo, se guarda `NULL` y se documenta en
    `data/reportes/fk_invalida.csv` (nunca se inventa un valor).
 3. **Unicidad**: cada tabla tiene su ID como `PRIMARY KEY`; un ID duplicado
-   en el `.xlsx` se detecta y ambas copias se excluyen (ver arriba).
+   en los CSV se detecta y ambas copias se excluyen.
 4. **Secuencia**: los IDs `REL_NNNN` no necesitan ser secuenciales sin gaps;
    lo único que se exige es que `id_relacion` sea único.
 
@@ -344,17 +370,19 @@ Validaciones clave (ahora reales, no solo de convención — ver sección anteri
 ### Build Validation
 ```bash
 python3 scripts/build.py
-# Regenera primero db/jaime_cuevas.db desde el .xlsx y luego el grafo.
+# Regenera primero db/jaime_cuevas.db desde data/csv/*.csv y luego el grafo.
 # Esperado:
 # ✓ PRAGMA foreign_key_check sin violaciones
 # ✓ 0 relaciones de Relaciones_Grafo_LOD perdidas entre el grafo completo y el filtrado
+#   (almacenadas + derivadas automáticamente, ver MODELO_ENTIDAD_RELACION.md §4)
 # ✓ 0 predicados fuera del vocabulario permitido
 # ✓ AUDIT PASSED (0 issues)
 ```
 
 ```bash
 python3 -m pytest tests/ -v
-# 25 pruebas: esquema 3FN (FK, duplicados, vocabulario) + pipeline (0 pérdida, outputs no vacíos)
+# 36 pruebas: esquema 3FN v2 (FK, duplicados, vocabulario, derivación de relaciones)
+# + pipeline (0 pérdida, outputs no vacíos, 0 colisión entre lo derivado y lo almacenado)
 ```
 
 ### Checks Automáticos

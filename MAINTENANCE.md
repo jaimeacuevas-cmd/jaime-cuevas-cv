@@ -212,12 +212,13 @@ Cada 3 meses:
 1. Crear rama feature:
    git checkout -b feature/descripcion-bhfyhg
 
-2. Hacer cambios en Excel y scripts
+2. Hacer cambios en data/csv/*.csv (interfaz de edición desde CHANGELOG [1.4.0],
+   ver MODELO_ENTIDAD_RELACION.md) y/o scripts
 
 3. Ejecutar validaciones (ver 4. Control de Calidad)
 
 4. Commit + Push:
-   git add data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx data/graph_data.json ...
+   git add data/csv/ data/graph_data.json ...
    git commit -m "[DATA] Descripción detallada"
    git push -u origin feature/descripcion-bhfyhg
 
@@ -231,7 +232,7 @@ Cada 3 meses:
 
 ```
 □ ¿Nuevas relaciones tienen fuente documentada?
-□ ¿Nuevos agentes en Excel (no solo comentarios)?
+□ ¿Nuevos agentes en data/csv/personas.csv (no solo comentarios)?
 □ ¿Build.py ejecutado exitosamente?
 □ ¿Sin QIDs sintéticos en output?
 □ ¿Fechas en formato correcto?
@@ -242,20 +243,20 @@ Cada 3 meses:
 
 ## 6. RECUPERACIÓN DE ERRORES
 
-### Si comete error en Excel
+### Si comete error en un CSV de data/csv/
 
 ```bash
-# 1. Ver historial
-git log --oneline data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx
+# 1. Ver historial (ejemplo: actividades.csv)
+git log --oneline data/csv/actividades.csv
 
 # 2. Restaurar versión anterior
-git checkout <commit> -- data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx
+git checkout <commit> -- data/csv/actividades.csv
 
 # 3. Rerun build
 python3 scripts/build.py
 
 # 4. Commit corrección
-git commit -m "[FIX] Revert Excel to <commit>"
+git commit -m "[FIX] Revert actividades.csv to <commit>"
 ```
 
 ### Si build falla

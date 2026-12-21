@@ -1,13 +1,13 @@
 {
   "metadata": {
     "version": "2.0",
-    "source": "CV_Dataset_Maestro_Jaime_Cuevas.xlsx",
-    "node_count": 281,
-    "link_count": 688,
-    "sheet_count": 12,
+    "source": "data/csv/*.csv (via db/jaime_cuevas.db)",
+    "node_count": 282,
+    "link_count": 877,
+    "sheet_count": 21,
     "validation_status": "PASS",
-    "validation_warnings": 25,
-    "filtered_nodes": 32
+    "validation_warnings": 24,
+    "filtered_nodes": 31
   },
   "nodes": [
     {
@@ -33,10 +33,10 @@
       "wikidata": null,
       "urls": {
         "main": "https://orcid.org/0000-0002-2563-6676",
-        "scholar": "https://scholar.google.com/citations?user=M_10CSUAAAAJ&hl=es",
-        "github": "https://github.com/jaimecuevas",
-        "linkedin": "https://www.linkedin.com/in/jaime-cuevas-p%C3%A9rez-3999b050/",
-        "academia": "https://ub.academia.edu/JaimeCuevasP%C3%A9rez"
+        "scholar": null,
+        "github": null,
+        "linkedin": null,
+        "academia": null
       }
     },
     {
@@ -90,7 +90,7 @@
         "scholar": null,
         "github": null,
         "linkedin": null,
-        "academia": "https://uai.academia.edu/MarcelaDrien"
+        "academia": null
       }
     },
     {
@@ -115,7 +115,7 @@
         "scholar": null,
         "github": null,
         "linkedin": null,
-        "academia": "https://uc-cl.academia.edu/ManuelAlvaradoCornejo"
+        "academia": null
       }
     },
     {
@@ -213,7 +213,7 @@
       "urls": {
         "main": "https://callejera-madrid.vercel.app",
         "scholar": null,
-        "github": "https://github.com/jaimecuevas/callejera-madrid",
+        "github": null,
         "linkedin": null,
         "academia": null
       }
@@ -1455,6 +1455,20 @@
       "wikidata": "Q5763160"
     },
     {
+      "id": "ORG_0025",
+      "type": "Organization",
+      "label": "Corporación Cultural CCU",
+      "short_name": "CCU",
+      "category": "Corporación Privada",
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 25,
+      "city": "Santiago",
+      "wikidata": "Q2931448"
+    },
+    {
       "id": "ORG_0026",
       "type": "Organization",
       "label": "Museo de la Memoria y los Derechos Humanos",
@@ -1613,7 +1627,7 @@
       "type": "Organization",
       "label": "PUDU. Cultural Data Lab",
       "short_name": null,
-      "category": "Centro de Investigación | Laboratorio",
+      "category": "Laboratorio",
       "description": null,
       "url": null,
       "is_core": false,
@@ -3438,7 +3452,7 @@
       "period": null,
       "start_year": 2019,
       "end_year": 2025,
-      "skills": "Análisis histórico-artístico | Catalogación | Gestión de autoridades | Conservación preventiva | Administración de colecciones | Tramitación ante Consejo de Monumentos Nacionales",
+      "skills": "Administración de colecciones | Análisis histórico-artístico | Catalogación | Conservación preventiva | Gestión de autoridades | Tramitación ante Consejo de Monumentos Nacionales",
       "achievements": "Análisis exhaustivo del acervo MNBA; ingreso y control de autoridades en bases de datos nacionales; tramitación de préstamos interinstitucionales; supervisión de conservación preventiva en sala durante montaje y exhibición"
     },
     {
@@ -3456,7 +3470,7 @@
       "period": null,
       "start_year": 2018,
       "end_year": 2025,
-      "skills": "Análisis de Viabilidad Técnica | Presupuestos | Planificación | Evaluación de Políticas Públicas",
+      "skills": "Análisis de Viabilidad Técnica | Evaluación de Políticas Públicas | Planificación | Presupuestos",
       "achievements": "Presidente de Comisión Técnica de Evaluación en convocatorias nacionales FONDART"
     },
     {
@@ -3474,7 +3488,7 @@
       "period": null,
       "start_year": 2023,
       "end_year": 2023,
-      "skills": "Revisión Crítica | Análisis Bibliográfico | Arbitraje Doble Ciego",
+      "skills": "Análisis Bibliográfico | Arbitraje Doble Ciego | Revisión Crítica",
       "achievements": "Evaluación científica de artículos de investigación para indexación académica"
     },
     {
@@ -3492,7 +3506,7 @@
       "period": null,
       "start_year": 2018,
       "end_year": 2019,
-      "skills": "Docencia Universitaria | Diseño Curricular | Pedagogía Crítica",
+      "skills": "Diseño Curricular | Docencia Universitaria | Pedagogía Crítica",
       "achievements": "Cátedras disciplinares: Historia de Chile en imágenes | La imagen del otro | La revolución permanente en el arte del siglo XX"
     },
     {
@@ -3510,7 +3524,7 @@
       "period": null,
       "start_year": 2014,
       "end_year": 2017,
-      "skills": "Gestión Editorial | Curaduría de Contenidos | Formulación de Fondos Competitivos",
+      "skills": "Curaduría de Contenidos | Formulación de Fondos Competitivos | Gestión Editorial",
       "achievements": "Edición y circulación nacional de publicación bianual (FONDART Difusión)"
     },
     {
@@ -3528,7 +3542,7 @@
       "period": null,
       "start_year": 2013,
       "end_year": 2014,
-      "skills": "Enlace Curaduría-Museografía | Organización de Montaje | Circulación Interna de Obras",
+      "skills": "Circulación Interna de Obras | Enlace Curaduría-Museografía | Organización de Montaje",
       "achievements": "Coordinación operativa Sala Fotografía Emergente y retrospectiva Antología de Luis Camnitzer"
     },
     {
@@ -3564,7 +3578,7 @@
       "period": null,
       "start_year": 2011,
       "end_year": 2012,
-      "skills": "Investigación Documental | Fichaje de Archivos de Arte y Política",
+      "skills": "Fichaje de Archivos de Arte y Política | Investigación Documental",
       "achievements": "Catalogación de archivos fundacionales e institucionales del museo"
     },
     {
@@ -3582,7 +3596,7 @@
       "period": null,
       "start_year": 2011,
       "end_year": 2011,
-      "skills": "Investigación | Catalogación de Arte Popular Latinoamericano | Museografía",
+      "skills": "Catalogación de Arte Popular Latinoamericano | Investigación | Museografía",
       "achievements": "Catalogación y montaje de exposiciones fundacionales Tesoros Chilenos y Latinoamericanos en GAM"
     },
     {
@@ -3600,7 +3614,7 @@
       "period": null,
       "start_year": 2019,
       "end_year": 2019,
-      "skills": "Investigación Histórica Aplicada | Informes Técnicos de Conservación",
+      "skills": "Informes Técnicos de Conservación | Investigación Histórica Aplicada",
       "achievements": "Estudio histórico y contextual de los murales de Nemesio Antúnez (Monumentos Nacionales)"
     },
     {
@@ -3619,7 +3633,7 @@
       "start_year": 2016,
       "end_year": 2018,
       "skills": "Apoyo Docente | Corrección de Evaluaciones | Preparación Bibliográfica",
-      "achievements": "Ayudantías en Historia de Chile (s. XIX) | Historia Universal (1815-1940) | Arte Occidental"
+      "achievements": "Arte Occidental | Ayudantías en Historia de Chile (s. XIX) | Historia Universal (1815-1940)"
     },
     {
       "id": "CAR_0012",
@@ -3636,8 +3650,8 @@
       "period": null,
       "start_year": 2026,
       "end_year": null,
-      "skills": "Humanidades Digitales | Infraestructura Patrimonial | Gobernanza de Datos Culturales | Curaduría Algorítmica | CIDOC-CRM | LOD | Descolonización Digital",
-      "achievements": "Dirección de laboratorio de investigación en datos culturales | Arquitectura de sistemas de información patrimonial | Innovación en metodologías de catalogación digital"
+      "skills": "CIDOC-CRM | Curaduría Algorítmica | Descolonización Digital | Gobernanza de Datos Culturales | Humanidades Digitales | Infraestructura Patrimonial | LOD",
+      "achievements": "Arquitectura de sistemas de información patrimonial | Dirección de laboratorio de investigación en datos culturales | Innovación en metodologías de catalogación digital"
     },
     {
       "id": "CAR_0013",
@@ -3654,7 +3668,7 @@
       "period": null,
       "start_year": 2015,
       "end_year": 2017,
-      "skills": "Planificación | Embalaje especializado | Conservación preventiva | Coordinación territorial | Montaje de exposiciones",
+      "skills": "Conservación preventiva | Coordinación territorial | Embalaje especializado | Montaje de exposiciones | Planificación",
       "achievements": "Coordinación nacional de itinerancias: Exposiciones del Centenario de Nemesio Antúnez (Pinacoteca UdeC, CECAL Chillán); *Violeta y sus contemporáneas* (Museo de Linares, Pinacoteca UdeC). Especialización en logística, conservación preventiva y circulación descentralizada de patrimonio visual."
     },
     {
@@ -3672,7 +3686,7 @@
       "period": null,
       "start_year": 2017,
       "end_year": 2025,
-      "skills": "Investigación histórico-artística | Catalogación transnacional | Desarrollo de plataformas digitales | Gestión de datos patrimoniales",
+      "skills": "Catalogación transnacional | Desarrollo de plataformas digitales | Gestión de datos patrimoniales | Investigación histórico-artística",
       "achievements": "Co-liderazgo en catastro transnacional de obra pictórica de Raymond Monvoisin y sus discípulos (Clara Filleul, Procesa Sarmiento, Gregorio Torres, Francisco Javier Mandiola) en museos y colecciones privadas de 4 países. Director técnico en desarrollo de producto digital QUINSAC para gestión y consulta del catálogo razonado."
     },
     {
@@ -3690,7 +3704,7 @@
       "period": null,
       "start_year": 2023,
       "end_year": 2025,
-      "skills": "Gestión presupuestaria | Licitaciones de servicios museológicos | Logística especializada | Conservación preventiva | Administración de seguros",
+      "skills": "Administración de seguros | Conservación preventiva | Gestión presupuestaria | Licitaciones de servicios museológicos | Logística especializada",
       "achievements": "Liderazgo crítico en coordinación logística de la exposición \"Episodio Monvoisin\": 74 obras de gran formato desde 6 regiones, provenientes de 14 instituciones distintas. Gestión de transporte, embalaje especializado y seguros contra todo riesgo."
     },
     {
@@ -3708,7 +3722,7 @@
       "period": null,
       "start_year": 2024,
       "end_year": 2025,
-      "skills": "Humanidades Digitales | Estrategia de Patrimonios Digitales | Gestión de colecciones digitales | Políticas públicas de digitalización | Representación institucional",
+      "skills": "Estrategia de Patrimonios Digitales | Gestión de colecciones digitales | Humanidades Digitales | Políticas públicas de digitalización | Representación institucional",
       "achievements": "Liderazgo como Punto Focal en delineación de la Estrategia Nacional de Patrimonios Digitales. Alineación del MNBA con Plan de Acción ENPD 2024-2029. Representante oficial ante Subsecretaría del Patrimonio Cultural para reportería y rendición de cuentas (período enero-junio 2025)."
     },
     {
@@ -3726,7 +3740,7 @@
       "period": null,
       "start_year": 2017,
       "end_year": 2017,
-      "skills": "Investigación curatorial | Historia del arte feminista | Análisis histórico de acervos públicos",
+      "skills": "Análisis histórico de acervos públicos | Historia del arte feminista | Investigación curatorial",
       "achievements": "Asistencia de investigación bajo dirección de Gloria Cortés Aliaga para la exposición \"Desacatos. Prácticas artísticas femeninas 1835-1938\", orientada a subvertir la omisión androcéntrica en el acervo público chileno."
     },
     {
@@ -3740,7 +3754,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 1,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2023
     },
     {
@@ -3754,7 +3768,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 2,
-      "authors": "Milencka Vidal Consiglieri | Jaime Cuevas Pérez",
+      "authors": "PER_0005 | PER_0001",
       "year": 2019
     },
     {
@@ -3768,7 +3782,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 3,
-      "authors": "Varios autores | Jaime Cuevas (Co-investigador)",
+      "authors": "Varios autores | PER_0001",
       "year": 2014
     },
     {
@@ -3782,7 +3796,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 4,
-      "authors": "Manuel Alvarado Cornejo | Jaime Cuevas Pérez",
+      "authors": "PER_0004 | PER_0001",
       "year": 2023
     },
     {
@@ -3796,7 +3810,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 5,
-      "authors": "Manuel Alvarado Cornejo | Jaime Cuevas Pérez",
+      "authors": "PER_0004 | PER_0001",
       "year": 2022
     },
     {
@@ -3810,7 +3824,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 6,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2017
     },
     {
@@ -3824,7 +3838,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 7,
-      "authors": "Daniela Colleoni | Jaime Cuevas Pérez",
+      "authors": "PER_0010 | PER_0001",
       "year": 2013
     },
     {
@@ -3866,7 +3880,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 10,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2023
     },
     {
@@ -3880,7 +3894,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 11,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2023
     },
     {
@@ -3894,7 +3908,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 12,
-      "authors": "Marcela Drien Fábregas | Jaime Cuevas Pérez",
+      "authors": "PER_0003 | PER_0001",
       "year": 2021
     },
     {
@@ -3908,7 +3922,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 13,
-      "authors": "Manuel Alvarado Cornejo | Jaime Cuevas Pérez",
+      "authors": "PER_0004 | PER_0001",
       "year": 2019
     },
     {
@@ -3922,7 +3936,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 14,
-      "authors": "Juan Manuel Martínez Silva | Jaime Cuevas Pérez",
+      "authors": "Juan Manuel Martínez Silva | PER_0001",
       "year": 2019
     },
     {
@@ -3936,7 +3950,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 15,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2018
     },
     {
@@ -3964,7 +3978,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 17,
-      "authors": "Montserrat Rojas Corradi (Editora Principal) | Jaime Cuevas (Co-editor) | Varios autores",
+      "authors": "PER_0011 | PER_0001 | Varios autores",
       "year": 2014
     },
     {
@@ -3978,7 +3992,7 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 18,
-      "authors": "Gloria Cortés Aliaga | Jaime Cuevas Pérez",
+      "authors": "PER_0002 | PER_0001",
       "year": 2017
     },
     {
@@ -3987,7 +4001,7 @@
       "label": "Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Gran exposición internacional que reúne 74 obras de Monvoisin y su taller procedentes de 14 instituciones públicas y privadas de 4 países.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4002,7 +4016,7 @@
       "label": "Traslado obra monumental Cristo y Magdalena",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Coordinación logística integral de traslado clavo a clavo para lienzo monumental de 3x2 metros.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4017,7 +4031,7 @@
       "label": "Traslado y rescate obra José Tomás de Urmeneta",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Rescate y traslado de retrato histórico desde la Región de la Araucanía.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4032,7 +4046,7 @@
       "label": "Traslado alta complejidad obras Palacio Cousiño",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Descolgado y traslado especializado en el centro histórico de Santiago.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4047,7 +4061,7 @@
       "label": "Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Préstamo interinstitucional de obra clave de la historia republicana chilena.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4062,7 +4076,7 @@
       "label": "Traslado Colección Privada Vitacura (5 obras)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retratos familiares de la élite decimonónica.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4077,7 +4091,7 @@
       "label": "Traslado Colección Privada Calera de Tango (5 obras)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de la serie Naufragio del Joven Daniel y retratos.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4092,7 +4106,7 @@
       "label": "Traslado Colección Privada Recoleta (1 obra)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de joven decimonónica.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4107,7 +4121,7 @@
       "label": "Traslado Colección Privada Huechuraba (1 obra)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de José María de la Barra.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4122,7 +4136,7 @@
       "label": "Traslado Colección Privada Providencia (1 obra)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de Carmen Bascuñán Valledor.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4137,7 +4151,7 @@
       "label": "Traslado Colección Privada Las Condes (2 obras)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de Milagros Masenlli.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4152,7 +4166,7 @@
       "label": "Traslado Colección Privada Padre Hurtado (1 obra)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de Agustín Valero y su hija.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4167,7 +4181,7 @@
       "label": "Traslado Colección Privada Graneros (2 obras)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de pinturas de Gregorio Torres de la familia Álamos Cerda.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4182,7 +4196,7 @@
       "label": "Traslado Colección Privada Nancagua (1 obra)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Traslado de retrato de Carmen Quiroga de Urmeneta.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4197,7 +4211,7 @@
       "label": "Prácticas de reiteración: Colección Museo del Mundo + Wladimir Bernechea",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Exposición curatorial que pone en cuestión la disociación moderna entre artesano y artista, instalando la reiteración como práctica de resistencia contemporánea.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4212,7 +4226,7 @@
       "label": "Adquisiciones en contexto: La Sociedad Nacional de Bellas Artes 1918-1950",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Investigación y curaduría sobre 24 obras adquiridas por el Estado chileno a la SNBA, relevando circuitos de sociabilidad gremial y salones de arte.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4227,7 +4241,7 @@
       "label": "El canon revisitado. Una mirada al arte europeo desde América Latina",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Exposición binacional que interpela el canon europeo clásico desde depósitos de almacenamiento visibles, deconstruyendo la pigmentocracia y el coleccionismo colonial.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4242,7 +4256,7 @@
       "label": "La segunda naturaleza. Colección CCU",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Muestra curatorial de 21 obras contemporáneas que analizan las transformaciones del territorio, la acumulación capitalista y la construcción de naturalezas corporativas.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4257,7 +4271,7 @@
       "label": "A 30 años de Rodrigo Rojas de Negri",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Intervención y montaje de fotorreportajes en el espacio público conmemorando 30 años del caso Quemados.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4272,7 +4286,7 @@
       "label": "Un exilio sin retorno. Rodrigo Rojas De Negri",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Investigación curatorial y catalogación del acervo fotográfico de Rodrigo Rojas De Negri.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4287,7 +4301,7 @@
       "label": "Salón de Estudiantes 2013: Desde el resto; Farmacología estética",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Reactivación autogestionada del certamen universitario de artes visuales más antiguo del país, convocando a más de 750 asistentes.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4302,7 +4316,7 @@
       "label": "Sala de Fotografía Emergente y Antología de Luis Camnitzer",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Coordinación operativa y mediación museográfica de la gran antología del artista conceptual Luis Camnitzer.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4317,7 +4331,7 @@
       "label": "Violeta y sus contemporáneas. Influencias y transferencias",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Itinerancia territorial y montaje especializado de obras de Violeta Parra y mujeres artistas del siglo XX.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4332,7 +4346,7 @@
       "label": "Violeta y sus contemporáneas. Influencias y transferencias",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Segunda estación de la itinerancia regional en la Región del Biobío.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4347,7 +4361,7 @@
       "label": "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Ñuble)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Primera estación de la itinerancia nacional de grabados y acuarelas en homenaje al centenario de Nemesio Antúnez, convocando a 1.084 asistentes con talleres de xilografía.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4362,7 +4376,7 @@
       "label": "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Biobío)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Segunda estación de la itinerancia en la Casa del Arte de la Universidad de Concepción, con 5.786 asistentes y talleres de huecograbado con la Asociación de Grabadores del Biobío.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4377,7 +4391,7 @@
       "label": "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Maule)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Tercera estación de la itinerancia nacional en la Región del Maule con talleres educativos y mesa de diálogo sobre el legado de Antúnez.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4392,7 +4406,7 @@
       "label": "Crisis, crisis, crisis: La normalidad de la emergencia",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Laboratorio transdisciplinar entre arte contemporáneo y ciencias de la tierra (Núcleo Milenio) sobre desastres socionaturales en Chile, con piezas invitadas de la colección MUSAC.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -4407,7 +4421,7 @@
       "label": "Sonata: Exposición Individual de Wladymir Bernechea",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Exposición individual del artista Wladymir Bernechea con texto curatorial que problematiza el género del retrato, la monocromía con empastes matéricos densos y la ficción estética de rostros digitales.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5103,7 +5117,7 @@
       "label": "QUINSAC. Estudios razonados de arte y coleccionismo",
       "short_name": null,
       "category": "Plataforma Web / Catálogo Razonado Semántico",
-      "description": null,
+      "description": "Plataforma digital interactiva y catálogo razonado que sistematizó el acervo de Raymond Monvoisin en el continente (más de 460 obras).",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5115,7 +5129,7 @@
       "label": "Monvoisin: huellas territoriales de un artista",
       "short_name": null,
       "category": "Plataforma Web / Cartografía Interactiva",
-      "description": null,
+      "description": "Cápsula desarrollada en ArcGIS StoryMaps junto al CNCR y la Biblioteca Nacional que geolocaliza el recorrido del artista.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5127,7 +5141,7 @@
       "label": "Plataforma virtual Salón de Estudiantes",
       "short_name": null,
       "category": "Plataforma Web / Archivo Digital",
-      "description": null,
+      "description": "Plataforma virtual para la puesta en valor de la tradición del Salón, albergando la historia y difundiendo el arte emergente.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5139,7 +5153,7 @@
       "label": "Callejera Madrid",
       "short_name": null,
       "category": "Infraestructura Crítica de Datos / Grafo Semántico LOD",
-      "description": null,
+      "description": "Grafo de Conocimiento y plataforma LOD bajo estándar CIDOC-CRM ISO 21127 y RDF/Turtle para auditar asimetrías de género (66.745 tripletas, enlaces Wikidata).",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5151,7 +5165,7 @@
       "label": "Arquitectura Art Déco en Santiago centro",
       "short_name": null,
       "category": "Ecosistema Digital Semántico y Catálogo Web",
-      "description": null,
+      "description": "Catálogo digital y puesta en valor de 44 edificios patrimoniales con Omeka S y capas de accesibilidad universal WCAG 2.1 AA.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5163,7 +5177,7 @@
       "label": "Mármoles y Bronces entre el Mediterráneo y los Andes",
       "short_name": null,
       "category": "Base de Datos Semántica e Interfaz Analítica",
-      "description": null,
+      "description": "Infraestructura semántica y base de datos relacional que registra 18.845 agentes y 21.727 viajes de artesanos italianos a América Latina (1882-1920).",
       "url": null,
       "is_core": false,
       "source_sheet": "",
@@ -5174,8 +5188,8 @@
       "type": "DigitalHeritage",
       "label": "Archivo de Podcast: Humanidades Digitales & Patrimonio",
       "short_name": null,
-      "category": "Podcast | Entrevistas",
-      "description": null,
+      "category": "Entrevistas | Podcast",
+      "description": "Colección de podcasts y conversaciones sobre metodologías en humanidades digitales, catalogación patrimonial y descolonización de datos",
       "url": "https://Plataformas de Audio Digital",
       "is_core": false,
       "source_sheet": "",
@@ -5186,8 +5200,8 @@
       "type": "DigitalHeritage",
       "label": "Participaciones en Programas de Radio",
       "short_name": null,
-      "category": "Radio | Participaciones",
-      "description": null,
+      "category": "Participaciones | Radio",
+      "description": "Intervenciones en programas de radio sobre memoria, patrimonio cultural y tecnología en museos",
       "url": "https://Estaciones de Radio Chile",
       "is_core": false,
       "source_sheet": "",
@@ -5199,7 +5213,7 @@
       "label": "Transmisiones en Vivo: Conversaciones sobre Curaduría Digital",
       "short_name": null,
       "category": "Instagram Live | Transmisiones",
-      "description": null,
+      "description": "Sesiones en vivo en plataformas sociales abordando temas de curatoría digital, gestión de colecciones y estudios poscoloniales",
       "url": "https://@jaime_cuevas (Instagram)",
       "is_core": false,
       "source_sheet": "",
@@ -5210,8 +5224,8 @@
       "type": "DigitalHeritage",
       "label": "Archivo de Conferencias y Webinars",
       "short_name": null,
-      "category": "Video | Conferencias",
-      "description": null,
+      "category": "Conferencias | Video",
+      "description": "Grabaciones de conferencias, seminarios y webinars sobre CIDOC-CRM, LOD y arquitectura de datos culturales",
       "url": "https://Plataformas de Video (YouTube, Vimeo)",
       "is_core": false,
       "source_sheet": "",
@@ -5222,8 +5236,8 @@
       "type": "DigitalHeritage",
       "label": "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América",
       "short_name": null,
-      "category": "Catálogo digital | Base de datos | Plataforma de investigación",
-      "description": null,
+      "category": "Base de datos | Catálogo digital | Plataforma de investigación",
+      "description": "Plataforma de consulta y gestión del catálogo razonado del proyecto transnacional Monvoisin en América (dato de año presente en la fila original: 2017; etiquetas originales sin columna propia: Proyecto Monvoisin en América | Investigación histórico-artística transnacional).",
       "url": "https://Museo Nacional de Bellas Artes (MNBA)",
       "is_core": false,
       "source_sheet": "",
@@ -5544,15 +5558,6 @@
       "_sheet_name": "Lugares_y_Sedes_GENERATED"
     },
     {
-      "id": "REL_0001",
-      "source": "PER_0001",
-      "target": "PRJ_0008",
-      "predicate": "crm:P14i_performed",
-      "year": "2017-2025",
-      "description": "Jaime Cuevas co-dirige y coordina el proyecto internacional Monvoisin en América",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0002",
       "source": "PRJ_0008",
       "target": "DIG_0001",
@@ -5715,30 +5720,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0020",
-      "source": "PER_0001",
-      "target": "PRJ_0001",
-      "predicate": "crm:P14i_performed",
-      "year": "2026",
-      "description": "Jaime Cuevas es Investigador Responsable del proyecto FONDART Arquitectura Art Déco",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0021",
       "source": "PRJ_0001",
       "target": "DIG_0010",
       "predicate": "crm:P108_has_produced",
       "year": "2026",
       "description": "Proyecto Art Déco produce el ecosistema digital semántico artdeco-santiago.cl",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0022",
-      "source": "PER_0001",
-      "target": "PRJ_0002",
-      "predicate": "crm:P14i_performed",
-      "year": "2024-2028",
-      "description": "Jaime Cuevas es Asistente de Investigación y Arquitecto de Datos en FONDECYT Mármoles y Bronces",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5751,24 +5738,6 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0024",
-      "source": "PER_0001",
-      "target": "DIG_0009",
-      "predicate": "crm:P14i_performed",
-      "year": "2025",
-      "description": "Jaime Cuevas es Director de Datos e Investigador en Callejera Madrid",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0025",
-      "source": "PER_0001",
-      "target": "PRJ_0005",
-      "predicate": "crm:P14i_performed",
-      "year": "2021",
-      "description": "Jaime Cuevas es Investigador Responsable del FAIP Colección Marcos Segundo Maturana",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0026",
       "source": "PRJ_0005",
       "target": "PUB_0012",
@@ -5778,30 +5747,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0027",
-      "source": "PER_0001",
-      "target": "PRJ_0006",
-      "predicate": "crm:P14i_performed",
-      "year": "2018",
-      "description": "Jaime Cuevas es Coinvestigador en el FAIP Ausencias y omisiones femeninas",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0028",
       "source": "PRJ_0006",
       "target": "PUB_0015",
       "predicate": "crm:P108_has_produced",
       "year": "2018",
       "description": "Proyecto produce el informe de investigación oficial FAIP 2018",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0029",
-      "source": "PER_0001",
-      "target": "PRJ_0009",
-      "predicate": "crm:P14i_performed",
-      "year": "2015",
-      "description": "Jaime Cuevas es Investigador Responsable del FONDART Creación Archivo Fotográfico Rodrigo Rojas De Negri (Folio 84311)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5820,15 +5771,6 @@
       "predicate": "crm:P67_refers_to",
       "year": "2016",
       "description": "FONDART 84311 produce la exposición A 30 años de Rodrigo Rojas De Negri en MMDH",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0032",
-      "source": "PER_0001",
-      "target": "PRJ_0010",
-      "predicate": "crm:P14i_performed",
-      "year": "2011",
-      "description": "Jaime Cuevas es Responsable del proyecto Fondo Valentín Letelier Salón de Estudiantes 2013",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5859,30 +5801,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0036",
-      "source": "PER_0001",
-      "target": "PUB_0005",
-      "predicate": "crm:P14i_performed",
-      "year": "2024",
-      "description": "Jaime Cuevas es autor del ensayo El canon revisitado galardonado por Fundación TyPA",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0037",
       "source": "PUB_0005",
       "target": "PRJ_0003",
       "predicate": "crm:P67_refers_to",
       "year": "2024",
       "description": "Ensayo corresponde a la Convocatoria Iberoamericana TyPA / Wikimedia Argentina",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0038",
-      "source": "PER_0001",
-      "target": "EXP_0003",
-      "predicate": "crm:P14i_performed",
-      "year": "2023",
-      "description": "Jaime Cuevas es Co-Curador de la exposición Adquisiciones en contexto en Sala Chile MNBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -5904,15 +5828,6 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0041",
-      "source": "PER_0001",
-      "target": "EXP_0004",
-      "predicate": "crm:P14i_performed",
-      "year": "2022",
-      "description": "Jaime Cuevas es Co-Curador y Coordinador Editorial de El canon revisitado",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0042",
       "source": "EXP_0004",
       "target": "PUB_0005",
@@ -5922,57 +5837,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0043",
-      "source": "PER_0001",
-      "target": "EXP_0012",
-      "predicate": "crm:P14i_performed",
-      "year": "2016",
-      "description": "Jaime Cuevas es Curador Asistente en Crisis, crisis, crisis en Matucana 100",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0044",
-      "source": "PER_0001",
-      "target": "EXP_0013",
-      "predicate": "crm:P14i_performed",
-      "year": "2022",
-      "description": "Jaime Cuevas es Curador de la exposición individual Sonata en Isabel Croxatto Galería",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0045",
-      "source": "EXP_0013",
-      "target": "ORG_0040",
-      "predicate": "crm:P7_took_place_at",
-      "year": "2022",
-      "description": "La exposición Sonata tiene lugar en Isabel Croxatto Galería",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0046",
-      "source": "EXP_0011_01",
-      "target": "ORG_0041",
-      "predicate": "crm:P7_took_place_at",
-      "year": "2018",
-      "description": "Itinerancia Antúnez Estación Ñuble tiene lugar en CECAL UdeC Chillán",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0047",
       "source": "EXP_0012",
       "target": "ORG_0042",
       "predicate": "crm:P67_refers_to",
       "year": "2016",
       "description": "Laboratorio Arte y Crisis incluye obras de la Colección MUSAC León España",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0048",
-      "source": "PRJ_0016",
-      "target": "PER_0001",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2014",
-      "description": "Jaime Cuevas co-ejecutó el proyecto FONDART Nacional 89451",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7155,39 +7025,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0180",
-      "source": "PER_0001",
-      "target": "EXP_0005",
-      "predicate": "crm:P14i_performed",
-      "year": "2020",
-      "description": "Jaime Cuevas participó/curó exposición de Corporación CCU",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0181",
       "source": "PER_0006",
       "target": "ORG_0015",
       "predicate": "crm:P14i_performed",
       "year": "2015-2017",
       "description": "Antonia Viu realizó pasantía académica en Harvard University",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0182",
-      "source": "PER_0038",
-      "target": "EXP_0014",
-      "predicate": "crm:P14i_performed",
-      "year": "2018",
-      "description": "Laura Rodig fue artista principal en exposición Desacatos",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0183",
-      "source": "PER_0009",
-      "target": "PRJ_0017",
-      "predicate": "crm:P14i_performed",
-      "year": "2019-2020",
-      "description": "Estefanía Granja desarrolló plataforma digital de Callejera Madrid",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7605,30 +7448,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_227",
-      "source": "COM_0001",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime participó en entrevista radial",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_228",
       "source": "COM_0001",
       "target": "EXP_0001",
       "predicate": "crm:P129i_is_subject_of",
       "year": null,
       "description": "Comunicación trata sobre exposición",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_229",
-      "source": "COM_0002",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime participó en podcast",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7641,30 +7466,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_231",
-      "source": "COM_0004",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_232",
       "source": "COM_0004",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
       "year": null,
       "description": "Ponencia resultado de investigación Monvoisin",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_233",
-      "source": "COM_0006",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7695,30 +7502,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_237",
-      "source": "COM_0020",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime condujo ciclo de Instagram",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_238",
       "source": "COM_0020",
       "target": "PRJ_0008",
       "predicate": "crm:P108_has_produced",
       "year": null,
       "description": "Ciclo divulga proyecto Monvoisin",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_239",
-      "source": "COM_0025",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime participó en lanzamiento",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7731,39 +7520,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_241",
-      "source": "COM_0027",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime creó/participó en cápsula",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_242",
       "source": "COM_0027",
       "target": "EXP_0001",
       "predicate": "crm:P129i_is_subject_of",
       "year": null,
       "description": "Cápsula trata sobre exposición Monvoisin",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_243",
-      "source": "COM_0003",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_244",
-      "source": "COM_0005",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7785,102 +7547,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_247",
-      "source": "COM_0007",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia en UNIFESP",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_248",
-      "source": "COM_0008",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_249",
-      "source": "COM_0009",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_250",
-      "source": "COM_0010",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_251",
-      "source": "COM_0011",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_252",
-      "source": "COM_0012",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime dio charla de mediación",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_253",
-      "source": "COM_0013",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime organizó y moderó encuentro",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_254",
-      "source": "COM_0014",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime dio charla especializada",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_255",
-      "source": "COM_0018",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime dio charla de archivo",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_256",
       "source": "COM_0018",
       "target": "EXP_0008",
       "predicate": "crm:P129i_is_subject_of",
       "year": null,
       "description": "Charla trata sobre Salón de Estudiantes 2013",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_257",
-      "source": "COM_0019",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó modelo de gestión",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7893,48 +7565,12 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_259",
-      "source": "COM_0021",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime fue invitado a conversatorio",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_260",
-      "source": "COM_0022",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime fue invitado a conversatorio",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_261",
-      "source": "COM_0023",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime curó conversatorio",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_262",
       "source": "COM_0023",
       "target": "EXP_0003",
       "predicate": "crm:P129i_is_subject_of",
       "year": null,
       "description": "Conversatorio trata sobre exposición",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_263",
-      "source": "COM_0024",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime hizo visita mediada",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -7971,15 +7607,6 @@
       "predicate": "crm:P129i_is_subject_of",
       "year": null,
       "description": "Jaime es experto mencionado en noticia",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_268",
-      "source": "COM_0026",
-      "target": "PER_0001",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Jaime presentó ponencia técnica",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -8352,15 +7979,6 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_314",
-      "source": "CAR_0017",
-      "target": "EXP_DESACATOS",
-      "predicate": "crm:P14i_performed",
-      "year": null,
-      "description": "Pasante en investigación para Exposición Desacatos",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0320",
       "source": "PRJ_0008",
       "target": "LOC_0016",
@@ -8397,15 +8015,6 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0324",
-      "source": "PER_0001",
-      "target": "PRJ_0008",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2017-2025",
-      "description": "Jaime Cuevas realizó investigación en Monvoisin en América",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0325",
       "source": "COM_0011",
       "target": "LOC_0065",
@@ -8424,39 +8033,2001 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
-      "id": "REL_0327",
-      "source": "PER_0001",
-      "target": "COM_0011",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2016",
-      "description": "Jaime Cuevas realizó presentación en III Encuentro CAIA/UBA",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0328",
-      "source": "PER_0001",
-      "target": "COM_0006",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2019",
-      "description": "Jaime Cuevas realizó presentación en XIV Jornadas Historia de Mujeres (Mar del Plata)",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
-      "id": "REL_0329",
-      "source": "PER_0001",
-      "target": "COM_0007",
-      "predicate": "crm:P14_carried_out_by",
-      "year": "2017",
-      "description": "Jaime Cuevas realizó presentación en X Jornadas arte política (UNIFESP, São Paulo)",
-      "_sheet_name": "Relaciones_Grafo_LOD"
-    },
-    {
       "id": "REL_0330",
       "source": "ORG_0043",
       "target": "ORG_0013",
       "predicate": "crm:P355_is_area_of",
       "year": "2025",
       "description": "Promoción del Arte es un área del Ministerio de Educación, Cultura y Deporte",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0001",
+      "source": "PER_0001",
+      "target": "EDU_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0002",
+      "source": "PER_0001",
+      "target": "EDU_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0003",
+      "source": "PER_0001",
+      "target": "EDU_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0004",
+      "source": "PER_0001",
+      "target": "EDU_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0005",
+      "source": "PER_0001",
+      "target": "EDU_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0006",
+      "source": "PER_0001",
+      "target": "EDU_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0007",
+      "source": "PER_0001",
+      "target": "EDU_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0008",
+      "source": "PER_0001",
+      "target": "EDU_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0009",
+      "source": "PER_0001",
+      "target": "EDU_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0010",
+      "source": "PER_0001",
+      "target": "EDU_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0011",
+      "source": "PER_0001",
+      "target": "EDU_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0012",
+      "source": "PER_0001",
+      "target": "EDU_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0013",
+      "source": "PER_0001",
+      "target": "EDU_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0014",
+      "source": "PER_0001",
+      "target": "EDU_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0015",
+      "source": "PER_0001",
+      "target": "EDU_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0016",
+      "source": "PER_0001",
+      "target": "EDU_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0001",
+      "source": "PER_0001",
+      "target": "CAR_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0002",
+      "source": "PER_0001",
+      "target": "CAR_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0003",
+      "source": "PER_0001",
+      "target": "CAR_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0004",
+      "source": "PER_0001",
+      "target": "CAR_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0005",
+      "source": "PER_0001",
+      "target": "CAR_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0006",
+      "source": "PER_0001",
+      "target": "CAR_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0007",
+      "source": "PER_0001",
+      "target": "CAR_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0008",
+      "source": "PER_0001",
+      "target": "CAR_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0009",
+      "source": "PER_0001",
+      "target": "CAR_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0010",
+      "source": "PER_0001",
+      "target": "CAR_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0011",
+      "source": "PER_0001",
+      "target": "CAR_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0012",
+      "source": "PER_0001",
+      "target": "CAR_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0013",
+      "source": "PER_0001",
+      "target": "CAR_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0014",
+      "source": "PER_0001",
+      "target": "CAR_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0015",
+      "source": "PER_0001",
+      "target": "CAR_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0016",
+      "source": "PER_0001",
+      "target": "CAR_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_CAR_0017",
+      "source": "PER_0001",
+      "target": "CAR_0017",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0001",
+      "source": "PER_0001",
+      "target": "PUB_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0002",
+      "source": "PER_0001",
+      "target": "PUB_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0003",
+      "source": "PER_0001",
+      "target": "PUB_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0004",
+      "source": "PER_0001",
+      "target": "PUB_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0005",
+      "source": "PER_0001",
+      "target": "PUB_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0006",
+      "source": "PER_0001",
+      "target": "PUB_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0007",
+      "source": "PER_0001",
+      "target": "PUB_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0008",
+      "source": "PER_0001",
+      "target": "PUB_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0009",
+      "source": "PER_0001",
+      "target": "PUB_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0010",
+      "source": "PER_0001",
+      "target": "PUB_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0011",
+      "source": "PER_0001",
+      "target": "PUB_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0012",
+      "source": "PER_0001",
+      "target": "PUB_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0013",
+      "source": "PER_0001",
+      "target": "PUB_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0014",
+      "source": "PER_0001",
+      "target": "PUB_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0015",
+      "source": "PER_0001",
+      "target": "PUB_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0016",
+      "source": "PER_0001",
+      "target": "PUB_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0017",
+      "source": "PER_0001",
+      "target": "PUB_0017",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PUB_0018",
+      "source": "PER_0001",
+      "target": "PUB_0018",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001",
+      "source": "PER_0001",
+      "target": "EXP_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M01",
+      "source": "PER_0001",
+      "target": "EXP_0001_M01",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M02",
+      "source": "PER_0001",
+      "target": "EXP_0001_M02",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M03",
+      "source": "PER_0001",
+      "target": "EXP_0001_M03",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M04",
+      "source": "PER_0001",
+      "target": "EXP_0001_M04",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M05",
+      "source": "PER_0001",
+      "target": "EXP_0001_M05",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M06",
+      "source": "PER_0001",
+      "target": "EXP_0001_M06",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M07",
+      "source": "PER_0001",
+      "target": "EXP_0001_M07",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M08",
+      "source": "PER_0001",
+      "target": "EXP_0001_M08",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M09",
+      "source": "PER_0001",
+      "target": "EXP_0001_M09",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M10",
+      "source": "PER_0001",
+      "target": "EXP_0001_M10",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M11",
+      "source": "PER_0001",
+      "target": "EXP_0001_M11",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M12",
+      "source": "PER_0001",
+      "target": "EXP_0001_M12",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0001_M13",
+      "source": "PER_0001",
+      "target": "EXP_0001_M13",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0002",
+      "source": "PER_0001",
+      "target": "EXP_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0003",
+      "source": "PER_0001",
+      "target": "EXP_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0004",
+      "source": "PER_0001",
+      "target": "EXP_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0005",
+      "source": "PER_0001",
+      "target": "EXP_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0006",
+      "source": "PER_0001",
+      "target": "EXP_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0007",
+      "source": "PER_0001",
+      "target": "EXP_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0008",
+      "source": "PER_0001",
+      "target": "EXP_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0009",
+      "source": "PER_0001",
+      "target": "EXP_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0010",
+      "source": "PER_0001",
+      "target": "EXP_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0010_1",
+      "source": "PER_0001",
+      "target": "EXP_0010_1",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0011_01",
+      "source": "PER_0001",
+      "target": "EXP_0011_01",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0011_02",
+      "source": "PER_0001",
+      "target": "EXP_0011_02",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0011_03",
+      "source": "PER_0001",
+      "target": "EXP_0011_03",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0012",
+      "source": "PER_0001",
+      "target": "EXP_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0013",
+      "source": "PER_0001",
+      "target": "EXP_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EXP_0014",
+      "source": "PER_0038",
+      "target": "EXP_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0001",
+      "source": "PER_0001",
+      "target": "PRJ_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0002",
+      "source": "PER_0001",
+      "target": "PRJ_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0003",
+      "source": "PER_0001",
+      "target": "PRJ_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0004",
+      "source": "PER_0001",
+      "target": "PRJ_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0005",
+      "source": "PER_0001",
+      "target": "PRJ_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0006",
+      "source": "PER_0001",
+      "target": "PRJ_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0007",
+      "source": "PER_0001",
+      "target": "PRJ_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0008",
+      "source": "PER_0001",
+      "target": "PRJ_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0008_N01",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N01",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0008_N02",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N02",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0008_N03",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N03",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0008_N04",
+      "source": "PER_0001",
+      "target": "PRJ_0008_N04",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0009",
+      "source": "PER_0001",
+      "target": "PRJ_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0010",
+      "source": "PER_0001",
+      "target": "PRJ_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0011",
+      "source": "PER_0001",
+      "target": "PRJ_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0012",
+      "source": "PER_0001",
+      "target": "PRJ_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0013",
+      "source": "PER_0001",
+      "target": "PRJ_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0014",
+      "source": "PER_0001",
+      "target": "PRJ_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0015",
+      "source": "PER_0001",
+      "target": "PRJ_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0016",
+      "source": "PER_0001",
+      "target": "PRJ_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0017",
+      "source": "PER_0009",
+      "target": "PRJ_0017",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0001",
+      "source": "PER_0001",
+      "target": "COM_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0002",
+      "source": "PER_0001",
+      "target": "COM_0002",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0003",
+      "source": "PER_0001",
+      "target": "COM_0003",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0004",
+      "source": "PER_0001",
+      "target": "COM_0004",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0005",
+      "source": "PER_0001",
+      "target": "COM_0005",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0006",
+      "source": "PER_0001",
+      "target": "COM_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0007",
+      "source": "PER_0001",
+      "target": "COM_0007",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0008",
+      "source": "PER_0001",
+      "target": "COM_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0009",
+      "source": "PER_0001",
+      "target": "COM_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0010",
+      "source": "PER_0001",
+      "target": "COM_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0011",
+      "source": "PER_0001",
+      "target": "COM_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0012",
+      "source": "PER_0001",
+      "target": "COM_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0013",
+      "source": "PER_0001",
+      "target": "COM_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0014",
+      "source": "PER_0001",
+      "target": "COM_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0015",
+      "source": "PER_0001",
+      "target": "COM_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0016",
+      "source": "PER_0001",
+      "target": "COM_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0017",
+      "source": "PER_0001",
+      "target": "COM_0017",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0018",
+      "source": "PER_0001",
+      "target": "COM_0018",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0019",
+      "source": "PER_0001",
+      "target": "COM_0019",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0020",
+      "source": "PER_0001",
+      "target": "COM_0020",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0021",
+      "source": "PER_0001",
+      "target": "COM_0021",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0022",
+      "source": "PER_0001",
+      "target": "COM_0022",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0023",
+      "source": "PER_0001",
+      "target": "COM_0023",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0024",
+      "source": "PER_0001",
+      "target": "COM_0024",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0025",
+      "source": "PER_0001",
+      "target": "COM_0025",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0026",
+      "source": "PER_0001",
+      "target": "COM_0026",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_COM_0027",
+      "source": "PER_0001",
+      "target": "COM_0027",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0001",
+      "source": "PER_0001",
+      "target": "DIG_0001",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0006",
+      "source": "PER_0001",
+      "target": "DIG_0006",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0008",
+      "source": "PER_0001",
+      "target": "DIG_0008",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0009",
+      "source": "PER_0001",
+      "target": "DIG_0009",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0010",
+      "source": "PER_0001",
+      "target": "DIG_0010",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0011",
+      "source": "PER_0001",
+      "target": "DIG_0011",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0012",
+      "source": "PER_0001",
+      "target": "DIG_0012",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0013",
+      "source": "PER_0001",
+      "target": "DIG_0013",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0014",
+      "source": "PER_0001",
+      "target": "DIG_0014",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0015",
+      "source": "PER_0001",
+      "target": "DIG_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_DIG_0016",
+      "source": "PER_0001",
+      "target": "DIG_0016",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001",
+      "source": "EXP_0001",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M01",
+      "source": "EXP_0001_M01",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M02",
+      "source": "EXP_0001_M02",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M03",
+      "source": "EXP_0001_M03",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M04",
+      "source": "EXP_0001_M04",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M05",
+      "source": "EXP_0001_M05",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M06",
+      "source": "EXP_0001_M06",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M07",
+      "source": "EXP_0001_M07",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M08",
+      "source": "EXP_0001_M08",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M09",
+      "source": "EXP_0001_M09",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M10",
+      "source": "EXP_0001_M10",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M11",
+      "source": "EXP_0001_M11",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M12",
+      "source": "EXP_0001_M12",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0001_M13",
+      "source": "EXP_0001_M13",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0002",
+      "source": "EXP_0002",
+      "target": "ORG_0023",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0003",
+      "source": "EXP_0003",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0004",
+      "source": "EXP_0004",
+      "target": "ORG_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0005",
+      "source": "EXP_0005",
+      "target": "ORG_0025",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0007",
+      "source": "EXP_0007",
+      "target": "ORG_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0008",
+      "source": "EXP_0008",
+      "target": "ORG_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0009",
+      "source": "EXP_0009",
+      "target": "ORG_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0010",
+      "source": "EXP_0010",
+      "target": "ORG_0027",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0010_1",
+      "source": "EXP_0010_1",
+      "target": "ORG_0028",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0011_01",
+      "source": "EXP_0011_01",
+      "target": "ORG_0041",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0011_02",
+      "source": "EXP_0011_02",
+      "target": "ORG_0028",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0011_03",
+      "source": "EXP_0011_03",
+      "target": "ORG_0027",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0012",
+      "source": "EXP_0012",
+      "target": "ORG_0024",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0013",
+      "source": "EXP_0013",
+      "target": "ORG_0040",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_SEDE_EXP_0014",
+      "source": "EXP_0014",
+      "target": "ORG_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_LOC_0001",
+      "source": "EXP_0001",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M01_LOC_0026",
+      "source": "EXP_0001_M01",
+      "target": "LOC_0026",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M01_LOC_0001",
+      "source": "EXP_0001_M01",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M02_LOC_0027",
+      "source": "EXP_0001_M02",
+      "target": "LOC_0027",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M02_LOC_0001",
+      "source": "EXP_0001_M02",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M03_LOC_0028",
+      "source": "EXP_0001_M03",
+      "target": "LOC_0028",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M03_LOC_0001",
+      "source": "EXP_0001_M03",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M04_LOC_0029",
+      "source": "EXP_0001_M04",
+      "target": "LOC_0029",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M04_LOC_0001",
+      "source": "EXP_0001_M04",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M05_LOC_0030",
+      "source": "EXP_0001_M05",
+      "target": "LOC_0030",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M05_LOC_0001",
+      "source": "EXP_0001_M05",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M06_LOC_0031",
+      "source": "EXP_0001_M06",
+      "target": "LOC_0031",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M06_LOC_0001",
+      "source": "EXP_0001_M06",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M07_LOC_0032",
+      "source": "EXP_0001_M07",
+      "target": "LOC_0032",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M07_LOC_0001",
+      "source": "EXP_0001_M07",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M08_LOC_0033",
+      "source": "EXP_0001_M08",
+      "target": "LOC_0033",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M08_LOC_0001",
+      "source": "EXP_0001_M08",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M09_LOC_0034",
+      "source": "EXP_0001_M09",
+      "target": "LOC_0034",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M09_LOC_0001",
+      "source": "EXP_0001_M09",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M10_LOC_0035",
+      "source": "EXP_0001_M10",
+      "target": "LOC_0035",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M10_LOC_0001",
+      "source": "EXP_0001_M10",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M11_LOC_0036",
+      "source": "EXP_0001_M11",
+      "target": "LOC_0036",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M11_LOC_0001",
+      "source": "EXP_0001_M11",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M12_LOC_0037",
+      "source": "EXP_0001_M12",
+      "target": "LOC_0037",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M12_LOC_0001",
+      "source": "EXP_0001_M12",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M13_LOC_0038",
+      "source": "EXP_0001_M13",
+      "target": "LOC_0038",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0001_M13_LOC_0001",
+      "source": "EXP_0001_M13",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0002_LOC_0055",
+      "source": "EXP_0002",
+      "target": "LOC_0055",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0002_LOC_0020",
+      "source": "EXP_0002",
+      "target": "LOC_0020",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0003_LOC_0001",
+      "source": "EXP_0003",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0004_LOC_0039",
+      "source": "EXP_0004",
+      "target": "LOC_0039",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0004_LOC_0001",
+      "source": "EXP_0004",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0005_LOC_0022",
+      "source": "EXP_0005",
+      "target": "LOC_0022",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0006_LOC_0023",
+      "source": "EXP_0006",
+      "target": "LOC_0023",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0006_LOC_0050",
+      "source": "EXP_0006",
+      "target": "LOC_0050",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0007_LOC_0002",
+      "source": "EXP_0007",
+      "target": "LOC_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0007_LOC_0023",
+      "source": "EXP_0007",
+      "target": "LOC_0023",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0008_LOC_0003",
+      "source": "EXP_0008",
+      "target": "LOC_0003",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0008_LOC_0002",
+      "source": "EXP_0008",
+      "target": "LOC_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0009_LOC_0002",
+      "source": "EXP_0009",
+      "target": "LOC_0002",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0010_LOC_0001",
+      "source": "EXP_0010",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0010_LOC_0024",
+      "source": "EXP_0010",
+      "target": "LOC_0024",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0010_1_LOC_0024",
+      "source": "EXP_0010_1",
+      "target": "LOC_0024",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0010_1_LOC_0025",
+      "source": "EXP_0010_1",
+      "target": "LOC_0025",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_01_LOC_0001",
+      "source": "EXP_0011_01",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_01_LOC_0057",
+      "source": "EXP_0011_01",
+      "target": "LOC_0057",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_02_LOC_0057",
+      "source": "EXP_0011_02",
+      "target": "LOC_0057",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_02_LOC_0025",
+      "source": "EXP_0011_02",
+      "target": "LOC_0025",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_03_LOC_0025",
+      "source": "EXP_0011_03",
+      "target": "LOC_0025",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0011_03_LOC_0024",
+      "source": "EXP_0011_03",
+      "target": "LOC_0024",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0012_LOC_0021",
+      "source": "EXP_0012",
+      "target": "LOC_0021",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_LUGAR_EXP_0013_LOC_0056",
+      "source": "EXP_0013",
+      "target": "LOC_0056",
+      "predicate": "crm:P7_took_place_at",
+      "year": null,
+      "description": null,
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
@@ -11289,6 +12860,166 @@
     },
     {
       "id": "IMPL_02002",
+      "source": "EXP_0001",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02003",
+      "source": "EXP_0001_M01",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02004",
+      "source": "EXP_0001_M02",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02005",
+      "source": "EXP_0001_M03",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02006",
+      "source": "EXP_0001_M04",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02007",
+      "source": "EXP_0001_M05",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02008",
+      "source": "EXP_0001_M06",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02009",
+      "source": "EXP_0001_M07",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02010",
+      "source": "EXP_0001_M08",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02011",
+      "source": "EXP_0001_M09",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02012",
+      "source": "EXP_0001_M10",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02013",
+      "source": "EXP_0001_M11",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02014",
+      "source": "EXP_0001_M12",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02015",
+      "source": "EXP_0003",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02016",
+      "source": "EXP_0004",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02017",
+      "source": "EXP_0014",
+      "target": "LOC_0002",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0001 → LOC_0002",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02018",
       "source": "EDU_0003",
       "target": "LOC_0004",
       "predicate": "crm:P7_took_place_at",
@@ -11298,7 +13029,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02003",
+      "id": "IMPL_02019",
       "source": "EDU_0005",
       "target": "LOC_0008",
       "predicate": "crm:P7_took_place_at",
@@ -11308,7 +13039,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02004",
+      "id": "IMPL_02020",
       "source": "EDU_0005",
       "target": "LOC_0036",
       "predicate": "crm:P7_took_place_at",
@@ -11318,7 +13049,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02005",
+      "id": "IMPL_02021",
       "source": "EDU_0007",
       "target": "LOC_0009",
       "predicate": "crm:P7_took_place_at",
@@ -11328,7 +13059,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02006",
+      "id": "IMPL_02022",
       "source": "EDU_0008",
       "target": "LOC_0004",
       "predicate": "crm:P7_took_place_at",
@@ -11338,7 +13069,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02007",
+      "id": "IMPL_02023",
       "source": "EDU_0009",
       "target": "LOC_0059",
       "predicate": "crm:P7_took_place_at",
@@ -11348,7 +13079,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02008",
+      "id": "IMPL_02024",
       "source": "EDU_0010",
       "target": "LOC_0045",
       "predicate": "crm:P7_took_place_at",
@@ -11358,7 +13089,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02009",
+      "id": "IMPL_02025",
       "source": "EDU_0011",
       "target": "LOC_0044",
       "predicate": "crm:P7_took_place_at",
@@ -11368,7 +13099,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02010",
+      "id": "IMPL_02026",
       "source": "EDU_0011",
       "target": "LOC_0065",
       "predicate": "crm:P7_took_place_at",
@@ -11378,7 +13109,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02011",
+      "id": "IMPL_02027",
       "source": "EDU_0014",
       "target": "LOC_0042",
       "predicate": "crm:P7_took_place_at",
@@ -11388,7 +13119,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02012",
+      "id": "IMPL_02028",
       "source": "EDU_0016",
       "target": "LOC_0047",
       "predicate": "crm:P7_took_place_at",

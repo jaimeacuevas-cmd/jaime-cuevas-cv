@@ -399,7 +399,7 @@ class DataTransformer:
     def _transform_links(self, relations_raw: List[Dict]) -> List[Dict]:
         """Transform Relaciones_Grafo_LOD → link records.
 
-        relations_raw ya viene validado por SQLiteReader/scripts/migrar_xlsx_a_sqlite.py:
+        relations_raw ya viene validado por SQLiteReader/scripts/migrar_csv_a_sqlite.py:
         predicado_cidoc está garantizado por FK contra predicados_permitidos (no puede
         haber desplazamiento de columna ni grafía no canónica, ver AUDITORIA_DATASET_2026-12-21.md
         §1/§3), así que esta función ya no necesita adivinar filas corruptas -- no pueden existir.

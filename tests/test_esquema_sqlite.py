@@ -1,10 +1,11 @@
-"""Pruebas de integridad del esquema 3FN (db/schema.sql).
+"""Pruebas de integridad del esquema 3FN v2 (db/schema.sql).
 
-No repiten la auditoría de datos (AUDITORIA_DATASET_2026-12-21.md): verifican
-que el esquema siga exigiendo lo que ese documento pidió -- claves foráneas
-reales, vocabulario cerrado de predicados, sin IDs duplicados -- para que una
-futura edición del .xlsx o del esquema no reintroduzca en silencio los
-problemas ya corregidos.
+No repiten la auditoría de datos (AUDITORIA_DATASET_2026-12-21.md §9): verifican
+que el esquema siga exigiendo lo que ese documento y MODELO_ENTIDAD_RELACION.md
+pidieron -- claves foráneas reales, vocabulario cerrado de predicados y de tipos
+de actividad, sin IDs duplicados, sin campos '|'-separados sin normalizar --
+para que una futura edición de data/csv/*.csv o del esquema no reintroduzca en
+silencio los problemas ya corregidos.
 """
 
 import sqlite3
@@ -30,18 +31,20 @@ def test_vocabulario_de_predicados_no_vacio(conn):
     assert n > 0
 
 
+def test_vocabulario_de_tipos_de_actividad_no_vacio(conn):
+    """tipos_actividad reemplaza la separación en 7 tablas físicas
+    (MODELO_ENTIDAD_RELACION.md §1); debe seguir viniendo del CSV, no de
+    INSERTs embebidos en schema.sql (ver corrección en este mismo build)."""
+    n = conn.execute("SELECT COUNT(*) FROM tipos_actividad").fetchone()[0]
+    assert n == 7
+
+
 @pytest.mark.parametrize("tabla,id_col", [
     ("personas", "id_agente"),
     ("organizaciones", "id_organizacion"),
     ("lugares", "id_lugar"),
     ("tesauro_conceptos", "id_concepto"),
-    ("formacion_academica", "id_formacion"),
-    ("trayectoria_laboral", "id_cargo"),
-    ("publicaciones", "id_publicacion"),
-    ("exposiciones_curadurias", "id_exposicion"),
-    ("proyectos_y_fondos", "id_proyecto"),
-    ("medios_y_congresos", "id_comunicacion"),
-    ("portafolio_digital", "id_digital"),
+    ("actividades", "id_actividad"),
     ("relaciones_grafo_lod", "id_relacion"),
 ])
 def test_sin_ids_duplicados(conn, tabla, id_col):
@@ -52,14 +55,12 @@ def test_sin_ids_duplicados(conn, tabla, id_col):
 
 
 @pytest.mark.parametrize("tabla,col_libre", [
-    ("publicaciones_autores", "nombre_libre"),
-    ("exposiciones_cocuradores", "valor_libre"),
-    ("exposiciones_artistas", "valor_libre"),
+    ("actividades_agentes", "nombre_libre"),
+    ("eventos_geograficos_conceptos", "concepto_libre"),
 ])
-def test_tablas_de_union_pobladas_y_sin_filas_vacias(conn, tabla, col_libre):
-    """Normalizan los campos '|'-separados (auditoría §4). El CHECK del
-    esquema ya exige id_agente IS NOT NULL OR la columna libre IS NOT NULL;
-    aquí se confirma además que esa columna libre nunca quede vacía."""
+def test_tablas_con_fallback_libre_nunca_vacio(conn, tabla, col_libre):
+    """Patrón 'nunca en silencio': cuando id_agente/id_concepto no resuelve,
+    la columna libre preserva el texto original y nunca queda vacía."""
     total = conn.execute(f"SELECT COUNT(*) FROM {tabla}").fetchone()[0]
     assert total > 0, f"{tabla} no tiene filas"
 
@@ -69,17 +70,42 @@ def test_tablas_de_union_pobladas_y_sin_filas_vacias(conn, tabla, col_libre):
     assert vacias == 0, f"{tabla}.{col_libre} tiene filas vacías"
 
 
-def test_eventos_geograficos_apunta_a_tipos_de_entidad_conocidos(conn):
-    """Reemplaza el bloque geoespacial que estaba copiado en 7 hojas
-    (auditoría §5) por una sola tabla con FK polimórfica."""
-    tipos_validos = {
-        "formacion_academica", "trayectoria_laboral", "publicaciones",
-        "exposiciones_curadurias", "proyectos_y_fondos", "medios_y_congresos",
-        "portafolio_digital",
-    }
-    filas = conn.execute("SELECT DISTINCT tipo_entidad FROM eventos_geograficos").fetchall()
-    encontrados = {f[0] for f in filas}
-    assert encontrados <= tipos_validos, f"tipo_entidad inesperado: {encontrados - tipos_validos}"
+@pytest.mark.parametrize("tabla", [
+    "actividades_formacion", "actividades_publicacion", "actividades_exposicion",
+    "actividades_medio", "actividades_portafolio", "actividades_agentes",
+    "actividades_palabras_clave", "actividades_lugares",
+    "tesauro_conceptos_alt_labels", "personas_identificadores",
+    "eventos_geograficos_escalas", "eventos_geograficos_conceptos",
+])
+def test_tablas_de_extension_o_union_tienen_filas(conn, tabla):
+    """Fase 1FN/2FN de MODELO_ENTIDAD_RELACION.md: cada tabla nueva de
+    extensión o unión debe estar realmente poblada, no solo declarada."""
+    total = conn.execute(f"SELECT COUNT(*) FROM {tabla}").fetchone()[0]
+    assert total > 0, f"{tabla} no tiene filas"
+
+
+def test_actividades_usa_solo_tipos_conocidos(conn):
+    """Reemplaza el antiguo test de tipo_entidad en eventos_geograficos
+    (polimórfico, retirado en v2): ahora el vocabulario cerrado vive en
+    tipos_actividad y actividades.tipo_actividad lo referencia por FK."""
+    filas = conn.execute(
+        "SELECT a.id_actividad, a.tipo_actividad FROM actividades a "
+        "LEFT JOIN tipos_actividad t ON a.tipo_actividad = t.tipo_actividad "
+        "WHERE t.tipo_actividad IS NULL"
+    ).fetchall()
+    assert filas == [], f"tipo_actividad fuera de vocabulario: {filas}"
+
+
+def test_eventos_geograficos_apunta_a_actividades_reales(conn):
+    """v2: la FK polimórfica (tipo_entidad, id_entidad) de v1 se reemplazó
+    por una FK real a actividades(id_actividad) -- ya la garantiza
+    PRAGMA foreign_key_check, pero se deja explícito aquí también."""
+    filas = conn.execute(
+        "SELECT e.id_evento_geo FROM eventos_geograficos e "
+        "LEFT JOIN actividades a ON e.id_actividad = a.id_actividad "
+        "WHERE a.id_actividad IS NULL"
+    ).fetchall()
+    assert filas == [], f"eventos_geograficos con id_actividad inexistente: {filas}"
 
 
 def test_relaciones_grafo_lod_usa_solo_predicados_permitidos(conn):
@@ -91,6 +117,20 @@ def test_relaciones_grafo_lod_usa_solo_predicados_permitidos(conn):
         "WHERE p.predicado IS NULL"
     ).fetchall()
     assert filas == [], f"Predicados fuera de vocabulario: {filas}"
+
+
+def test_relaciones_grafo_lod_no_contiene_las_derivadas_automaticamente(conn):
+    """Auditoría §9 hallazgo E (corregido en §9.1 de 43% a 15%): las
+    relaciones P14i_performed/P14_carried_out_by y P7_took_place_at que
+    coinciden exactamente con una columna estructural de `actividades` ya no
+    se mantienen a mano en esta tabla -- se derivan en scripts/etl/ingestion.py.
+    No deben quedar ~324 filas en la tabla residual, sino el subconjunto
+    reportado en data/reportes/relaciones_derivadas_automaticamente.csv."""
+    total = conn.execute("SELECT COUNT(*) FROM relaciones_grafo_lod").fetchone()[0]
+    assert total < 324, (
+        f"relaciones_grafo_lod tiene {total} filas; se esperaba que las "
+        "relaciones redundantes con columnas estructurales ya estuvieran excluidas"
+    )
 
 
 def test_lugares_no_tiene_columna_wikidata_duplicada(conn):
@@ -106,3 +146,21 @@ def test_relaciones_grafo_lod_no_tiene_columna_ano_duplicada(conn):
     assert "anio_edtf" in columnas
     assert "ano" not in columnas
     assert "año" not in columnas
+
+
+def test_personas_no_tiene_columnas_de_identificadores_repetidas(conn):
+    """Auditoría §9 hallazgo B: linkedin_url/academia_edu_url/
+    google_scholar_url/arteinformado_url/github_url salieron de `personas`
+    hacia personas_identificadores (grupo repetido en columnas, 42/43 filas
+    con 2+ pobladas)."""
+    columnas = {row[1] for row in conn.execute("PRAGMA table_info(personas)")}
+    repetidas = {"linkedin_url", "academia_edu_url", "google_scholar_url",
+                 "arteinformado_url", "github_url"}
+    assert not (columnas & repetidas), f"columnas repetidas aún presentes: {columnas & repetidas}"
+
+
+def test_tesauro_conceptos_no_tiene_terminos_alternativos_en_la_tabla_base(conn):
+    """Auditoría §9 hallazgo A: terminos_alternativos (skos:altLabel, 21/21
+    filas con '|') salió a tesauro_conceptos_alt_labels."""
+    columnas = {row[1] for row in conn.execute("PRAGMA table_info(tesauro_conceptos)")}
+    assert "terminos_alternativos" not in columnas

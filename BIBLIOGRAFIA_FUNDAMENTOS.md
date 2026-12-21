@@ -54,12 +54,45 @@ Esta adopción **no mueve ni copia ningún archivo**: los originales siguen vivi
 
 ### 2.6 Fundamentos de bases de datos relacionales
 
-**Aplicado en `CHANGELOG.md [1.3.0]`**: el dataset maestro (`data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx`, que sigue siendo la interfaz de edición humana) ya no depende solo de convención de nombres para su integridad referencial. `scripts/migrar_xlsx_a_sqlite.py` lo migra, en cada build, a un esquema en Tercera Forma Normal (`db/schema.sql`) con claves foráneas reales (`ON DELETE RESTRICT`), un vocabulario cerrado de predicados y tablas de unión para los campos antes aplanados — ver `AUDITORIA_DATASET_2026-12-21.md` para el diagnóstico y las cifras exactas. Los dos materiales que motivaron esto siguen siendo la base teórica de la implementación:
+**Aplicado en `CHANGELOG.md [1.3.0]`**: el dataset maestro (entonces aún
+`data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx`) dejó de depender solo de
+convención de nombres para su integridad referencial, migrando en cada build
+a un esquema en Tercera Forma Normal (`db/schema.sql`) con claves foráneas
+reales (`ON DELETE RESTRICT`), un vocabulario cerrado de predicados y tablas
+de unión para los campos antes aplanados — ver
+`AUDITORIA_DATASET_2026-12-21.md` para el diagnóstico y las cifras exactas.
 
-- **El modelo relacional** y **el modelo entidad-relación** — formalizados ahora como el diagrama ER implícito en `db/schema.sql` (11 tablas de entidad + 3 de unión + `eventos_geograficos` + `relaciones_grafo_lod` + `predicados_permitidos`).
-- **Normalización de bases de datos** — el checklist de 1FN–3FN se aplicó directamente: 1FN resolvió los campos `|`-separados de coautores/co-curadores/artistas (auditoría §4) y el bloque geoespacial copiado en 7 hojas (auditoría §5); 3FN resolvió las columnas gemelas `ano`/`año` y `wikidata_id`/`wikidata` (auditoría §2 y §6) y el predicado fuera de vocabulario que descartaba en silencio el 29% de `Relaciones_Grafo_LOD` (auditoría §1).
+- **El modelo relacional** y **el modelo entidad-relación** — formalizados
+  ahora como el diagrama ER explícito, con cardinalidades y el cruce
+  completo con clases/propiedades CIDOC-CRM, en
+  [`MODELO_ENTIDAD_RELACION.md`](./MODELO_ENTIDAD_RELACION.md).
+- **Normalización de bases de datos** — el checklist de 1FN–3FN se aplicó en
+  dos pasadas. `CHANGELOG.md [1.3.0]` resolvió los campos `|`-separados de
+  coautores/co-curadores/artistas y el bloque geoespacial copiado en 7 hojas,
+  más las columnas gemelas `ano`/`año` y `wikidata_id`/`wikidata` y el
+  predicado fuera de vocabulario que descartaba en silencio el 29% de
+  `Relaciones_Grafo_LOD` (auditoría §1, §2, §4, §5, §6). `CHANGELOG.md
+  [1.4.0]` completó la 1FN que quedaba pendiente — campos `|`-separados no
+  tocados por la primera pasada (`terminos_alternativos`,
+  `competencias_y_herramientas`, `palabras_clave`, etc.) y el grupo repetido
+  en columnas de `personas` (5 columnas de identificadores externos) — y
+  reestructuró las 7 tablas de "evento biográfico" (todas instancias de
+  `E7_Activity`) en una sola tabla `actividades` con tablas de extensión por
+  tipo. Ver `AUDITORIA_DATASET_2026-12-21.md §9` y `§9.1` (incluye la
+  corrección metodológica de un hallazgo propio: estimar por nombre de
+  predicado qué parte de `relaciones_grafo_lod` era redundante con columnas
+  estructurales dio 43%, y verificar fila por fila dio 15%).
 
-Pendiente, evaluado pero fuera de esta migración por decisión explícita: reemplazar el `.xlsx` por CSVs normalizados por tabla como interfaz de edición (ver discusión de la sesión que cerró esta fase) — queda como propuesta para una instancia dedicada, porque cambia la ergonomía de edición de Jaime, no solo el pipeline.
+**Aplicado en `CHANGELOG.md [1.4.0]`**: el ítem que había quedado pendiente
+aquí mismo —reemplazar el `.xlsx` por CSVs normalizados por tabla como
+interfaz de edición— ya está implementado: `data/csv/*.csv`, un archivo por
+tabla del esquema v2, es ahora la interfaz de edición humana;
+`scripts/migrar_csv_a_sqlite.py` reemplaza a `scripts/migrar_xlsx_a_sqlite.py`
+y el `.xlsx` queda archivado como fuente histórica, fuera del pipeline. El
+costo de ergonomía que motivó dejarlo pendiente —editar una actividad ahora
+puede implicar escribir en `actividades.csv` y en su CSV de extensión— quedó
+documentado explícitamente, sin construir todavía una vista denormalizada de
+conveniencia por tipo (nadie la ha pedido aún).
 
 ## 3. Recomendaciones priorizadas
 

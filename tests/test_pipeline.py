@@ -1,4 +1,4 @@
-"""Pruebas del pipeline ETL completo (Excel -> SQLite -> grafo).
+"""Pruebas del pipeline ETL completo (CSV -> SQLite -> grafo).
 
 Restablecen, de forma automatizada, los criterios de éxito de
 AUDITORIA_DATASET_2026-12-21.md: que ninguna relación explícita se pierda
@@ -68,6 +68,36 @@ def test_pipeline_genera_outputs_no_vacios(grafo_completo):
     assert graph_data["links"], "graph_data.json no tiene links"
     assert geo_data["features"], "cartografia.geojson no tiene features"
     assert "@prefix" in turtle_data, "el TTL generado no tiene prefijos válidos"
+
+
+def test_relaciones_derivadas_no_duplican_las_almacenadas(grafo_completo):
+    """Fase 4 (MODELO_ENTIDAD_RELACION.md §4): P14i_performed/P7_took_place_at
+    se generan desde actividades/actividades_lugares, no se copian a mano en
+    relaciones_grafo_lod.csv. Verifica 0 duplicados de id_relacion entre lo
+    derivado y lo almacenado, y que el conteo de cada tipo derivado coincida
+    exactamente con su fuente estructural."""
+    conn = sqlite3.connect(str(grafo_completo["db_path"]))
+    n_actividades = conn.execute("SELECT COUNT(*) FROM actividades").fetchone()[0]
+    n_sedes = conn.execute(
+        "SELECT COUNT(*) FROM actividades WHERE rol_organizacion = 'sede' AND id_organizacion IS NOT NULL"
+    ).fetchone()[0]
+    n_lugares = conn.execute("SELECT COUNT(*) FROM actividades_lugares").fetchone()[0]
+    conn.close()
+
+    ids_derivados = [r["id_relacion"] for r in grafo_completo["relations_raw"]
+                      if r["id_relacion"].startswith("DERIVADA_")]
+    assert len(ids_derivados) == len(set(ids_derivados)), "hay ids derivados duplicados"
+
+    agente = [i for i in ids_derivados if i.startswith("DERIVADA_AGENTE_")]
+    sede = [i for i in ids_derivados if i.startswith("DERIVADA_SEDE_")]
+    lugar = [i for i in ids_derivados if i.startswith("DERIVADA_LUGAR_")]
+    assert len(agente) == n_actividades, "una relación DERIVADA_AGENTE por cada actividad"
+    assert len(sede) == n_sedes, "una relación DERIVADA_SEDE por cada actividad con rol_organizacion='sede'"
+    assert len(lugar) == n_lugares, "una relación DERIVADA_LUGAR por cada fila de actividades_lugares"
+
+    ids_almacenados = {r["id_relacion"] for r in grafo_completo["relations_raw"]
+                        if not r["id_relacion"].startswith("DERIVADA_")}
+    assert ids_almacenados.isdisjoint(ids_derivados), "ids derivados colisionan con ids almacenados"
 
 
 def test_per_0001_jaime_esta_en_el_grafo_y_conectado(grafo_completo):

@@ -1,0 +1,8 @@
+tipo_actividad,clase_cidoc,descripcion
+formacion_academica,E7_Activity,Formación académica o capacitación
+trayectoria_laboral,E7_Activity,Cargo o rol laboral
+publicacion,E7_Activity,Publicación académica o editorial
+exposicion_curaduria,E7_Activity,Exposición o curaduría
+proyecto_fondo,E7_Activity,"Proyecto, fondo o premio adjudicado"
+medio_congreso,E7_Activity,Aparición en medios o congreso
+portafolio_digital,E7_Activity,Proyecto de portafolio digital

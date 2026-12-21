@@ -1,49 +1,39 @@
--- Esquema 3FN para el dataset maestro de jaime-cuevas-cv.
--- Generado a partir de data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx y de la
--- auditoría AUDITORIA_DATASET_2026-12-21.md. El .xlsx sigue siendo la
--- interfaz de edición humana; esta base se regenera con
--- scripts/migrar_xlsx_a_sqlite.py y no se versiona en Git (ver .gitignore).
+-- Esquema 3FN v2 para el dataset maestro de jaime-cuevas-cv.
+-- v1: migración de data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx (CHANGELOG [1.3.0]).
+-- v2: modelo entidad-relación formal + unificación de las 7 tablas de "evento
+-- biográfico" en `actividades` (E7_Activity de CIDOC-CRM) + normalización de
+-- los campos '|'-separados que v1 no había tocado (CHANGELOG [1.4.0]).
+-- Ver MODELO_ENTIDAD_RELACION.md para el diagrama, las cardinalidades y el
+-- cruce completo con clases/propiedades CIDOC-CRM, y
+-- AUDITORIA_DATASET_2026-12-21.md §9 para las cifras que motivaron cada tabla.
 --
--- Convenciones:
---   * Todo identificador de entidad es TEXT con el prefijo de su universo
---     (PER_, ORG_, LOC_, CON_, EDU_, CAR_, PUB_, EXP_, PRJ_, COM_, DIG_),
---     igual que en el dataset original (ver DATA_DICTIONARY.md).
---   * Toda FK se declara explícitamente con ON DELETE RESTRICT: nunca se
---     permite borrar una entidad referenciada sin antes limpiar quien la
---     referencia (ver AUDITORIA_DATASET_2026-12-21.md, D1 de coleccion_maturana).
---   * El bloque geoespacial que antes se copiaba en 7 hojas vive en una sola
---     tabla (eventos_geograficos) con FK polimórfica (tipo_entidad, id_entidad).
---   * Las columnas gemelas detectadas en la auditoría (ano/año,
---     wikidata/wikidata_id) se colapsan en una sola columna.
+-- La interfaz de edición humana pasa a ser data/csv/*.csv (un archivo por
+-- tabla de este esquema, ver scripts/migrar_csv_a_sqlite.py). Esta base se
+-- regenera en cada build y no se versiona en Git (ver .gitignore).
 
 PRAGMA foreign_keys = ON;
 
 -- =====================================================================
--- Vocabulario controlado de predicados RDF (bloquea estructuralmente el
--- bug de las 93 filas con predicado_cidoc corrupto: ver auditoría §1)
+-- Vocabularios controlados (E55_Type)
 -- =====================================================================
 CREATE TABLE predicados_permitidos (
-    predicado   TEXT PRIMARY KEY,   -- ej. 'crm:P14i_performed'
-    namespace   TEXT NOT NULL,      -- 'crm' | 'schema' | 'skos' | 'dcat' | 'rdfs'
+    predicado   TEXT PRIMARY KEY,
+    namespace   TEXT NOT NULL,
     descripcion TEXT
 );
 
-INSERT INTO predicados_permitidos (predicado, namespace, descripcion) VALUES
-    ('crm:P14i_performed',                         'crm',   'Agente que desempeñó una actividad'),
-    ('crm:P108_has_produced',                       'crm',   'Actividad que produjo un objeto/obra'),
-    ('crm:P7_took_place_at',                        'crm',   'Evento que tuvo lugar en un sitio'),
-    ('crm:P129i_is_subject_of',                     'crm',   'Entidad que es tema de un documento (forma canónica; unifica P129_is_subject_of/P129_subject_of)'),
-    ('crm:P9_consists_of',                          'crm',   'Evento compuesto por sub-eventos'),
-    ('crm:P14_carried_out_by',                      'crm',   'Actividad llevada a cabo por un agente'),
-    ('crm:P67_refers_to',                           'crm',   'Documento que se refiere a una entidad'),
-    ('crm:P11_had_participant',                     'crm',   'Evento con participación de un agente'),
-    ('crm:P61_occurred_at',                         'crm',   'Evento que ocurrió en un lugar'),
-    ('crm:P355_is_area_of',                         'crm',   'Relación de área/ámbito'),
-    ('crm:P74_has_current_or_former_residence',     'crm',   'Agente con residencia en un lugar'),
-    ('crm:P87_is_identified_by',                    'crm',   'Entidad identificada por un apelativo/código'),
-    ('schema:funder',                               'schema','Entidad financiadora'),
-    ('dcat:produces',                               'dcat',  'Actividad/proyecto que produce un recurso catalogado'),
-    ('rdfs:seeAlso',                                'rdfs',  'Referencia genérica a otra entidad relacionada');
+-- Los valores de este vocabulario viven en data/csv/predicados_permitidos.csv
+-- (editable igual que cualquier otra tabla, no se insertan aquí a fuego:
+-- scripts/migrar_csv_a_sqlite.py los carga desde el CSV).
+
+-- Vocabulario cerrado de tipos de actividad (reemplaza la separación en 7
+-- tablas físicas: ver MODELO_ENTIDAD_RELACION.md §1). Sus valores viven en
+-- data/csv/tipos_actividad.csv, por la misma razón que predicados_permitidos.
+CREATE TABLE tipos_actividad (
+    tipo_actividad TEXT PRIMARY KEY,
+    clase_cidoc    TEXT NOT NULL DEFAULT 'E7_Activity',
+    descripcion    TEXT
+);
 
 -- =====================================================================
 -- Entidades núcleo
@@ -53,21 +43,30 @@ CREATE TABLE personas (
     nombre_completo      TEXT NOT NULL,
     nombre_corto         TEXT,
     rol_principal        TEXT,
-    -- Categoría descriptiva libre ("Artista Histórico", "Persona (Colaborador)", ...),
-    -- no un enum cerrado: el xlsx real usa ~9 variantes distintas, no un binario
-    -- Persona/Organización (comprobado contra Agentes_y_Artistas antes de migrar).
-    tipo_agente          TEXT NOT NULL,
+    -- Vocabulario cerrado verificado contra los 9 valores reales del dataset
+    -- (no es un binario Persona/Organización; ver auditoría [1.3.0]).
+    tipo_agente          TEXT NOT NULL CHECK (tipo_agente IN (
+                             'Persona', 'Persona (Colaborador)', 'Persona (Investigador)',
+                             'Persona (Artista Contemporáneo)', 'Persona (Artista Contemporánea)',
+                             'Artista Histórico', 'Artista Histórica',
+                             'Artista Contemporáneo', 'Artista Contemporánea'
+                         )),
     nacionalidad         TEXT,
     periodo_actividad    TEXT,
     orcid                TEXT,
     url_perfil_o_bio     TEXT,
     wikidata_id          TEXT,
-    linkedin_url         TEXT,
-    academia_edu_url     TEXT,
-    google_scholar_url   TEXT,
-    arteinformado_url    TEXT,
-    github_url           TEXT,
     perfil_profesional   TEXT
+);
+
+-- Normaliza linkedin_url/academia_edu_url/google_scholar_url/arteinformado_url/
+-- github_url (antes 5 columnas en `personas`; 42/43 personas tenían 2+ pobladas:
+-- mismo defecto de 1FN que un campo '|', solo que expandido en columnas).
+CREATE TABLE personas_identificadores (
+    id_agente TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    tipo      TEXT NOT NULL CHECK (tipo IN ('linkedin', 'academia_edu', 'google_scholar', 'arteinformado', 'github')),
+    valor     TEXT NOT NULL,
+    PRIMARY KEY (id_agente, tipo)
 );
 
 CREATE TABLE organizaciones (
@@ -75,6 +74,10 @@ CREATE TABLE organizaciones (
     sigla           TEXT,
     nombre_oficial  TEXT NOT NULL,
     tipo_institucion TEXT,
+    -- ciudad/pais se mantienen como atributo descriptivo propio de la
+    -- organización, NO como FK a `lugares`: 9/44 organizaciones no tienen
+    -- fila propia en `lugares`, forzar la FK perdería ese dato sin beneficio
+    -- real medible (decisión explícita, ver MODELO_ENTIDAD_RELACION.md §5).
     ciudad          TEXT,
     pais            TEXT,
     url_oficial     TEXT,
@@ -91,7 +94,7 @@ CREATE TABLE lugares (
     latitud         REAL,
     longitud        REAL,
     geonames_id     TEXT,
-    wikidata_id     TEXT,               -- colapsa wikidata_id + wikidata (auditoría §6)
+    wikidata_id     TEXT,
     parent_org_id   TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
     is_user_primary INTEGER DEFAULT 0,
     precision_type  TEXT,
@@ -104,170 +107,174 @@ CREATE TABLE lugares (
 CREATE TABLE tesauro_conceptos (
     id_concepto         TEXT PRIMARY KEY,
     termino_preferente   TEXT NOT NULL,   -- skos:prefLabel
-    terminos_alternativos TEXT,           -- skos:altLabel (texto libre hasta normalizar en tabla aparte)
     definicion_alcance   TEXT,            -- skos:scopeNote / skos:definition
     uri_aat_getty        TEXT,            -- skos:exactMatch / skos:closeMatch
     esquema_clasificacion TEXT
 );
 
+-- Normaliza terminos_alternativos (antes TEXT '|'-separado, 21/21 filas;
+-- ahora skos:altLabel real, multivaluado de verdad).
+CREATE TABLE tesauro_conceptos_alt_labels (
+    id_concepto         TEXT NOT NULL REFERENCES tesauro_conceptos(id_concepto) ON DELETE RESTRICT,
+    termino_alternativo TEXT NOT NULL,
+    PRIMARY KEY (id_concepto, termino_alternativo)
+);
+
 -- =====================================================================
--- Bloque geoespacial unificado (antes copiado en 7 hojas; auditoría §5)
+-- Actividades (E7_Activity unificada) — reemplaza formacion_academica,
+-- trayectoria_laboral, publicaciones, exposiciones_curadurias,
+-- proyectos_y_fondos, medios_y_congresos y portafolio_digital.
+--
+-- id_actividad conserva el prefijo histórico de cada entidad original
+-- (EDU_/CAR_/PUB_/EXP_/PRJ_/COM_/DIG_) como valor de texto: no se renumera
+-- nada, así ningún id_origen/id_destino de relaciones_grafo_lod necesita
+-- remapeo. tipo_actividad es el discriminador real, el prefijo es solo
+-- legible por convención histórica.
+-- =====================================================================
+CREATE TABLE actividades (
+    id_actividad       TEXT PRIMARY KEY,
+    tipo_actividad     TEXT NOT NULL REFERENCES tipos_actividad(tipo_actividad) ON DELETE RESTRICT,
+    id_agente          TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,   -- P14_carried_out_by
+    titulo             TEXT NOT NULL,                                                      -- P102_has_title
+    rol_desempenado    TEXT,                                                               -- P14.1_in_the_role_of
+    id_organizacion    TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
+    -- Rol de la organización asociada: antes eran 5 columnas distintas
+    -- (id_organizacion_editorial/_sede/_financiera/_medio/_asociada) más
+    -- id_organizacion simple en formacion_academica/trayectoria_laboral.
+    rol_organizacion   TEXT CHECK (rol_organizacion IN (
+                             'formadora', 'empleadora', 'editorial', 'sede', 'financiera', 'medio', 'asociada'
+                         )),
+    institucion_libre  TEXT,    -- texto libre cuando no hay id_organizacion que resuelva (nunca se descarta)
+    periodo_inicio     TEXT,    -- EDTF
+    periodo_fin        TEXT,    -- EDTF
+    descripcion        TEXT,
+    url_principal      TEXT,
+    CHECK (id_organizacion IS NULL OR rol_organizacion IS NOT NULL)
+);
+CREATE INDEX idx_actividades_agente ON actividades(id_agente);
+CREATE INDEX idx_actividades_organizacion ON actividades(id_organizacion);
+CREATE INDEX idx_actividades_tipo ON actividades(tipo_actividad);
+
+-- Tablas de extensión (patrón "herencia de tablas"): solo columnas que no
+-- generalizan a todas las actividades. trayectoria_laboral y
+-- proyectos_y_fondos no necesitan extensión (todas sus columnas generalizan).
+CREATE TABLE actividades_formacion (
+    id_actividad   TEXT PRIMARY KEY REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    nivel_formativo TEXT,
+    distincion      TEXT
+);
+
+CREATE TABLE actividades_publicacion (
+    id_actividad       TEXT PRIMARY KEY REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    tipo_publicacion    TEXT,
+    isbn_identificador  TEXT,
+    indexacion          TEXT,
+    drive_pdf_url       TEXT
+);
+
+CREATE TABLE actividades_exposicion (
+    id_actividad      TEXT PRIMARY KEY REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    drive_dossier_url TEXT
+);
+
+CREATE TABLE actividades_medio (
+    id_actividad TEXT PRIMARY KEY REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    formato      TEXT
+);
+
+CREATE TABLE actividades_portafolio (
+    id_actividad           TEXT PRIMARY KEY REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    repo_o_sparql_url      TEXT,
+    texto_alternativo_wcag TEXT
+);
+
+-- Generaliza publicaciones_autores + exposiciones_cocuradores +
+-- exposiciones_artistas con un discriminador de rol. nombre_libre: el texto
+-- original cuando no hay un id_agente que lo resuelva (persona externa sin
+-- ficha, o anotación tipo "Varios autores"/"[N/A]") — nunca se descarta.
+CREATE TABLE actividades_agentes (
+    id_actividad TEXT NOT NULL REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    rol          TEXT NOT NULL CHECK (rol IN ('autor', 'cocurador', 'artista')),
+    -- orden es independiente por rol: la misma exposición puede tener un
+    -- 'orden 1' de cocurador y un 'orden 1' de artista a la vez (dos listas
+    -- distintas antes de unificarlas en esta tabla).
+    orden        INTEGER NOT NULL,
+    id_agente    TEXT REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    nombre_libre TEXT NOT NULL,
+    PRIMARY KEY (id_actividad, rol, orden)
+);
+
+-- Generaliza palabras_clave, palabras_clave_curatoria, tipo_proyecto
+-- (portafolio) -- categoría 'tematica' --, competencias_y_herramientas
+-- -- categoría 'competencia' -- y logros_destacados -- categoría 'logro' --
+-- de trayectoria_laboral: todos eran campos '|'-separados. `categoria` se
+-- conserva (en vez de fundir todo en una sola bolsa sin distinción) para no
+-- perder de qué campo original viene cada palabra.
+CREATE TABLE actividades_palabras_clave (
+    id_actividad TEXT NOT NULL REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    categoria    TEXT NOT NULL CHECK (categoria IN ('tematica', 'competencia', 'logro')),
+    palabra      TEXT NOT NULL,
+    PRIMARY KEY (id_actividad, categoria, palabra)
+);
+
+-- Generaliza id_lugar_origen/id_lugar_destino (antes solo en
+-- exposiciones_curadurias) a cualquier tipo de actividad.
+CREATE TABLE actividades_lugares (
+    id_actividad TEXT NOT NULL REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    rol_lugar    TEXT NOT NULL CHECK (rol_lugar IN ('origen', 'destino', 'sede')),
+    id_lugar     TEXT NOT NULL REFERENCES lugares(id_lugar) ON DELETE RESTRICT,
+    PRIMARY KEY (id_actividad, rol_lugar)
+);
+
+-- =====================================================================
+-- Bloque geoespacial (cartografía) — ahora con FK real a `actividades` en
+-- vez de la FK polimórfica (tipo_entidad, id_entidad) validada solo en
+-- Python: al existir una sola tabla de actividades, el discriminador ya no
+-- hace falta.
 -- =====================================================================
 CREATE TABLE eventos_geograficos (
-    id_evento_geo      INTEGER PRIMARY KEY AUTOINCREMENT,
-    tipo_entidad        TEXT NOT NULL,   -- 'formacion_academica' | 'trayectoria_laboral' | 'publicaciones' | ...
-    id_entidad          TEXT NOT NULL,   -- FK polimórfica (no declarable en SQL puro; validada en Python, ver tests/test_esquema_sqlite.py)
-    nodo_origen         TEXT,
-    coordenadas_origen  TEXT,
-    nodo_destino        TEXT,
-    coordenadas_destino TEXT,
-    tipo_geometria      TEXT,
-    escala_territorial  TEXT,
-    concepto_espacial   TEXT
+    id_evento_geo       INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_actividad         TEXT NOT NULL REFERENCES actividades(id_actividad) ON DELETE RESTRICT,
+    nodo_origen          TEXT,
+    coordenadas_origen   TEXT,
+    nodo_destino         TEXT,
+    coordenadas_destino  TEXT,
+    tipo_geometria       TEXT CHECK (tipo_geometria IN ('Point', 'LineString'))
 );
-CREATE INDEX idx_eventos_geograficos_entidad ON eventos_geograficos(tipo_entidad, id_entidad);
+CREATE INDEX idx_eventos_geograficos_actividad ON eventos_geograficos(id_actividad);
 
--- =====================================================================
--- Trayectoria biográfico-profesional
--- =====================================================================
-CREATE TABLE formacion_academica (
-    id_formacion               TEXT PRIMARY KEY,
-    id_agente                  TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    nivel_formativo             TEXT,
-    nombre_programa             TEXT NOT NULL,
-    institucion                 TEXT,
-    id_organizacion             TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    ano_inicio                  TEXT,
-    ano_fin                     TEXT,
-    distincion                  TEXT,
-    url_institucional_programa  TEXT
+-- Generaliza escala_territorial (16% de las filas con '|').
+CREATE TABLE eventos_geograficos_escalas (
+    id_evento_geo INTEGER NOT NULL REFERENCES eventos_geograficos(id_evento_geo) ON DELETE RESTRICT,
+    escala        TEXT NOT NULL,
+    PRIMARY KEY (id_evento_geo, escala)
 );
 
-CREATE TABLE trayectoria_laboral (
-    id_cargo                 TEXT PRIMARY KEY,
-    id_agente                TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    cargo_o_rol               TEXT NOT NULL,
-    institucion                TEXT,
-    id_organizacion            TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    periodo_inicio             TEXT,
-    periodo_fin                TEXT,
-    competencias_y_herramientas TEXT,
-    logros_destacados          TEXT,
-    url_institucion            TEXT
-);
-
-CREATE TABLE publicaciones (
-    id_publicacion          TEXT PRIMARY KEY,
-    id_agente                TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    tipo_publicacion         TEXT,
-    titulo_publicacion       TEXT NOT NULL,
-    editorial_institucion     TEXT,
-    id_organizacion_editorial TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    ano                       TEXT,
-    isbn_identificador        TEXT,
-    indexacion                 TEXT,
-    url_publicacion_o_catalogo TEXT,
-    abstract_resumen           TEXT,
-    palabras_clave             TEXT,
-    drive_pdf_url              TEXT
-);
-
--- Normaliza coautores_editores (antes '|'-separado; auditoría §4).
--- nombre_libre: el texto original cuando no hay un id_agente que lo resuelva
--- (persona externa sin ficha en `personas`, o anotación como "Varios autores").
--- Nunca se descarta un coautor por no tener match: queda registrado en
--- nombre_libre y data/reportes/coautores_sin_resolver.csv documenta el caso.
-CREATE TABLE publicaciones_autores (
-    id_publicacion TEXT NOT NULL REFERENCES publicaciones(id_publicacion) ON DELETE RESTRICT,
-    orden          INTEGER NOT NULL,
-    id_agente      TEXT REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    nombre_libre   TEXT NOT NULL,
-    PRIMARY KEY (id_publicacion, orden),
-    CHECK (id_agente IS NOT NULL OR nombre_libre IS NOT NULL)
-);
-
-CREATE TABLE exposiciones_curadurias (
-    id_exposicion             TEXT PRIMARY KEY,
-    id_agente                 TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    rol_desempenado            TEXT,
-    titulo_exposicion          TEXT NOT NULL,
-    institucion_lugar          TEXT,
-    id_organizacion_sede       TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    ano                        TEXT,
-    fecha_inicio               TEXT,
-    fecha_fin                  TEXT,
-    url_cartelera_o_registro   TEXT,
-    drive_dossier_url          TEXT,
-    id_lugar_origen            TEXT REFERENCES lugares(id_lugar) ON DELETE RESTRICT,
-    id_lugar_destino           TEXT REFERENCES lugares(id_lugar) ON DELETE RESTRICT,
-    texto_curatorial_resumen   TEXT,
-    palabras_clave_curatoria   TEXT
-);
-
--- Normaliza id_co_curadores / id_artistas_involucrados (auditoría §4).
--- Igual que publicaciones_autores: no todo token es un PER_ real (hay
--- anotaciones como "[N/A]", "53 Artistas emergentes UCH", "Colección MUSAC");
--- esos quedan en valor_libre en vez de perderse o inventarse un id_agente.
-CREATE TABLE exposiciones_cocuradores (
-    id_exposicion TEXT NOT NULL REFERENCES exposiciones_curadurias(id_exposicion) ON DELETE RESTRICT,
-    orden         INTEGER NOT NULL,
-    id_agente     TEXT REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    valor_libre   TEXT NOT NULL,
-    PRIMARY KEY (id_exposicion, orden)
-);
-
-CREATE TABLE exposiciones_artistas (
-    id_exposicion TEXT NOT NULL REFERENCES exposiciones_curadurias(id_exposicion) ON DELETE RESTRICT,
-    orden         INTEGER NOT NULL,
-    id_agente     TEXT REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    valor_libre   TEXT NOT NULL,
-    PRIMARY KEY (id_exposicion, orden)
-);
-
-CREATE TABLE proyectos_y_fondos (
-    id_proyecto                       TEXT PRIMARY KEY,
-    id_agente                          TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    rol_desempenado                    TEXT,
-    nombre_proyecto_o_premio           TEXT NOT NULL,
-    institucion_agencia_financiamiento TEXT,
-    id_organizacion_financiera         TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    ano_adjudicacion                   TEXT,
-    url_proyecto_o_resolucion          TEXT
-);
-
-CREATE TABLE medios_y_congresos (
-    id_comunicacion       TEXT PRIMARY KEY,
-    id_agente              TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    formato                 TEXT,
-    tema_titulo             TEXT NOT NULL,
-    evento_o_medio          TEXT,
-    id_organizacion_medio   TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    ano                     TEXT,
-    url_medio_o_registro    TEXT
-);
-
-CREATE TABLE portafolio_digital (
-    id_digital               TEXT PRIMARY KEY,
-    id_agente                 TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
-    tipo_proyecto              TEXT,
-    nombre_proyecto            TEXT NOT NULL,
-    institucion_o_url          TEXT,
-    id_organizacion_asociada   TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
-    url_plataforma_web         TEXT,
-    repo_o_sparql_url          TEXT,
-    impacto_o_descripcion      TEXT,
-    texto_alternativo_wcag     TEXT
+-- Generaliza concepto_espacial (75% de las filas con '|'), intentando
+-- resolver contra tesauro_conceptos (SKOS real); cuando no resuelve,
+-- concepto_libre preserva el texto original (mismo patrón nombre_libre).
+CREATE TABLE eventos_geograficos_conceptos (
+    id_evento_geo_concepto INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_evento_geo           INTEGER NOT NULL REFERENCES eventos_geograficos(id_evento_geo) ON DELETE RESTRICT,
+    id_concepto             TEXT REFERENCES tesauro_conceptos(id_concepto) ON DELETE RESTRICT,
+    concepto_libre          TEXT NOT NULL
 );
 
 -- =====================================================================
--- Grafo de relaciones LOD (auditoría §1, §2, §3)
+-- Grafo de relaciones LOD — tras la v2, el 15% de las relaciones (47/324:
+-- las que coinciden exactamente, fila por fila, con actividades.id_agente o
+-- con una actividades_lugares de rol 'sede') se deriva automáticamente al
+-- construir el grafo (ver scripts/etl/ingestion.py); esta tabla ya solo
+-- contiene el 85% no derivable. La primera estimación (43%, por nombre de
+-- predicado) resultó incorrecta al verificar fila por fila -- ver
+-- MODELO_ENTIDAD_RELACION.md §4 y AUDITORIA_DATASET_2026-12-21.md §9.1.
 -- =====================================================================
 CREATE TABLE relaciones_grafo_lod (
     id_relacion         TEXT PRIMARY KEY,
-    id_origen           TEXT NOT NULL,   -- FK polimórfica: puede apuntar a cualquier universo de ID
+    id_origen           TEXT NOT NULL,   -- FK polimórfica: PER_/ORG_/LOC_/CON_/ACT_
     predicado_cidoc     TEXT NOT NULL REFERENCES predicados_permitidos(predicado) ON DELETE RESTRICT,
     id_destino          TEXT NOT NULL,   -- FK polimórfica
-    anio_edtf           TEXT,            -- unifica ano/año (auditoría §2); formato EDTF (ver BIBLIOGRAFIA_FUNDAMENTOS.md §2.2)
+    anio_edtf           TEXT,
     descripcion_semantica TEXT
 );
 CREATE INDEX idx_relaciones_origen  ON relaciones_grafo_lod(id_origen);

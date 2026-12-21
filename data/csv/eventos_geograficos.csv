@@ -1,0 +1,138 @@
+id_evento_geo,id_actividad,nodo_origen,coordenadas_origen,nodo_destino,coordenadas_destino,tipo_geometria
+1,EDU_0001,"Barcelona, España","41.3851,2.1734",,,Point
+2,EDU_0002,"Madrid, España","40.4168,-3.7038",,,Point
+3,EDU_0003,"Santiago, Chile","-33.4975,-70.5516",,,Point
+4,EDU_0004,"Santiago, Chile","-33.4414,-70.6820",,,Point
+5,EDU_0005,"Santiago, Chile","-33.4445,-70.6615",,,Point
+6,EDU_0006,"Santiago, Chile","-33.4440,-70.6500",,,Point
+7,EDU_0007,"Santiago, Chile","-33.4468,-70.6789",,,Point
+8,EDU_0008,"Santiago, Chile","-33.4975,-70.5516",,,Point
+9,EDU_0009,"Madrid, España","40.40663337469876,-3.703136525126451",,,Point
+10,EDU_0010,Ciudad de México / Virtual,"19.4326,-99.1332",,,Point
+11,EDU_0011,"Santiago, Chile","-33.4500,-70.6500",,,Point
+12,EDU_0012,"Santiago, Chile","-33.4440,-70.6500",,,Point
+13,EDU_0013,"Santiago, Chile","-33.4440,-70.6500",,,Point
+14,EDU_0014,"Santiago, Chile","-33.4411,-70.6406",,,Point
+15,EDU_0015,"Santiago, Chile / Virtual","-33.4352,-70.6439",,,Point
+16,EDU_0016,"Santiago, Chile","-33.4440,-70.6500",,,Point
+17,CAR_0001,"Santiago, Chile","-33.4352,-70.6439",,,Point
+18,CAR_0002,"Santiago, Chile","-33.4428,-70.6538",,,Point
+19,CAR_0003,"Santiago, Chile","-33.4372,-70.6506",,,Point
+20,CAR_0004,"Santiago, Chile","-33.4975,-70.5516",,,Point
+21,CAR_0005,"Santiago, Chile","-33.4450,-70.6650",,,Point
+22,CAR_0006,"Santiago, Chile","-33.4414,-70.6820",,,Point
+23,CAR_0007,LOC_0046,"-33.4390,-70.6530",,,Point
+24,CAR_0008,"Santiago, Chile","-33.4503,-70.6667",,,Point
+25,CAR_0009,"Santiago, Chile","-33.4392,-70.6394",,,Point
+26,CAR_0010,"Santiago, Chile","-33.4216,-70.6475",,,Point
+27,CAR_0011,"Santiago, Chile","-33.4975,-70.5516",,,Point
+28,CAR_0012,"Santiago, Chile","-33.4352,-70.6439",,,Point
+29,CAR_0013,"Santiago, Chile","-33.4352,-70.6439",,,Point
+30,CAR_0014,"Santiago, Chile","-33.4352,-70.6439",,,Point
+31,CAR_0015,"Santiago, Chile","-33.4352,-70.6439",,,Point
+32,CAR_0016,"Santiago, Chile","-33.4352,-70.6439",,,Point
+33,CAR_0017,"Santiago, Chile","-33.4352,-70.6439",,,Point
+34,PUB_0001,"Santiago, Chile","-33.4352,-70.6439",,,Point
+35,PUB_0002,"Santiago, Chile","-33.4975,-70.5516",,,Point
+36,PUB_0003,Washington D.C.,"38.9072,-77.0369","Santiago, Chile","-33.4414,-70.6820",Point
+37,PUB_0004,Colección SNBA,"-33.4352,-70.6439",MNBA,"-33.4352,-70.6439",Point
+38,PUB_0005,Ciudad de México,"19.4326,-99.1332","Santiago, Chile","-33.4352,-70.6439",LineString
+39,PUB_0006,"Santiago, Chile","-33.4150,-70.6000",,,Point
+40,PUB_0007,"Santiago, Chile","-33.4414,-70.6820",,,Point
+41,PUB_0008,"Santiago, Chile","-33.4352,-70.6439","São Paulo, Brasil","-23.5505,-46.6333",LineString
+42,PUB_0009,"Santiago, Chile","-33.4450,-70.6500",,,Point
+43,PUB_0010,"Santiago, Chile","-33.4352,-70.6439",,,Point
+44,PUB_0011,Europa,"48.8566,2.3522","Santiago, Chile","-33.4352,-70.6439",Point
+45,PUB_0012,Esfera Privada,"-33.4352,-70.6439",MNBA,"-33.4352,-70.6439",Point
+46,PUB_0013,"Santiago, Chile","-33.4411,-70.6406",,,Point
+47,PUB_0014,"Santiago, Chile","-33.4975,-70.5516",,,Point
+48,PUB_0015,"Santiago, Chile","-33.4352,-70.6439",,,Point
+49,PUB_0016,"Santiago, Chile","-33.4352,-70.6439","São Paulo, Brasil","-23.5505,-46.6333",LineString
+50,PUB_0017,"Santiago, Chile","-33.4450,-70.6650",,,Point
+51,PUB_0018,"Santiago, Chile","-33.4352,-70.6439",,,Point
+52,EXP_0001,"Santiago, Chile","-33.4352,-70.6439",,,Point
+53,EXP_0001_M01,Catedral de Concepción,"-36.8261,-73.0503",MNBA,"-33.4352,-70.6439",LineString
+54,EXP_0001_M02,Victoria (Araucanía),"-38.2305,-72.3323",MNBA,"-33.4352,-70.6439",LineString
+55,EXP_0001_M03,Palacio Cousiño,"-33.4522,-70.6569",MNBA,"-33.4352,-70.6439",LineString
+56,EXP_0001_M04,Maipú,"-33.5100,-70.7575",MNBA,"-33.4352,-70.6439",LineString
+57,EXP_0001_M05,Vitacura,"-33.3800,-70.6000",MNBA,"-33.4352,-70.6439",LineString
+58,EXP_0001_M06,Calera de Tango,"-33.6333,-70.7833",MNBA,"-33.4352,-70.6439",LineString
+59,EXP_0001_M07,Recoleta,"-33.4000,-70.6333",MNBA,"-33.4352,-70.6439",LineString
+60,EXP_0001_M08,Huechuraba,"-33.3667,-70.6500",MNBA,"-33.4352,-70.6439",LineString
+61,EXP_0001_M09,Providencia,"-33.4333,-70.6167",MNBA,"-33.4352,-70.6439",LineString
+62,EXP_0001_M10,Las Condes,"-33.4167,-70.5833",MNBA,"-33.4352,-70.6439",LineString
+63,EXP_0001_M11,Padre Hurtado,"-33.5667,-70.8167",MNBA,"-33.4352,-70.6439",LineString
+64,EXP_0001_M12,Graneros (O'Higgins),"-34.0667,-70.7333",MNBA,"-33.4352,-70.6439",LineString
+65,EXP_0001_M13,Nancagua (O'Higgins),"-34.6667,-71.2000",MNBA,"-33.4352,-70.6439",LineString
+66,EXP_0002,Livingston (Guatemala),"15.8286,-88.7514",Ciudad de Guatemala,"14.6407,-90.5132",LineString
+67,EXP_0003,"Santiago, Chile","-33.4352,-70.6439",,,Point
+68,EXP_0004,Ciudad de México,"19.4326,-99.1332","Santiago, Chile","-33.4352,-70.6439",LineString
+69,EXP_0005,"Santiago, Chile","-33.4150,-70.6000",,,Point
+70,EXP_0006,MMDH,"-33.4398,-70.6823",Plaza de la Constitución,"-33.4428,-70.6538",LineString
+71,EXP_0007,MAC Quinta Normal,"-33.4414,-70.6820",MMDH,"-33.4398,-70.6823",LineString
+72,EXP_0008,Facultad de Artes UCH,"-33.4414,-70.6820",MAC Quinta Normal,"-33.4414,-70.6820",Point
+73,EXP_0009,"Santiago, Chile","-33.4414,-70.6820",,,Point
+74,EXP_0010,Santiago,"-33.4352,-70.6439",Linares,"-35.8454,-71.5976",LineString
+75,EXP_0010_1,Linares,"-35.8454,-71.5976",Concepción,"-36.8282,-73.0396",LineString
+76,EXP_0011_01,Santiago,"-33.4352,-70.6439",CECAL UdeC (Chillán),"-36.6066,-72.1034",LineString
+77,EXP_0011_02,Chillán,"-36.6066,-72.1034",Concepción,"-36.8282,-73.0396",LineString
+78,EXP_0011_03,Concepción,"-36.8282,-73.0396",Linares,"-35.8454,-71.5976",LineString
+79,EXP_0012,"Santiago, Chile","-33.4445,-70.6820",,,Point
+80,EXP_0013,Galería Isabel Croxatto (Vitacura),"-33.3980,-70.5880",,,Point
+81,PRJ_0001,"Santiago, Chile","-33.4372,-70.6506",,,Point
+82,PRJ_0002,Italia,"-33.4352,-70.6439",Chile,"41.8719,12.5673",LineString
+83,PRJ_0003,"Buenos Aires, Argentina","-34.6037,-58.3816",,,Point
+84,PRJ_0004,"Santiago, Chile","-33.4975,-70.5516",,,Point
+85,PRJ_0005,"Santiago, Chile","-33.4352,-70.6439",,,Point
+86,PRJ_0006,"Santiago, Chile","-33.4352,-70.6439",,,Point
+87,PRJ_0007,Cambridge (MA),"-33.4975,-70.5516",Santiago,"42.3770,-71.1167",LineString
+88,PRJ_0008,"Santiago / Valparaíso, Chile","-33.4352,-70.6439",,,Point
+89,PRJ_0008_N01,"San Juan, Argentina","-31.5375,-68.5364",,,Point
+90,PRJ_0008_N02,"Buenos Aires, Argentina","-34.5796,-58.5286",,,Point
+91,PRJ_0008_N03,"Lima, Perú","-12.0601,-77.0369",,,Point
+92,PRJ_0008_N04,"São Paulo, Brasil","-23.5340,-46.6322",,,Point
+93,PRJ_0009,"Santiago, Chile","-33.4398,-70.6823",,,Point
+94,PRJ_0010,"Santiago, Chile","-33.4414,-70.6820",,,Point
+95,PRJ_0011,"Barcelona, España","41.3851,2.1734",,,Point
+96,PRJ_0012,"Santiago, Chile","-33.4414,-70.6820",,,Point
+97,PRJ_0013,"Madrid, España","40.4168,-3.7038",,,Point
+98,PRJ_0014,"Santiago, Chile","-33.4440,-70.6500",,,Point
+99,PRJ_0015,"Santiago, Chile","-33.4414,-70.6820",,,Point
+100,PRJ_0016,"Santiago, Chile","-33.4450,-70.6650",,,Point
+101,COM_0001,"Santiago, Chile","-33.4440,-70.6350",,,Point
+102,COM_0002,"Santiago, Chile","-33.4372,-70.6506",,,Point
+103,COM_0003,"Pinacoteca do Estado de São Paulo, Praça da Luz 2, São Paulo","-33.4975,-70.5516",,,Point
+104,COM_0004,"UAI Errázuriz, Pdte Errázuriz 3485, Las Condes","-33.4975,-70.5516",,,Point
+105,COM_0005,"Santiago, Chile","-33.4352,-70.6439",,,Point
+106,COM_0006,"Mar del Plata, Argentina","-38.0055,-57.5426",,,Point
+107,COM_0007,"São Paulo, Brasil","-23.5505,-46.6333",,,Point
+108,COM_0008,"UAC Providencia, Av. Pedro de Valdivia 425, Providencia","-33.4319,-70.6128",,,Point
+109,COM_0009,"UAI Peñalolén, Av. Diag. Las Torres 2640, Peñalolén","-33.4975,-70.5516",,,Point
+110,COM_0010,"PUC Campus Oriente, Jaime Guzmán Errázuriz 3300, Providencia","-33.4411,-70.6406",,,Point
+111,COM_0011,"UBA Facultad de Humanidades, Puán 480, Buenos Aires","-34.6037,-58.3816",,,Point
+112,COM_0012,"Artistas del Acero, Bernardo O'Higgins 1255, Concepción","-36.8282,-73.0498",,,Point
+113,COM_0013,"IDEA USACH, Román Díaz 89, Providencia","-33.4468,-70.6789",,,Point
+114,COM_0014,"Museo Vicuña Mackenna, Av. Vicuña Mackenna 94, Providencia","-33.4385,-70.6329",,,Point
+115,COM_0015,"Santiago, Chile","-33.4352,-70.6439",,,Point
+116,COM_0016,"Santiago, Chile","-33.4352,-70.6439",,,Point
+117,COM_0017,"Concepción, Región del Biobío","-36.8261,-73.0503",,,Point
+118,COM_0018,"Archivo Central Andrés Bello, Arturo Prat 23, Santiago","-33.4440,-70.6500",,,Point
+119,COM_0019,"Tabacalera, Calle de Embajadores 51, Madrid","40.4168,-3.7038",,,Point
+120,COM_0020,"Santiago, Chile (Virtual)","-33.4352,-70.6439",,,Point
+121,COM_0021,"Santiago, Chile (Virtual)","-33.4352,-70.6439",,,Point
+122,COM_0022,"Santiago, Chile (Virtual)","-33.4352,-70.6439",,,Point
+123,COM_0023,"Santiago, Chile (Virtual)","-33.4352,-70.6439",,,Point
+124,COM_0024,"Santiago, Chile","-33.4352,-70.6439",,,Point
+125,COM_0025,"Santiago, Chile","-33.4352,-70.6439",,,Point
+126,COM_0026,"Santiago, Chile","-33.4352,-70.6439",,,Point
+127,COM_0027,"Santiago, Chile","-33.4352,-70.6439",,,Point
+128,DIG_0001,"Santiago, Chile","-33.4352,-70.6439",,,Point
+129,DIG_0006,"Santiago, Chile","-33.4352,-70.6439",,,Point
+130,DIG_0008,"Santiago, Chile","-33.4414,-70.6820",,,Point
+131,DIG_0009,"Madrid, España","40.4168,-3.7038",,,Point
+132,DIG_0010,"Santiago, Chile","-33.4372,-70.6506",,,Point
+133,DIG_0011,Italia,"-33.4352,-70.6439",Chile,"41.8719,12.5673",LineString
+134,DIG_0012,"Santiago, Chile","-33.4352,-70.6439",,,Point
+135,DIG_0013,"Santiago, Chile","-33.4352,-70.6439",,,Point
+136,DIG_0014,"Santiago, Chile","-33.4352,-70.6439",,,Point
+137,DIG_0015,"Santiago, Chile","-33.4352,-70.6439",,,Point

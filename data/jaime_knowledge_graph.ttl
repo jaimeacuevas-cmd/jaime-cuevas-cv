@@ -1,5 +1,5 @@
 # Generated RDF/Turtle Knowledge Graph
-# Source: CV_Dataset_Maestro_Jaime_Cuevas.xlsx
+# Source: data/csv/*.csv (via db/jaime_cuevas.db)
 
 @prefix crm:    <http://www.cidoc-crm.org/cidoc-crm/> .
 @prefix schema: <https://schema.org/> .
@@ -14,7 +14,6 @@
 jc:PER_0001 a crm:E21_Person ;
     rdfs:label "Jaime Arnaldo Cuevas Pérez" ;
     skos:exactMatch <https://orcid.org/0000-0002-2563-6676> ;
-    schema:url <https://scholar.google.com/citations?user=M_10CSUAAAAJ&hl=es> ;
     schema:nationality "Española | Chilena" .
 
 jc:PER_0002 a crm:E21_Person ;
@@ -1055,91 +1054,120 @@ jc:PUB_0018 a crm:E31_Document ;
     dc:issued "2017"^^xsd:gYear .
 
 jc:EXP_0001 a crm:E7_Activity ;
-    rdfs:label "Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX" .
+    rdfs:label "Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX" ;
+    dc:description "Gran exposición internacional que reúne 74 obras de Monvoisin y su taller procedentes de 14 instituciones públicas y privadas de 4 países." .
 
 jc:EXP_0001_M01 a crm:E7_Activity ;
-    rdfs:label "Traslado obra monumental Cristo y Magdalena" .
+    rdfs:label "Traslado obra monumental Cristo y Magdalena" ;
+    dc:description "Coordinación logística integral de traslado clavo a clavo para lienzo monumental de 3x2 metros." .
 
 jc:EXP_0001_M02 a crm:E7_Activity ;
-    rdfs:label "Traslado y rescate obra José Tomás de Urmeneta" .
+    rdfs:label "Traslado y rescate obra José Tomás de Urmeneta" ;
+    dc:description "Rescate y traslado de retrato histórico desde la Región de la Araucanía." .
 
 jc:EXP_0001_M03 a crm:E7_Activity ;
-    rdfs:label "Traslado alta complejidad obras Palacio Cousiño" .
+    rdfs:label "Traslado alta complejidad obras Palacio Cousiño" ;
+    dc:description "Descolgado y traslado especializado en el centro histórico de Santiago." .
 
 jc:EXP_0001_M04 a crm:E7_Activity ;
-    rdfs:label "Traslado Institucional Intercomunal (Abdicación de O'Higgins)" .
+    rdfs:label "Traslado Institucional Intercomunal (Abdicación de O'Higgins)" ;
+    dc:description "Préstamo interinstitucional de obra clave de la historia republicana chilena." .
 
 jc:EXP_0001_M05 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Vitacura (5 obras)" .
+    rdfs:label "Traslado Colección Privada Vitacura (5 obras)" ;
+    dc:description "Traslado de retratos familiares de la élite decimonónica." .
 
 jc:EXP_0001_M06 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Calera de Tango (5 obras)" .
+    rdfs:label "Traslado Colección Privada Calera de Tango (5 obras)" ;
+    dc:description "Traslado de la serie Naufragio del Joven Daniel y retratos." .
 
 jc:EXP_0001_M07 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Recoleta (1 obra)" .
+    rdfs:label "Traslado Colección Privada Recoleta (1 obra)" ;
+    dc:description "Traslado de retrato de joven decimonónica." .
 
 jc:EXP_0001_M08 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Huechuraba (1 obra)" .
+    rdfs:label "Traslado Colección Privada Huechuraba (1 obra)" ;
+    dc:description "Traslado de retrato de José María de la Barra." .
 
 jc:EXP_0001_M09 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Providencia (1 obra)" .
+    rdfs:label "Traslado Colección Privada Providencia (1 obra)" ;
+    dc:description "Traslado de retrato de Carmen Bascuñán Valledor." .
 
 jc:EXP_0001_M10 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Las Condes (2 obras)" .
+    rdfs:label "Traslado Colección Privada Las Condes (2 obras)" ;
+    dc:description "Traslado de retrato de Milagros Masenlli." .
 
 jc:EXP_0001_M11 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Padre Hurtado (1 obra)" .
+    rdfs:label "Traslado Colección Privada Padre Hurtado (1 obra)" ;
+    dc:description "Traslado de retrato de Agustín Valero y su hija." .
 
 jc:EXP_0001_M12 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Graneros (2 obras)" .
+    rdfs:label "Traslado Colección Privada Graneros (2 obras)" ;
+    dc:description "Traslado de pinturas de Gregorio Torres de la familia Álamos Cerda." .
 
 jc:EXP_0001_M13 a crm:E7_Activity ;
-    rdfs:label "Traslado Colección Privada Nancagua (1 obra)" .
+    rdfs:label "Traslado Colección Privada Nancagua (1 obra)" ;
+    dc:description "Traslado de retrato de Carmen Quiroga de Urmeneta." .
 
 jc:EXP_0002 a crm:E7_Activity ;
-    rdfs:label "Prácticas de reiteración: Colección Museo del Mundo + Wladimir Bernechea" .
+    rdfs:label "Prácticas de reiteración: Colección Museo del Mundo + Wladimir Bernechea" ;
+    dc:description "Exposición curatorial que pone en cuestión la disociación moderna entre artesano y artista, instalando la reiteración como práctica de resistencia contemporánea." .
 
 jc:EXP_0003 a crm:E7_Activity ;
-    rdfs:label "Adquisiciones en contexto: La Sociedad Nacional de Bellas Artes 1918-1950" .
+    rdfs:label "Adquisiciones en contexto: La Sociedad Nacional de Bellas Artes 1918-1950" ;
+    dc:description "Investigación y curaduría sobre 24 obras adquiridas por el Estado chileno a la SNBA, relevando circuitos de sociabilidad gremial y salones de arte." .
 
 jc:EXP_0004 a crm:E7_Activity ;
-    rdfs:label "El canon revisitado. Una mirada al arte europeo desde América Latina" .
+    rdfs:label "El canon revisitado. Una mirada al arte europeo desde América Latina" ;
+    dc:description "Exposición binacional que interpela el canon europeo clásico desde depósitos de almacenamiento visibles, deconstruyendo la pigmentocracia y el coleccionismo colonial." .
 
 jc:EXP_0005 a crm:E7_Activity ;
-    rdfs:label "La segunda naturaleza. Colección CCU" .
+    rdfs:label "La segunda naturaleza. Colección CCU" ;
+    dc:description "Muestra curatorial de 21 obras contemporáneas que analizan las transformaciones del territorio, la acumulación capitalista y la construcción de naturalezas corporativas." .
 
 jc:EXP_0006 a crm:E7_Activity ;
-    rdfs:label "A 30 años de Rodrigo Rojas de Negri" .
+    rdfs:label "A 30 años de Rodrigo Rojas de Negri" ;
+    dc:description "Intervención y montaje de fotorreportajes en el espacio público conmemorando 30 años del caso Quemados." .
 
 jc:EXP_0007 a crm:E7_Activity ;
-    rdfs:label "Un exilio sin retorno. Rodrigo Rojas De Negri" .
+    rdfs:label "Un exilio sin retorno. Rodrigo Rojas De Negri" ;
+    dc:description "Investigación curatorial y catalogación del acervo fotográfico de Rodrigo Rojas De Negri." .
 
 jc:EXP_0008 a crm:E7_Activity ;
-    rdfs:label "Salón de Estudiantes 2013: Desde el resto; Farmacología estética" .
+    rdfs:label "Salón de Estudiantes 2013: Desde el resto; Farmacología estética" ;
+    dc:description "Reactivación autogestionada del certamen universitario de artes visuales más antiguo del país, convocando a más de 750 asistentes." .
 
 jc:EXP_0009 a crm:E7_Activity ;
-    rdfs:label "Sala de Fotografía Emergente y Antología de Luis Camnitzer" .
+    rdfs:label "Sala de Fotografía Emergente y Antología de Luis Camnitzer" ;
+    dc:description "Coordinación operativa y mediación museográfica de la gran antología del artista conceptual Luis Camnitzer." .
 
 jc:EXP_0010 a crm:E7_Activity ;
-    rdfs:label "Violeta y sus contemporáneas. Influencias y transferencias" .
+    rdfs:label "Violeta y sus contemporáneas. Influencias y transferencias" ;
+    dc:description "Itinerancia territorial y montaje especializado de obras de Violeta Parra y mujeres artistas del siglo XX." .
 
 jc:EXP_0010_1 a crm:E7_Activity ;
-    rdfs:label "Violeta y sus contemporáneas. Influencias y transferencias" .
+    rdfs:label "Violeta y sus contemporáneas. Influencias y transferencias" ;
+    dc:description "Segunda estación de la itinerancia regional en la Región del Biobío." .
 
 jc:EXP_0011_01 a crm:E7_Activity ;
-    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Ñuble)" .
+    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Ñuble)" ;
+    dc:description "Primera estación de la itinerancia nacional de grabados y acuarelas en homenaje al centenario de Nemesio Antúnez, convocando a 1.084 asistentes con talleres de xilografía." .
 
 jc:EXP_0011_02 a crm:E7_Activity ;
-    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Biobío)" .
+    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Biobío)" ;
+    dc:description "Segunda estación de la itinerancia en la Casa del Arte de la Universidad de Concepción, con 5.786 asistentes y talleres de huecograbado con la Asociación de Grabadores del Biobío." .
 
 jc:EXP_0011_03 a crm:E7_Activity ;
-    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Maule)" .
+    rdfs:label "Antúnez: Paisaje y Poesía (Centenario Nemesio Antúnez - Estación Maule)" ;
+    dc:description "Tercera estación de la itinerancia nacional en la Región del Maule con talleres educativos y mesa de diálogo sobre el legado de Antúnez." .
 
 jc:EXP_0012 a crm:E7_Activity ;
-    rdfs:label "Crisis, crisis, crisis: La normalidad de la emergencia" .
+    rdfs:label "Crisis, crisis, crisis: La normalidad de la emergencia" ;
+    dc:description "Laboratorio transdisciplinar entre arte contemporáneo y ciencias de la tierra (Núcleo Milenio) sobre desastres socionaturales en Chile, con piezas invitadas de la colección MUSAC." .
 
 jc:EXP_0013 a crm:E7_Activity ;
-    rdfs:label "Sonata: Exposición Individual de Wladymir Bernechea" .
+    rdfs:label "Sonata: Exposición Individual de Wladymir Bernechea" ;
+    dc:description "Exposición individual del artista Wladymir Bernechea con texto curatorial que problematiza el género del retrato, la monocromía con empastes matéricos densos y la ficción estética de rostros digitales." .
 
 jc:EXP_0014 a crm:E7_Activity ;
     rdfs:label "Desacatos: Serie de obras de Laura Rodig" .
@@ -1289,37 +1317,48 @@ jc:COM_0027 a crm:E7_Activity ;
     rdfs:label "Cápsula audiovisual de mediación: Exposición Episodio Monvoisin en el MNBA" .
 
 jc:DIG_0001 a crm:E73_Information_Object ;
-    rdfs:label "QUINSAC. Estudios razonados de arte y coleccionismo" .
+    rdfs:label "QUINSAC. Estudios razonados de arte y coleccionismo" ;
+    dc:description "Plataforma digital interactiva y catálogo razonado que sistematizó el acervo de Raymond Monvoisin en el continente (más de 460 obras)." .
 
 jc:DIG_0006 a crm:E73_Information_Object ;
-    rdfs:label "Monvoisin: huellas territoriales de un artista" .
+    rdfs:label "Monvoisin: huellas territoriales de un artista" ;
+    dc:description "Cápsula desarrollada en ArcGIS StoryMaps junto al CNCR y la Biblioteca Nacional que geolocaliza el recorrido del artista." .
 
 jc:DIG_0008 a crm:E73_Information_Object ;
-    rdfs:label "Plataforma virtual Salón de Estudiantes" .
+    rdfs:label "Plataforma virtual Salón de Estudiantes" ;
+    dc:description "Plataforma virtual para la puesta en valor de la tradición del Salón, albergando la historia y difundiendo el arte emergente." .
 
 jc:DIG_0009 a crm:E73_Information_Object ;
-    rdfs:label "Callejera Madrid" .
+    rdfs:label "Callejera Madrid" ;
+    dc:description "Grafo de Conocimiento y plataforma LOD bajo estándar CIDOC-CRM ISO 21127 y RDF/Turtle para auditar asimetrías de género (66.745 tripletas, enlaces Wikidata)." .
 
 jc:DIG_0010 a crm:E73_Information_Object ;
-    rdfs:label "Arquitectura Art Déco en Santiago centro" .
+    rdfs:label "Arquitectura Art Déco en Santiago centro" ;
+    dc:description "Catálogo digital y puesta en valor de 44 edificios patrimoniales con Omeka S y capas de accesibilidad universal WCAG 2.1 AA." .
 
 jc:DIG_0011 a crm:E73_Information_Object ;
-    rdfs:label "Mármoles y Bronces entre el Mediterráneo y los Andes" .
+    rdfs:label "Mármoles y Bronces entre el Mediterráneo y los Andes" ;
+    dc:description "Infraestructura semántica y base de datos relacional que registra 18.845 agentes y 21.727 viajes de artesanos italianos a América Latina (1882-1920)." .
 
 jc:DIG_0012 a crm:E73_Information_Object ;
-    rdfs:label "Archivo de Podcast: Humanidades Digitales & Patrimonio" .
+    rdfs:label "Archivo de Podcast: Humanidades Digitales & Patrimonio" ;
+    dc:description "Colección de podcasts y conversaciones sobre metodologías en humanidades digitales, catalogación patrimonial y descolonización de datos" .
 
 jc:DIG_0013 a crm:E73_Information_Object ;
-    rdfs:label "Participaciones en Programas de Radio" .
+    rdfs:label "Participaciones en Programas de Radio" ;
+    dc:description "Intervenciones en programas de radio sobre memoria, patrimonio cultural y tecnología en museos" .
 
 jc:DIG_0014 a crm:E73_Information_Object ;
-    rdfs:label "Transmisiones en Vivo: Conversaciones sobre Curaduría Digital" .
+    rdfs:label "Transmisiones en Vivo: Conversaciones sobre Curaduría Digital" ;
+    dc:description "Sesiones en vivo en plataformas sociales abordando temas de curatoría digital, gestión de colecciones y estudios poscoloniales" .
 
 jc:DIG_0015 a crm:E73_Information_Object ;
-    rdfs:label "Archivo de Conferencias y Webinars" .
+    rdfs:label "Archivo de Conferencias y Webinars" ;
+    dc:description "Grabaciones de conferencias, seminarios y webinars sobre CIDOC-CRM, LOD y arquitectura de datos culturales" .
 
 jc:DIG_0016 a crm:E73_Information_Object ;
-    rdfs:label "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América" .
+    rdfs:label "QUINSAC: Catálogo Razonado Transnacional Monvoisin en América" ;
+    dc:description "Plataforma de consulta y gestión del catálogo razonado del proyecto transnacional Monvoisin en América (dato de año presente en la fila original: 2017; etiquetas originales sin columna propia: Proyecto Monvoisin en América | Investigación histórico-artística transnacional)." .
 
 jc:ORG_0002 crm:P87_is_identified_by jc:LOC_0001 .
 
@@ -1401,8 +1440,6 @@ jc:ORG_0043 crm:P87_is_identified_by jc:LOC_0059 .
 
 jc:ORG_0035 crm:P87_is_identified_by jc:LOC_0065 .
 
-jc:PER_0001 crm:P14i_performed jc:PRJ_0008 .
-
 jc:PRJ_0008 crm:P108_has_produced jc:DIG_0001 .
 
 jc:PRJ_0008 crm:P108_has_produced jc:DIG_0006 .
@@ -1439,31 +1476,17 @@ jc:PRJ_0008 crm:P129i_is_subject_of jc:COM_0002 .
 
 jc:PRJ_0008 crm:P129i_is_subject_of jc:COM_0020 .
 
-jc:PER_0001 crm:P14i_performed jc:PRJ_0001 .
-
 jc:PRJ_0001 crm:P108_has_produced jc:DIG_0010 .
-
-jc:PER_0001 crm:P14i_performed jc:PRJ_0002 .
 
 jc:PRJ_0002 crm:P108_has_produced jc:DIG_0011 .
 
-jc:PER_0001 crm:P14i_performed jc:DIG_0009 .
-
-jc:PER_0001 crm:P14i_performed jc:PRJ_0005 .
-
 jc:PRJ_0005 crm:P108_has_produced jc:PUB_0012 .
 
-jc:PER_0001 crm:P14i_performed jc:PRJ_0006 .
-
 jc:PRJ_0006 crm:P108_has_produced jc:PUB_0015 .
-
-jc:PER_0001 crm:P14i_performed jc:PRJ_0009 .
 
 jc:PRJ_0009 crm:P108_has_produced jc:PUB_0003 .
 
 jc:PRJ_0009 crm:P67_refers_to jc:EXP_0006 .
-
-jc:PER_0001 crm:P14i_performed jc:PRJ_0010 .
 
 jc:PRJ_0010 crm:P108_has_produced jc:EXP_0008 .
 
@@ -1471,31 +1494,15 @@ jc:PRJ_0010 crm:P108_has_produced jc:DIG_0008 .
 
 jc:PRJ_0010 crm:P108_has_produced jc:PUB_0007 .
 
-jc:PER_0001 crm:P14i_performed jc:PUB_0005 .
-
 jc:PUB_0005 crm:P67_refers_to jc:PRJ_0003 .
 
-jc:PER_0001 crm:P14i_performed jc:EXP_0003 .
-
 jc:EXP_0003 crm:P108_has_produced jc:PUB_0004 .
 
 jc:EXP_0003 crm:P108_has_produced jc:PUB_0004 .
-
-jc:PER_0001 crm:P14i_performed jc:EXP_0004 .
 
 jc:EXP_0004 crm:P108_has_produced jc:PUB_0005 .
 
-jc:PER_0001 crm:P14i_performed jc:EXP_0012 .
-
-jc:PER_0001 crm:P14i_performed jc:EXP_0013 .
-
-jc:EXP_0013 crm:P7_took_place_at jc:ORG_0040 .
-
-jc:EXP_0011_01 crm:P7_took_place_at jc:ORG_0041 .
-
 jc:EXP_0012 crm:P67_refers_to jc:ORG_0042 .
-
-jc:PRJ_0016 crm:P14_carried_out_by jc:PER_0001 .
 
 jc:PRJ_0016 crm:P14_carried_out_by jc:PER_0011 .
 
@@ -1759,13 +1766,7 @@ jc:PER_0001 crm:P14i_performed jc:ORG_0031 .
 
 jc:PER_0001 crm:P14i_performed jc:ORG_0017 .
 
-jc:PER_0001 crm:P14i_performed jc:EXP_0005 .
-
 jc:PER_0006 crm:P14i_performed jc:ORG_0015 .
-
-jc:PER_0038 crm:P14i_performed jc:EXP_0014 .
-
-jc:PER_0009 crm:P14i_performed jc:PRJ_0017 .
 
 jc:PER_0001 crm:P14i_performed jc:PRJ_0017 .
 
@@ -1859,19 +1860,11 @@ jc:EXP_0001_M13 crm:P7_took_place_at jc:LOC_0058 .
 
 jc:LOC_0058 rdfs:seeAlso jc:ORG_0002 .
 
-jc:COM_0001 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0001 crm:P129i_is_subject_of jc:EXP_0001 .
-
-jc:COM_0002 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0002 crm:P129i_is_subject_of jc:PRJ_0008 .
 
-jc:COM_0004 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0004 crm:P108_has_produced jc:PRJ_0008 .
-
-jc:COM_0006 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0006 crm:P108_has_produced jc:PRJ_0006 .
 
@@ -1879,59 +1872,21 @@ jc:COM_0016 crm:P129i_is_subject_of jc:PER_0001 .
 
 jc:COM_0016 crm:P129i_is_subject_of jc:EXP_0001 .
 
-jc:COM_0020 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0020 crm:P108_has_produced jc:PRJ_0008 .
-
-jc:COM_0025 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0025 crm:P108_has_produced jc:PRJ_0008 .
 
-jc:COM_0027 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0027 crm:P129i_is_subject_of jc:EXP_0001 .
-
-jc:COM_0003 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0005 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0005 crm:P108_has_produced jc:PRJ_0006 .
 
 jc:COM_0005 crm:P129i_is_subject_of jc:PRJ_0008 .
 
-jc:COM_0007 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0008 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0009 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0010 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0011 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0012 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0013 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0014 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0018 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0018 crm:P129i_is_subject_of jc:EXP_0008 .
-
-jc:COM_0019 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0019 crm:P129i_is_subject_of jc:EXP_0008 .
 
-jc:COM_0021 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0022 crm:P14i_performed jc:PER_0001 .
-
-jc:COM_0023 crm:P14i_performed jc:PER_0001 .
-
 jc:COM_0023 crm:P129i_is_subject_of jc:EXP_0003 .
-
-jc:COM_0024 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0024 crm:P129i_is_subject_of jc:EXP_0003 .
 
@@ -1940,8 +1895,6 @@ jc:COM_0015 crm:P129i_is_subject_of jc:PER_0001 .
 jc:COM_0015 crm:P129i_is_subject_of jc:PRJ_0008 .
 
 jc:COM_0017 crm:P129i_is_subject_of jc:PER_0001 .
-
-jc:COM_0026 crm:P14i_performed jc:PER_0001 .
 
 jc:COM_0025 crm:P108_has_produced jc:DIG_0001 .
 
@@ -2025,8 +1978,6 @@ jc:CAR_0014 crm:P14i_performed jc:PRJ_0008 .
 
 jc:CAR_0015 crm:P14i_performed jc:EXP_0001 .
 
-jc:CAR_0017 crm:P14i_performed jc:EXP_DESACATOS .
-
 jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0016 .
 
 jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0017 .
@@ -2035,19 +1986,453 @@ jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0014 .
 
 jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0018 .
 
-jc:PER_0001 crm:P14_carried_out_by jc:PRJ_0008 .
-
 jc:COM_0011 crm:P7_took_place_at jc:LOC_0065 .
 
 jc:COM_0007 crm:P7_took_place_at jc:LOC_0040 .
 
-jc:PER_0001 crm:P14_carried_out_by jc:COM_0011 .
-
-jc:PER_0001 crm:P14_carried_out_by jc:COM_0006 .
-
-jc:PER_0001 crm:P14_carried_out_by jc:COM_0007 .
-
 jc:ORG_0043 crm:P355_is_area_of jc:ORG_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0016 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0016 .
+
+jc:PER_0001 crm:P14i_performed jc:CAR_0017 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0016 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0017 .
+
+jc:PER_0001 crm:P14i_performed jc:PUB_0018 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M01 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M02 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M03 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M04 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M05 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M06 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M07 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M08 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M09 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M10 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M11 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M12 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0001_M13 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0010_1 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0011_01 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0011_02 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0011_03 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:EXP_0013 .
+
+jc:PER_0038 crm:P14i_performed jc:EXP_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0008_N01 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0008_N02 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0008_N03 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0008_N04 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0016 .
+
+jc:PER_0009 crm:P14i_performed jc:PRJ_0017 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0002 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0003 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0004 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0005 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0016 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0017 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0018 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0019 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0020 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0021 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0022 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0023 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0024 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0025 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0026 .
+
+jc:PER_0001 crm:P14i_performed jc:COM_0027 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0001 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0006 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0008 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0009 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0010 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0011 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0012 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0013 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0014 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:DIG_0016 .
+
+jc:EXP_0001 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M01 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M02 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M03 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M04 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M05 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M06 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M07 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M08 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M09 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M10 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M11 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M12 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0001_M13 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0002 crm:P7_took_place_at jc:ORG_0023 .
+
+jc:EXP_0003 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0004 crm:P7_took_place_at jc:ORG_0002 .
+
+jc:EXP_0005 crm:P7_took_place_at jc:ORG_0025 .
+
+jc:EXP_0007 crm:P7_took_place_at jc:ORG_0001 .
+
+jc:EXP_0008 crm:P7_took_place_at jc:ORG_0001 .
+
+jc:EXP_0009 crm:P7_took_place_at jc:ORG_0001 .
+
+jc:EXP_0010 crm:P7_took_place_at jc:ORG_0027 .
+
+jc:EXP_0010_1 crm:P7_took_place_at jc:ORG_0028 .
+
+jc:EXP_0011_01 crm:P7_took_place_at jc:ORG_0041 .
+
+jc:EXP_0011_02 crm:P7_took_place_at jc:ORG_0028 .
+
+jc:EXP_0011_03 crm:P7_took_place_at jc:ORG_0027 .
+
+jc:EXP_0012 crm:P7_took_place_at jc:ORG_0024 .
+
+jc:EXP_0013 crm:P7_took_place_at jc:ORG_0040 .
+
+jc:EXP_0014 crm:P7_took_place_at jc:ORG_0001 .
+
+jc:EXP_0001 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M01 crm:P7_took_place_at jc:LOC_0026 .
+
+jc:EXP_0001_M01 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M02 crm:P7_took_place_at jc:LOC_0027 .
+
+jc:EXP_0001_M02 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M03 crm:P7_took_place_at jc:LOC_0028 .
+
+jc:EXP_0001_M03 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M04 crm:P7_took_place_at jc:LOC_0029 .
+
+jc:EXP_0001_M04 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M05 crm:P7_took_place_at jc:LOC_0030 .
+
+jc:EXP_0001_M05 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M06 crm:P7_took_place_at jc:LOC_0031 .
+
+jc:EXP_0001_M06 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M07 crm:P7_took_place_at jc:LOC_0032 .
+
+jc:EXP_0001_M07 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M08 crm:P7_took_place_at jc:LOC_0033 .
+
+jc:EXP_0001_M08 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M09 crm:P7_took_place_at jc:LOC_0034 .
+
+jc:EXP_0001_M09 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M10 crm:P7_took_place_at jc:LOC_0035 .
+
+jc:EXP_0001_M10 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M11 crm:P7_took_place_at jc:LOC_0036 .
+
+jc:EXP_0001_M11 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M12 crm:P7_took_place_at jc:LOC_0037 .
+
+jc:EXP_0001_M12 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0001_M13 crm:P7_took_place_at jc:LOC_0038 .
+
+jc:EXP_0001_M13 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0002 crm:P7_took_place_at jc:LOC_0055 .
+
+jc:EXP_0002 crm:P7_took_place_at jc:LOC_0020 .
+
+jc:EXP_0003 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0004 crm:P7_took_place_at jc:LOC_0039 .
+
+jc:EXP_0004 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0005 crm:P7_took_place_at jc:LOC_0022 .
+
+jc:EXP_0006 crm:P7_took_place_at jc:LOC_0023 .
+
+jc:EXP_0006 crm:P7_took_place_at jc:LOC_0050 .
+
+jc:EXP_0007 crm:P7_took_place_at jc:LOC_0002 .
+
+jc:EXP_0007 crm:P7_took_place_at jc:LOC_0023 .
+
+jc:EXP_0008 crm:P7_took_place_at jc:LOC_0003 .
+
+jc:EXP_0008 crm:P7_took_place_at jc:LOC_0002 .
+
+jc:EXP_0009 crm:P7_took_place_at jc:LOC_0002 .
+
+jc:EXP_0010 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0010 crm:P7_took_place_at jc:LOC_0024 .
+
+jc:EXP_0010_1 crm:P7_took_place_at jc:LOC_0024 .
+
+jc:EXP_0010_1 crm:P7_took_place_at jc:LOC_0025 .
+
+jc:EXP_0011_01 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0011_01 crm:P7_took_place_at jc:LOC_0057 .
+
+jc:EXP_0011_02 crm:P7_took_place_at jc:LOC_0057 .
+
+jc:EXP_0011_02 crm:P7_took_place_at jc:LOC_0025 .
+
+jc:EXP_0011_03 crm:P7_took_place_at jc:LOC_0025 .
+
+jc:EXP_0011_03 crm:P7_took_place_at jc:LOC_0024 .
+
+jc:EXP_0012 crm:P7_took_place_at jc:LOC_0021 .
+
+jc:EXP_0013 crm:P7_took_place_at jc:LOC_0056 .
 
 jc:PER_0001 crm:P14i_performed jc:EDU_0001 .
 
@@ -2676,6 +3061,38 @@ jc:PER_0001 crm:P14i_performed jc:DIG_0016 .
 jc:PUB_0017 crm:P7_took_place_at jc:LOC_0019 .
 
 jc:PRJ_0016 crm:P7_took_place_at jc:LOC_0007 .
+
+jc:EXP_0001 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M01 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M02 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M03 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M04 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M05 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M06 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M07 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M08 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M09 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M10 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M11 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0001_M12 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0003 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0004 crm:P7_took_place_at jc:LOC_0058 .
+
+jc:EXP_0014 crm:P7_took_place_at jc:LOC_0002 .
 
 jc:EDU_0003 crm:P7_took_place_at jc:LOC_0004 .
 
