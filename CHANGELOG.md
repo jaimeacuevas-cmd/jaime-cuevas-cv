@@ -6,6 +6,15 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.16.0] - 2026-12-21
+
+### Added
+- **`scripts/generar_visor_db.py` y `productos/visor_base_jaime_cuevas.html`**: explorador HTML autocontenido de `db/jaime_cuevas.db`, adaptado del mismo patrón ya usado en el proyecto hermano `coleccion_maturana` (`scripts/generar_visor_db.py`). Es offline (sin servidor ni dependencias, abre con doble clic), de solo lectura, con 4 pestañas: (1) Resumen con 8 KPIs y 4 paneles de cobertura/distribución (actividades, estado de verificación de autoridades externas, personas por `tipo_agente`, actividades por `tipo_actividad`); (2) Fichas relacionales navegables para Personas, Organizaciones, Lugares y Actividades, con joins resueltos (FK→etiqueta legible, botones de salto cruzado) y bloque de extensión específica por tipo de actividad (`actividades_formacion`/`_publicacion`/`_exposicion`/`_medio`/`_portafolio`); (3) Explorador SQLite genérico tabla-por-tabla (orden, filtro, búsqueda), organizado en los 5 bloques temáticos del esquema; (4) 8 consultas analíticas predefinidas (autoridades sin verificar/descartadas, actividades sin organización/sin lugar, lugares sin coordenadas, organizaciones sin lugar propio -- reproduce en vivo el 9/44 de `MODELO_ENTIDAD_RELACION.md §5` --, conceptos del tesauro sin alt_labels, relaciones LOD por predicado).
+- `cargar_db()` es genérica (introspección PRAGMA `table_info`/`foreign_key_list`, sin asumir nombres de tabla) y se reutilizó casi sin cambios del script de Maturana; el resto (bloques, entidades con ficha, badges, KPIs, consultas) se reescribió para el esquema propio de este proyecto, que no tiene vistas SQL ni disparadores (a diferencia de Maturana).
+- No se integra en `scripts/build.py`: es una herramienta de revisión paralela, de ejecución manual (`python3 -I scripts/generar_visor_db.py`), sin efecto sobre el pipeline, el TTL ni `graph_data.json`.
+
+---
+
 ## [1.15.0] - 2026-12-21
 
 ### Added
