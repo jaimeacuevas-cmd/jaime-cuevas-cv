@@ -128,6 +128,7 @@ class DataTransformer:
                     'github': normalize_url(row.get('github_url')),
                     'linkedin': normalize_url(row.get('linkedin_url')),
                     'academia': normalize_url(row.get('academia_edu_url')),
+                    'arteinformado': normalize_url(row.get('arteinformado_url')),
                 },
                 '_sheet_name': 'Agentes_y_Artistas',
             })

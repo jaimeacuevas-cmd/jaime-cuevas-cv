@@ -14,6 +14,7 @@
 jc:PER_0001 a crm:E21_Person ;
     rdfs:label "Jaime Arnaldo Cuevas Pérez" ;
     skos:exactMatch <https://orcid.org/0000-0002-2563-6676> ;
+    schema:url <https://scholar.google.com/citations?user=M_10CSUAAAAJ&hl=es> ;
     schema:nationality "Española | Chilena" .
 
 jc:PER_0002 a crm:E21_Person ;
@@ -193,7 +194,7 @@ jc:ORG_0001 a crm:E74_Group ;
 
 jc:ORG_0002 a crm:E74_Group ;
     rdfs:label "Museo Nacional de Bellas Artes" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q1138865> .
+    skos:exactMatch <https://www.wikidata.org/wiki/Q775376> .
 
 jc:ORG_0003 a crm:E74_Group ;
     rdfs:label "Universidad de Chile" ;
@@ -361,7 +362,7 @@ jc:LOC_0001 a crm:E53_Place ;
     geo:long -70.64354723358485 ;
     geo:lat -33.43515306708146 ;
     schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q1138865> .
+    skos:exactMatch <https://www.wikidata.org/wiki/Q775376> .
 
 jc:LOC_0002 a crm:E53_Place ;
     rdfs:label "Museo de Arte Contemporáneo (MAC Quinta Normal)" ;
@@ -374,8 +375,7 @@ jc:LOC_0003 a crm:E53_Place ;
     rdfs:label "Casa Central Universidad de Chile / Archivo Andrés Bello" ;
     geo:long -70.65069471823976 ;
     geo:lat -33.44432093080183 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q232438> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0004 a crm:E53_Place ;
     rdfs:label "Universidad Adolfo Ibáñez (Campus Peñalolén)" ;
@@ -506,8 +506,7 @@ jc:LOC_0022 a crm:E53_Place ;
     rdfs:label "Sala de Arte CCU (Vitacura)" ;
     geo:long -70.6 ;
     geo:lat -33.415 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q2931448> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0023 a crm:E53_Place ;
     rdfs:label "Museo de la Memoria y los Derechos Humanos (MMDH)" ;
@@ -562,8 +561,7 @@ jc:LOC_0030 a crm:E53_Place ;
     rdfs:label "Colección Privada Vitacura" ;
     geo:long -70.6 ;
     geo:lat -33.38 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q2931448> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0031 a crm:E53_Place ;
     rdfs:label "Colección Privada Calera de Tango" ;
@@ -685,8 +683,7 @@ jc:LOC_0048 a crm:E53_Place ;
     rdfs:label "Centro de Estudios Judaicos, Universidad de Chile" ;
     geo:long -70.64569885871492 ;
     geo:lat -33.43553605588056 ;
-    schema:areaServed "Santiago" ;
-    skos:exactMatch <https://www.wikidata.org/wiki/Q232438> .
+    schema:areaServed "Santiago" .
 
 jc:LOC_0049 a crm:E53_Place ;
     rdfs:label "Biblioteca Nacional Digital / Biblioteca Nacional de Chile" ;

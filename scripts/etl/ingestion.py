@@ -136,6 +136,20 @@ class SQLiteReader:
             filas.append(d)
         return filas
 
+    def _autoridades(self, tabla: str, id_col: str, fuente: str) -> Dict[str, str]:
+        """{id_entidad: identificador_externo} vigente (no descartado) de
+        una fuente de autoridad externa, para personas/organizaciones/lugares_autoridades."""
+        return {r[0]: r[1] for r in self.conn.execute(
+            f"SELECT {id_col}, identificador_externo FROM {tabla} "
+            f"WHERE fuente_autoridad = ? AND estado_verificacion <> 'descartado'",
+            (fuente,),
+        )}
+
+    def _identificadores_por_persona(self, tipo: str) -> Dict[str, str]:
+        return {r[0]: r[1] for r in self.conn.execute(
+            "SELECT id_agente, valor FROM personas_identificadores WHERE tipo = ?", (tipo,)
+        )}
+
     # -----------------------------------------------------------------
     # Reconstrucción del bloque geoespacial (antes copiado en 7 hojas,
     # ahora una sola tabla eventos_geograficos con FK real a actividades).
@@ -314,10 +328,38 @@ class SQLiteReader:
 
     def read_all_sheets(self) -> Dict[str, List[Dict[str, Any]]]:
         """Misma forma de salida que ExcelReader.read_all_sheets()."""
+        orcid = self._autoridades('personas_autoridades', 'id_agente', 'orcid')
+        wikidata_org = self._autoridades('organizaciones_autoridades', 'id_organizacion', 'wikidata')
+        wikidata_loc = self._autoridades('lugares_autoridades', 'id_lugar', 'wikidata')
+        geonames_loc = self._autoridades('lugares_autoridades', 'id_lugar', 'geonames')
+        linkedin = self._identificadores_por_persona('linkedin')
+        academia = self._identificadores_por_persona('academia_edu')
+        scholar = self._identificadores_por_persona('google_scholar')
+        arteinformado = self._identificadores_por_persona('arteinformado')
+        github = self._identificadores_por_persona('github')
+
+        personas = self._rows("SELECT * FROM personas")
+        for p in personas:
+            p['orcid'] = orcid.get(p['id_agente'], '')
+            p['linkedin_url'] = linkedin.get(p['id_agente'], '')
+            p['academia_edu_url'] = academia.get(p['id_agente'], '')
+            p['google_scholar_url'] = scholar.get(p['id_agente'], '')
+            p['arteinformado_url'] = arteinformado.get(p['id_agente'], '')
+            p['github_url'] = github.get(p['id_agente'], '')
+
+        organizaciones = self._rows("SELECT * FROM organizaciones")
+        for o in organizaciones:
+            o['wikidata_id'] = wikidata_org.get(o['id_organizacion'], '')
+
+        lugares = self._rows("SELECT * FROM lugares")
+        for loc in lugares:
+            loc['wikidata_id'] = wikidata_loc.get(loc['id_lugar'], '')
+            loc['geonames_id'] = geonames_loc.get(loc['id_lugar'], '')
+
         return {
-            'Agent': self._rows("SELECT * FROM personas"),
-            'Organization': self._rows("SELECT * FROM organizaciones"),
-            'Location': self._rows("SELECT * FROM lugares"),
+            'Agent': personas,
+            'Organization': organizaciones,
+            'Location': lugares,
             'Concept': self._rows("SELECT * FROM tesauro_conceptos"),
             'Education': self._formacion_academica(),
             'Position': self._trayectoria_laboral(),

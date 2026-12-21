@@ -314,6 +314,21 @@ Cambios clave respecto a la v1 (`CHANGELOG.md [1.3.0]`):
   `competencias_y_herramientas`, `logros_destacados`, `tipo_proyecto`, con un
   discriminador `categoria` para no perder de qué campo original viene cada
   palabra), `actividades_lugares`, `tesauro_conceptos_alt_labels`.
+- **Tablas de autoridades externas** (`CHANGELOG.md [1.5.0]`):
+  `personas_autoridades`/`organizaciones_autoridades`/`lugares_autoridades`
+  reemplazan `personas.wikidata_id`/`orcid`, `organizaciones.wikidata_id` y
+  `lugares.wikidata_id`/`geonames_id` como columnas directas, adaptando el
+  patrón `*_autoridades` de `coleccion_maturana`
+  (`DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md`). Cada fila declara un
+  `estado_verificacion` (`verificado`/`sin_verificar`/`descartado`): nunca se
+  asume verificado por omisión. Un índice único parcial garantiza como máximo
+  un identificador *vigente* por entidad+fuente, conservando los
+  *descartados* como historial. `SQLiteReader.read_all_sheets()` reconstruye
+  estos campos (excluyendo `descartado`) para que el grafo final los siga
+  mostrando sin cambios en `scripts/etl/transformation.py`. Ver
+  `AUDITORIA_DATASET_2026-12-21.md §10` para el QID corregido
+  (`Q1138865`→`Q775376`, ORG_0002/LOC_0001) y los 2 descartados sin
+  reemplazo (`Q232438`, `Q2931448`).
 - **`eventos_geograficos`**: pierde la FK polimórfica (`tipo_entidad`,
   `id_entidad`) validada solo en Python y gana una **FK real** a
   `actividades(id_actividad)`, ahora que existe una sola tabla de
@@ -334,7 +349,9 @@ Cambios clave respecto a la v1 (`CHANGELOG.md [1.3.0]`):
   metodológica (la primera estimación, por nombre de predicado, fue 43% y
   resultó incorrecta al verificar fila por fila).
 - **Columnas gemelas colapsadas**: `anio_edtf` (ano/año, auditoría §2) y
-  `lugares.wikidata_id` (wikidata_id/wikidata, auditoría §6).
+  `wikidata_id`/`wikidata` (auditoría §6) — esta última ahora además
+  trasladada por completo a las tablas `*_autoridades` (ver arriba), no solo
+  des-duplicada.
 
 `scripts/etl/ingestion.py::SQLiteReader` reconstruye desde esta base la
 misma forma de filas que el antiguo `ExcelReader` (mismos campos

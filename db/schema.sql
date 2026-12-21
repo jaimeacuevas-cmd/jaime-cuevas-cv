@@ -53,11 +53,15 @@ CREATE TABLE personas (
                          )),
     nacionalidad         TEXT,
     periodo_actividad    TEXT,
-    orcid                TEXT,
     url_perfil_o_bio     TEXT,
-    wikidata_id          TEXT,
     perfil_profesional   TEXT
 );
+
+-- orcid y wikidata_id salen a personas_autoridades (ver más abajo, tras
+-- organizaciones/lugares): mismo motivo que personas_identificadores, más
+-- un estado de verificación explícito -- dos QIDs de Wikidata resultaron
+-- erróneos al verificar contra la API en vivo (AUDITORIA_DATASET_2026-12-21.md
+-- §10), y una columna suelta no distingue "nunca comprobado" de "comprobado".
 
 -- Normaliza linkedin_url/academia_edu_url/google_scholar_url/arteinformado_url/
 -- github_url (antes 5 columnas en `personas`; 42/43 personas tenían 2+ pobladas:
@@ -80,8 +84,8 @@ CREATE TABLE organizaciones (
     -- real medible (decisión explícita, ver MODELO_ENTIDAD_RELACION.md §5).
     ciudad          TEXT,
     pais            TEXT,
-    url_oficial     TEXT,
-    wikidata_id     TEXT
+    url_oficial     TEXT
+    -- wikidata_id sale a organizaciones_autoridades (ver más abajo).
 );
 
 CREATE TABLE lugares (
@@ -93,8 +97,7 @@ CREATE TABLE lugares (
     pais            TEXT,
     latitud         REAL,
     longitud        REAL,
-    geonames_id     TEXT,
-    wikidata_id     TEXT,
+    -- geonames_id y wikidata_id salen a lugares_autoridades (ver más abajo).
     parent_org_id   TEXT REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
     is_user_primary INTEGER DEFAULT 0,
     precision_type  TEXT,
@@ -103,6 +106,61 @@ CREATE TABLE lugares (
     micro_summary   TEXT,
     is_core         INTEGER DEFAULT 0
 );
+
+-- =====================================================================
+-- Autoridades externas (Wikidata/ORCID/GeoNames) con estado de
+-- verificación -- reemplaza wikidata_id/orcid/geonames_id como columnas
+-- sueltas en personas/organizaciones/lugares (AUDITORIA_DATASET_2026-12-21.md
+-- §10, a partir del diagnóstico comparativo con coleccion_maturana, que
+-- usa el mismo patrón en personas_autoridades/organizaciones_autoridades).
+-- Una columna suelta no distingue "nunca comprobado" de "comprobado": dos
+-- QIDs de Wikidata (Q5918342 en [1.3.0], Q1138865/Q232438/Q2931448 en
+-- [1.5.0]) resultaron erróneos sin que nada en el esquema lo advirtiera.
+-- 'descartado' conserva el identificador erróneo como registro histórico
+-- (nunca se borra en silencio); el índice único parcial garantiza que solo
+-- exista una fila "vigente" (verificado o sin_verificar) por entidad+fuente.
+-- =====================================================================
+CREATE TABLE personas_autoridades (
+    id_autoridad        INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_agente           TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    fuente_autoridad    TEXT NOT NULL CHECK (fuente_autoridad IN ('wikidata', 'orcid')),
+    identificador_externo TEXT NOT NULL,
+    estado_verificacion TEXT NOT NULL CHECK (estado_verificacion IN ('verificado', 'sin_verificar', 'descartado')),
+    fecha_consulta_edtf TEXT,
+    observaciones       TEXT,
+    UNIQUE (id_agente, fuente_autoridad, identificador_externo),
+    CHECK (estado_verificacion <> 'verificado' OR fecha_consulta_edtf IS NOT NULL)
+);
+CREATE UNIQUE INDEX ux_personas_autoridades_vigente
+    ON personas_autoridades(id_agente, fuente_autoridad) WHERE estado_verificacion <> 'descartado';
+
+CREATE TABLE organizaciones_autoridades (
+    id_autoridad        INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_organizacion     TEXT NOT NULL REFERENCES organizaciones(id_organizacion) ON DELETE RESTRICT,
+    fuente_autoridad    TEXT NOT NULL CHECK (fuente_autoridad IN ('wikidata')),
+    identificador_externo TEXT NOT NULL,
+    estado_verificacion TEXT NOT NULL CHECK (estado_verificacion IN ('verificado', 'sin_verificar', 'descartado')),
+    fecha_consulta_edtf TEXT,
+    observaciones       TEXT,
+    UNIQUE (id_organizacion, fuente_autoridad, identificador_externo),
+    CHECK (estado_verificacion <> 'verificado' OR fecha_consulta_edtf IS NOT NULL)
+);
+CREATE UNIQUE INDEX ux_organizaciones_autoridades_vigente
+    ON organizaciones_autoridades(id_organizacion, fuente_autoridad) WHERE estado_verificacion <> 'descartado';
+
+CREATE TABLE lugares_autoridades (
+    id_autoridad        INTEGER PRIMARY KEY AUTOINCREMENT,
+    id_lugar            TEXT NOT NULL REFERENCES lugares(id_lugar) ON DELETE RESTRICT,
+    fuente_autoridad    TEXT NOT NULL CHECK (fuente_autoridad IN ('wikidata', 'geonames')),
+    identificador_externo TEXT NOT NULL,
+    estado_verificacion TEXT NOT NULL CHECK (estado_verificacion IN ('verificado', 'sin_verificar', 'descartado')),
+    fecha_consulta_edtf TEXT,
+    observaciones       TEXT,
+    UNIQUE (id_lugar, fuente_autoridad, identificador_externo),
+    CHECK (estado_verificacion <> 'verificado' OR fecha_consulta_edtf IS NOT NULL)
+);
+CREATE UNIQUE INDEX ux_lugares_autoridades_vigente
+    ON lugares_autoridades(id_lugar, fuente_autoridad) WHERE estado_verificacion <> 'descartado';
 
 CREATE TABLE tesauro_conceptos (
     id_concepto         TEXT PRIMARY KEY,
@@ -280,10 +338,10 @@ CREATE TABLE relaciones_grafo_lod (
 CREATE INDEX idx_relaciones_origen  ON relaciones_grafo_lod(id_origen);
 CREATE INDEX idx_relaciones_destino ON relaciones_grafo_lod(id_destino);
 
--- =====================================================================
--- Índices de apoyo para los validadores existentes (scripts/etl/validation.py)
--- =====================================================================
-CREATE INDEX idx_personas_orcid      ON personas(orcid);
-CREATE INDEX idx_personas_wikidata   ON personas(wikidata_id);
-CREATE INDEX idx_organizaciones_wiki ON organizaciones(wikidata_id);
-CREATE INDEX idx_lugares_wikidata    ON lugares(wikidata_id);
+-- Nota: los índices idx_personas_orcid/idx_personas_wikidata/
+-- idx_organizaciones_wiki/idx_lugares_wikidata de v1-v2 quedaron obsoletos
+-- al salir orcid/wikidata_id/geonames_id a las tablas de autoridades de
+-- arriba; los validadores de scripts/etl/validation.py operan sobre los
+-- dicts ya reconstruidos por SQLiteReader, no sobre SQL directo, así que
+-- no hace falta un índice equivalente (las UNIQUE de cada *_autoridades
+-- ya indexan id_entidad+fuente_autoridad).

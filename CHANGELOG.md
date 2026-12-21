@@ -6,6 +6,25 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.5.0] - 2026-12-21
+
+### Added
+- **Tablas de autoridades externas** `personas_autoridades`, `organizaciones_autoridades`, `lugares_autoridades` (`db/schema.sql`), adaptando el patrón `*_autoridades` de `coleccion_maturana` (ver `DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md`). Reemplazan las columnas directas `personas.wikidata_id`/`orcid`, `organizaciones.wikidata_id`, `lugares.wikidata_id`/`geonames_id`. Cada fila declara un `estado_verificacion` (`verificado`/`sin_verificar`/`descartado`) — nunca se asume verificado por omisión. Un índice único parcial (`ux_*_autoridades_vigente`, `WHERE estado_verificacion <> 'descartado'`) garantiza como máximo un identificador *vigente* por entidad+fuente, mientras permite conservar identificadores *descartados* como registro histórico (nunca se borran, siguiendo el principio ya establecido "nunca en silencio").
+- `scripts/etl/ingestion.py::SQLiteReader`: helpers `_autoridades()` e `_identificadores_por_persona()` reconstruyen `orcid`/`wikidata_id`/`geonames_id` (excluyendo filas `descartado`) y los 5 campos de `personas_identificadores` (`linkedin_url`/`academia_edu_url`/`google_scholar_url`/`arteinformado_url`/`github_url`) en `read_all_sheets()`, para que el grafo final siga mostrándolos sin que el pipeline conozca el detalle de las nuevas tablas. `arteinformado_url` se expone además, por primera vez, en `scripts/etl/transformation.py::_transform_agent` (`urls.arteinformado`) — nunca se había conectado desde la normalización `personas_identificadores` de `[1.4.0]`.
+- 5 tests nuevos (`tests/test_esquema_sqlite.py`, `tests/test_pipeline.py`): ausencia de las columnas migradas, vocabulario válido y ausencia de duplicados vigentes en las tablas de autoridades, el reemplazo `Q1138865`→`Q775376` a nivel de esquema, y un test de regresión de extremo a extremo (`test_autoridades_externas_e_identificadores_llegan_al_grafo`) que confirma que `orcid`/`wikidata`/URLs de `PER_0001` y el wikidata corregido de `ORG_0002`/`LOC_0001` llegan al grafo final.
+- `AUDITORIA_DATASET_2026-12-21.md §10`: documenta el hallazgo completo (ver "Fixed" abajo) y la limitación de la verificación por *rate limiting* de la API de Wikidata.
+
+### Fixed
+- **Wikidata QID corregido, verificado en vivo contra la API pública** (mismo tratamiento que `Q5918342` en `[1.3.0]` §8.1): `ORG_0002` (Museo Nacional de Bellas Artes) y `LOC_0001` (su sede) tenían `wikidata_id = Q1138865`, que resultó ser "Cranes", una banda musical — sin relación con la institución. Reemplazado por `Q775376` ("Museo Nacional de Bellas Artes"), verificado en vivo y cruzado contra el registro ya verificado de la misma institución en `coleccion_maturana/data/3fn/organizaciones_autoridades.csv` (`ORG_0000001`).
+- **2 pares de QIDs duplicados en `lugares.wikidata_id`, detectados al auditar duplicados antes de migrar a la nueva tabla**, también verificados en vivo y también erróneos, sin reemplazo verificable: `Q232438` (`LOC_0003`/`LOC_0048`) es "unión gap" (término de biología celular); `Q2931448` (`LOC_0022`/`LOC_0030`) es "CHMP-FM" (estación de radio de Montreal). Descartados, marcados `pendiente de revisión humana` — no se inventó un reemplazo sin evidencia.
+- **Regresión propia, introducida y corregida dentro de esta misma versión**: al quitar las columnas `wikidata_id`/`orcid`/`geonames_id` del esquema, `SQLiteReader.read_all_sheets()` no se había actualizado para reconstruirlas — el grafo final habría perdido estos campos en silencio. Detectado antes de cerrar la tarea (no llegó a publicarse) y corregido en el mismo cambio; ver el test de regresión arriba.
+
+### Known issues (documentadas, no resueltas en esta versión)
+- **Verificación en vivo solo cubrió 5 de ~78 QIDs distintos del dataset**: tras 5 consultas a la API de Wikidata, esta empezó a responder `403`/`429` a este contenedor, incluso tras esperar 45-60s. El resto de los identificadores quedan `estado_verificacion='sin_verificar'` — honesto, no "verificado" por omisión. Verificar el resto queda pendiente para una sesión futura, posiblemente con un rate limit más generoso o espaciando las consultas en el tiempo.
+- **`lugares.geonames_id` reutiliza el mismo ID a nivel de ciudad en 30 filas** (p. ej. `3871336`, Santiago) para sedes específicas dentro de esa ciudad — una imprecisión real, no corregida aquí: requeriría geocodificación específica por edificio, fuera del alcance de esta versión.
+
+---
+
 ## [1.4.0] - 2026-12-21
 
 ### Added

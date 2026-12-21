@@ -133,11 +133,66 @@ def test_relaciones_grafo_lod_no_contiene_las_derivadas_automaticamente(conn):
     )
 
 
-def test_lugares_no_tiene_columna_wikidata_duplicada(conn):
-    """Auditoría §6: wikidata_id y wikidata coexistían sin explicación."""
-    columnas = {row[1] for row in conn.execute("PRAGMA table_info(lugares)")}
-    assert "wikidata_id" in columnas
-    assert "wikidata" not in columnas
+def test_lugares_no_tiene_columnas_de_autoridad_externa(conn):
+    """DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md §5: wikidata_id/geonames_id
+    salieron de `lugares` (igual que `organizaciones.wikidata_id` y
+    `personas.wikidata_id`/`orcid`) hacia las tablas `*_autoridades`, siguiendo
+    el patrón personas_autoridades/organizaciones_autoridades de Colección
+    Maturana. `wikidata` (nombre corto, histórico) tampoco debe reaparecer."""
+    columnas_lugar = {row[1] for row in conn.execute("PRAGMA table_info(lugares)")}
+    assert not (columnas_lugar & {"wikidata_id", "wikidata", "geonames_id"})
+
+    columnas_org = {row[1] for row in conn.execute("PRAGMA table_info(organizaciones)")}
+    assert not (columnas_org & {"wikidata_id", "wikidata"})
+
+    columnas_per = {row[1] for row in conn.execute("PRAGMA table_info(personas)")}
+    assert not (columnas_per & {"wikidata_id", "wikidata", "orcid"})
+
+
+def test_tablas_autoridades_tienen_estado_verificacion_valido(conn):
+    """Toda fila de *_autoridades debe declarar su estado de verificación
+    (verificado/sin_verificar/descartado) — "nunca en silencio": no se
+    puede asumir un identificador externo verificado sin decirlo."""
+    for tabla in ("personas_autoridades", "organizaciones_autoridades", "lugares_autoridades"):
+        estados = {row[0] for row in conn.execute(f"SELECT DISTINCT estado_verificacion FROM {tabla}")}
+        assert estados, f"{tabla} no tiene filas"
+        assert estados <= {"verificado", "sin_verificar", "descartado"}
+
+
+def test_tablas_autoridades_no_tienen_duplicados_vigentes(conn):
+    """El índice parcial ux_*_autoridades_vigente garantiza como máximo un
+    identificador activo (no descartado) por entidad+fuente; se verifica
+    aquí también a nivel de datos, no solo de constraint."""
+    consultas = {
+        "personas_autoridades": "id_agente",
+        "organizaciones_autoridades": "id_organizacion",
+        "lugares_autoridades": "id_lugar",
+    }
+    for tabla, id_col in consultas.items():
+        filas = conn.execute(
+            f"SELECT {id_col}, fuente_autoridad, COUNT(*) FROM {tabla} "
+            f"WHERE estado_verificacion <> 'descartado' "
+            f"GROUP BY {id_col}, fuente_autoridad HAVING COUNT(*) > 1"
+        ).fetchall()
+        assert filas == [], f"{tabla} tiene identificadores vigentes duplicados: {filas}"
+
+
+def test_wikidata_q1138865_fue_descartado_y_reemplazado(conn):
+    """Verificado en vivo contra la API de Wikidata (2026-12-21): Q1138865
+    es "Cranes" (banda musical), no el Museo Nacional de Bellas Artes.
+    Q775376 ("Museo Nacional de Bellas Artes") es el QID correcto, cruzado
+    contra organizaciones_autoridades de Colección Maturana (ORG_0000001)."""
+    descartado = conn.execute(
+        "SELECT estado_verificacion FROM organizaciones_autoridades "
+        "WHERE id_organizacion = 'ORG_0002' AND identificador_externo = 'Q1138865'"
+    ).fetchone()
+    assert descartado == ("descartado",)
+
+    verificado = conn.execute(
+        "SELECT estado_verificacion FROM organizaciones_autoridades "
+        "WHERE id_organizacion = 'ORG_0002' AND identificador_externo = 'Q775376'"
+    ).fetchone()
+    assert verificado == ("verificado",)
 
 
 def test_relaciones_grafo_lod_no_tiene_columna_ano_duplicada(conn):

@@ -89,6 +89,24 @@ Hallazgo adicional de esta verificación: `REL_314` (`CAR_0017 --crm:P14i_perfor
 
 → **Tratamiento**: ver `[1.4.0]` en `CHANGELOG.md` y `MODELO_ENTIDAD_RELACION.md` completo — unificación de las 7 tablas en `actividades` + extensiones, nuevas tablas de unión para cada campo `\|` listado arriba, `personas_identificadores`, eliminación de `exposiciones_curadurias.ano`, y derivación automática verificada (15%, no 43%) de `relaciones_grafo_lod`.
 
+## 10. Wikidata QIDs fabricados/erróneos y falta de estado de verificación (hallazgo durante la comparativa con `coleccion_maturana`, 21/12/2026)
+
+`DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md` comparó este dataset contra el esquema 3FN de `coleccion_maturana` (37 tablas, mismo dominio: colecciones/trayectorias de arte del siglo XIX-XX) y encontró que ese proyecto hermano ya resuelve algo que este dataset no tenía: cada identificador externo (`personas_autoridades`, `organizaciones_autoridades`) lleva un `estado_verificacion` (`verificado`/`sin_verificar`/`descartado`) — es decir, declara explícitamente si alguien comprobó el dato contra la fuente, en vez de asumir que todo `wikidata_id` poblado es correcto. Este dataset no tenía ese campo: `personas.wikidata_id` (22/43), `personas.orcid` (39/43, 35 de ellas sentinela `[N/A]`), `organizaciones.wikidata_id` (37/44) y `lugares.wikidata_id`/`geonames_id` (53/65, 57/65) se cargaban como si todos estuvieran verificados, sin distinción.
+
+Al revisar por duplicados antes de adoptar el patrón de Maturana (mismo criterio que ya detectó `ORG_0038`/`DIG_0006` en la Fase 2: un ID repetido es indicio de error, no de coincidencia), aparecieron **2 pares de QIDs duplicados en `lugares.wikidata_id`**: `Q232438` (`LOC_0003` y `LOC_0048`) y `Q2931448` (`LOC_0022` y `LOC_0030`). Sumado al QID ya señalado en el diagnóstico comparativo (`Q1138865`, compartido por `ORG_0002` y `LOC_0001`), se verificaron **los 4 en vivo contra la API pública de Wikidata** (`https://www.wikidata.org/w/api.php` y `/wiki/Special:EntityData/{QID}.json`, mismo método que ya había detectado `Q5918342` en `[1.3.0]` §8.1):
+
+| QID descartado | Label real (Wikidata) | Descripción (Wikidata) | Filas afectadas |
+|---|---|---|---|
+| `Q1138865` | Cranes | banda musical (instance of Q215380) | `ORG_0002` (MNBA), `LOC_0001` (sede MNBA) |
+| `Q232438` | unión gap (gap junction) | término de biología celular | `LOC_0003`, `LOC_0048` |
+| `Q2931448` | CHMP-FM | estación de radio de Montreal | `LOC_0022`, `LOC_0030` |
+
+De los 4, solo `Q1138865` tenía reemplazo verificable: `Q775376` ("Museo Nacional de Bellas Artes"), confirmado cruzando contra el registro ya verificado de la misma institución en `coleccion_maturana/data/3fn/organizaciones_autoridades.csv` (`ORG_0000001`, verificado allí el 2026-12-15). `Q232438` y `Q2931448` quedan **descartados sin reemplazo** — no hay evidencia suficiente para adivinar el QID correcto de `LOC_0003`/`LOC_0048`/`LOC_0022`/`LOC_0030`, así que se marcan `pendiente de revisión humana` en vez de inventar un valor (mismo criterio que `EXP_0006` en §8 y `EXP_DESACATOS` en §9.1).
+
+**Limitación honesta, no resuelta en esta pasada**: tras estas 4 verificaciones más una quinta (`Q775376`), la API de Wikidata empezó a responder `403 Forbidden` y luego `429 Too Many Requests` a este contenedor, incluso tras esperas de 45-60s y reintentos individuales. Esto impidió verificar en vivo el resto de los ~78 QIDs distintos del dataset (`personas`, `organizaciones`, `lugares`). **No se afirma que el resto esté verificado**: toda fila migrada que no está en la tabla de arriba queda con `estado_verificacion='sin_verificar'` en las nuevas tablas de autoridades (§ siguiente), que es el estado honesto — no "verificado" por omisión, ni "descartado" sin evidencia.
+
+→ **Tratamiento** (ver `CHANGELOG.md [1.5.0]` y `MODELO_ENTIDAD_RELACION.md`): se creó `personas_autoridades`/`organizaciones_autoridades`/`lugares_autoridades`, adaptando el patrón de Maturana (tabla separada por entidad, en vez de columnas directas, para soportar historial: un identificador descartado convive con su reemplazo verificado en la misma tabla, algo que una columna directa no permite sin perder el valor anterior). Un índice único parcial (`WHERE estado_verificacion <> 'descartado'`) garantiza como máximo un identificador *vigente* por entidad y fuente, aunque pueda haber varios *históricos* (descartados). `wikidata_id`/`orcid`/`geonames_id` salieron de `personas`/`organizaciones`/`lugares` como columnas directas; `SQLiteReader.read_all_sheets()` los reconstruye por `LEFT JOIN` implícito (diccionario en memoria) excluyendo las filas `descartado`, para que el grafo final siga mostrando el identificador vigente de cada entidad sin que el pipeline tenga que conocer el detalle de la tabla de autoridades.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

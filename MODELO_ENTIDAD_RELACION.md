@@ -1,6 +1,6 @@
 # Modelo entidad-relación formal — `jaime-cuevas-cv`
 
-Este documento formaliza, con cardinalidades explícitas y cruce a CIDOC-CRM, el esquema `db/schema.sql` v2 (ver `CHANGELOG.md [1.4.0]`). Reemplaza la descripción informal que hasta `[1.3.0]` solo decía "11 tablas de entidad + 3 de unión" sin cardinalidades ni clases CRM nombradas — hueco señalado en `BIBLIOGRAFIA_FUNDAMENTOS.md §2.1/§3.4` y en el pedido explícito del usuario que originó esta versión.
+Este documento formaliza, con cardinalidades explícitas y cruce a CIDOC-CRM, el esquema `db/schema.sql` (ver `CHANGELOG.md [1.4.0]` y, para las tablas de autoridades externas añadidas después, `[1.5.0]`). Reemplaza la descripción informal que hasta `[1.3.0]` solo decía "11 tablas de entidad + 3 de unión" sin cardinalidades ni clases CRM nombradas — hueco señalado en `BIBLIOGRAFIA_FUNDAMENTOS.md §2.1/§3.4` y en el pedido explícito del usuario que originó esta versión.
 
 Metodología: cada tabla y cardinalidad de este documento se verificó contra `db/schema.sql` y contra consultas reales a `db/jaime_cuevas.db` (ver `AUDITORIA_DATASET_2026-12-21.md §9` para las cifras que motivaron la reestructuración), no se dedujo solo de los nombres de columna.
 
@@ -16,9 +16,12 @@ Las 7 tablas de "evento biográfico" (`formacion_academica`, `trayectoria_labora
 erDiagram
     PERSONAS ||--o{ ACTIVIDADES : "P14_carried_out_by"
     PERSONAS ||--o{ PERSONAS_IDENTIFICADORES : "tiene"
+    PERSONAS ||--o{ PERSONAS_AUTORIDADES : "P1_is_identified_by (wikidata/orcid)"
     ORGANIZACIONES ||--o{ ACTIVIDADES : "asociada a (rol_organizacion)"
     ORGANIZACIONES ||--o{ LUGARES : "parent_org_id"
+    ORGANIZACIONES ||--o{ ORGANIZACIONES_AUTORIDADES : "P1_is_identified_by (wikidata)"
     LUGARES ||--o{ ACTIVIDADES_LUGARES : "es el lugar de"
+    LUGARES ||--o{ LUGARES_AUTORIDADES : "P1_is_identified_by (wikidata/geonames)"
     TIPOS_ACTIVIDAD ||--o{ ACTIVIDADES : "clasifica"
     TESAURO_CONCEPTOS ||--o{ TESAURO_CONCEPTOS_ALT_LABELS : "skos:altLabel"
     TESAURO_CONCEPTOS |o--o{ EVENTOS_GEOGRAFICOS_CONCEPTOS : "resuelve (opcional)"
@@ -48,8 +51,9 @@ erDiagram
 |---|---|---|
 | `personas` | `E21_Person` | `tipo_agente` es un `E55_Type` en texto controlado (`CHECK`, no tabla aparte: 9 valores, sin crecimiento previsto) |
 | `personas_identificadores` | `P1_is_identified_by` → `E42_Identifier` | une `linkedin_url`/`academia_edu_url`/`google_scholar_url`/`arteinformado_url`/`github_url` (antes 5 columnas, grupo repetido en 98% de las filas) |
+| `personas_autoridades` / `organizaciones_autoridades` / `lugares_autoridades` | `P1_is_identified_by` → `E42_Identifier`, con `E13_Attribute_Assignment` implícito en `estado_verificacion` (quién/cuándo se comprobó el identificador) | reemplazan `personas.wikidata_id`/`orcid`, `organizaciones.wikidata_id`, `lugares.wikidata_id`/`geonames_id` como columnas directas (`[1.5.0]`, adaptando el patrón `*_autoridades` de `coleccion_maturana`); permiten conservar un identificador `descartado` junto a su reemplazo `verificado`, algo que una columna directa no soporta sin perder el valor anterior — ver `DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md` y `AUDITORIA_DATASET_2026-12-21.md §10` |
 | `organizaciones` | `E74_Group` (o `E40_Legal_Body` si se requiere persona jurídica) | `ciudad`/`pais` se mantienen como atributo descriptivo simple, no como FK a `lugares` — ver decisión en §5 |
-| `lugares` | `E53_Place` | `wikidata_id` → `P1_is_identified_by` |
+| `lugares` | `E53_Place` | identificadores externos en `lugares_autoridades`, no como columna directa (ver fila de arriba) |
 | `tesauro_conceptos` / `tesauro_conceptos_alt_labels` | `E55_Type` / `skos:Concept`, `skos:prefLabel`, `skos:altLabel` | primera vez que `terminos_alternativos` es realmente multivaluado en SKOS, no una celda `\|`-separada |
 | `tipos_actividad` | `E55_Type` aplicado a `E7_Activity` | vocabulario cerrado, mismo patrón que `predicados_permitidos` |
 | `actividades` | `E7_Activity` | `id_agente`→`P14_carried_out_by`; `id_organizacion`+`rol_organizacion`→`P14_carried_out_by`/`P11_had_participant` según rol; `periodo_inicio`/`periodo_fin`→`P4_has_time-span` (EDTF); `titulo`→`P102_has_title`; `id_organizacion` nulo + `institucion_libre`→ mismo patrón `nombre_libre` ya usado (texto libre documentado, nunca descartado) |
@@ -84,3 +88,9 @@ Resultado verificado: **47/324 filas (15%) se derivan automáticamente** (nunca 
 - **`organizaciones.ciudad`/`pais` no pasan a FK de `lugares`**: 9 de 44 organizaciones no tienen fila propia en `lugares`; forzar la FK perdería ese dato sin un beneficio real medible. Se mantienen como atributo descriptivo simple de la organización.
 - **`personas.tipo_agente` no pasa a tabla de unión**: son 9 valores, ninguno multivaluado (0% con `\|`). Un `CHECK` cerrado da la misma protección contra variantes de grafía que una tabla, con mucho menos aparato.
 - **`organizaciones.tipo_institucion`**: 1 sola fila de 44 tenía `\|`; se corrigió esa fila a mano en vez de construir una tabla de unión para un caso aislado.
+
+## 6. Tablas de autoridades externas (`[1.5.0]`): adaptación, no copia literal, del patrón de `coleccion_maturana`
+
+`personas_autoridades`/`organizaciones_autoridades`/`lugares_autoridades` generalizan, a las tres entidades con identificador externo de este proyecto, el patrón que `coleccion_maturana` usa solo para `personas`/`organizaciones` (su `lugares` mantiene columnas directas + un `CHECK` que exige fecha de consulta). Se optó por la tabla separada también para `lugares` porque aquí **sí hay historial real que conservar**: la verificación en vivo de `[1.5.0]` descartó 4 QIDs y reemplazó 1, y una columna directa habría obligado a elegir entre perder el valor descartado (sin registro de qué se descartó y por qué) o mantenerlo en un campo de texto libre sin estructura.
+
+**Diferencia explícita con Maturana, no presente en su esquema verbatim**: se añadió un índice único parcial (`ux_*_autoridades_vigente`, `WHERE estado_verificacion <> 'descartado'`) para que la base de datos misma garantice como máximo un identificador *vigente* por entidad+fuente — Maturana confía en convención/reportes para esa misma invariante en vez de un `CONSTRAINT`. Se documenta esta diferencia para que quede claro que no es un error de transcripción del esquema de Maturana, sino una decisión deliberada de este proyecto.

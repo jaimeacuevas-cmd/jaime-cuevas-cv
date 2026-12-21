@@ -106,3 +106,25 @@ def test_per_0001_jaime_esta_en_el_grafo_y_conectado(grafo_completo):
 
     conexiones = [l for l in links if l["source"] == "PER_0001" or l["target"] == "PER_0001"]
     assert conexiones, "PER_0001 (Jaime) no tiene ninguna conexión en el grafo completo"
+
+
+def test_autoridades_externas_e_identificadores_llegan_al_grafo(grafo_completo):
+    """Regresión: al mover orcid/wikidata_id/geonames_id/linkedin_url/etc. a
+    personas_autoridades/organizaciones_autoridades/lugares_autoridades/
+    personas_identificadores (DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md
+    §5), SQLiteReader.read_all_sheets() debía reconstruirlos en el join de
+    salida; sin eso, el grafo final perdía estos datos en silencio."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+
+    jaime = nodes["PER_0001"]
+    assert jaime["orcid"] == "0000-0002-2563-6676"
+    assert jaime["urls"]["linkedin"] is not None
+    assert jaime["urls"]["academia"] is not None
+
+    mnba_org = nodes["ORG_0002"]
+    assert mnba_org["wikidata"] == "Q775376", (
+        "ORG_0002 debe exponer el QID verificado (Q775376), no el descartado (Q1138865)"
+    )
+
+    mnba_loc = nodes["LOC_0001"]
+    assert mnba_loc["wikidata"] == "Q775376"

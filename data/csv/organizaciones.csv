@@ -1,45 +1,45 @@
-id_organizacion,sigla,nombre_oficial,tipo_institucion,ciudad,pais,url_oficial,wikidata_id
-ORG_0001,MAC,Museo de Arte Contemporáneo,Museo Universitario,Santiago,Chile,https://mac.uchile.cl,Q3329153
-ORG_0002,MNBA,Museo Nacional de Bellas Artes,Museo Nacional,Santiago,Chile,https://www.mnba.gob.cl,Q1138865
-ORG_0003,UCH,Universidad de Chile,Universidad Estatal,Santiago,Chile,https://uchile.cl,Q232438
-ORG_0004,UAI,Universidad Adolfo Ibáñez,Universidad Privada,Santiago,Chile,https://uai.cl,Q1465225
-ORG_0005,UB,Universitat de Barcelona,Universidad Pública,Barcelona,España,https://ub.edu,Q219615
-ORG_0006,CNCR,Centro Nacional de Conservación y Restauración,Centro Técnico de Restauración,Santiago,Chile,https://www.cncr.gob.cl,Q5761404
-ORG_0007,SERPAT,Servicio Nacional del Patrimonio Cultural,Servicio Público Estatal,Santiago,Chile,https://www.patrimoniocultural.gob.cl,Q96475737
-ORG_0008,MINCAP,"Ministerio de las Culturas, las Artes y el Patrimonio",Ministerio de Estado,Santiago,Chile,https://www.cultura.gob.cl,Q50682283
-ORG_0009,UAH,Universidad Alberto Hurtado,Universidad Privada,Santiago,Chile,https://uahurtado.cl,Q7894229
-ORG_0010,USACH,Universidad de Santiago de Chile (IDEA),Universidad Estatal,Santiago,Chile,https://usach.cl,Q1138767
-ORG_0011,MAPA,Museo de Arte Popular Americano Tomás Lago,Museo Universitario,Santiago,Chile,https://mapa.uchile.cl,Q6034177
-ORG_0012,MSSA,Museo de la Solidaridad Salvador Allende,Museo de Arte Contemporáneo y Memoria,Santiago,Chile,https://mssa.cl,Q6034346
-ORG_0013,MECD_ES,"Ministerio de Educación, Cultura y Deporte (España)",Ministerio de Estado,Madrid,España,https://www.cultura.gob.es,Q3315363
-ORG_0014,MICIU_ES,"Ministerio de Ciencia, Innovación y Universidades (España)",Ministerio de Estado,Madrid,España,https://www.universidades.gob.es,Q54865181
-ORG_0015,HARVARD,Harvard University,Universidad Privada,"Cambridge, MA",Estados Unidos,https://harvard.edu,Q13371
-ORG_0016,TYPA,Fundación TyPA (Teoría y Práctica de las Artes),Fundación Cultural,Buenos Aires,Argentina,https://typa.org.ar,
-ORG_0017,WIKIMEDIA_AR,Wikimedia Argentina,Capítulo Wikimedia,Buenos Aires,Argentina,https://wikimedia.org.ar,Q328
-ORG_0018,MALI,Museo de Arte de Lima,Museo de Arte,Lima,Perú,https://mali.pe,Q6940540
-ORG_0019,PINACOTECA_SP,Pinacoteca do Estado de São Paulo,Museo de Arte,São Paulo,Brasil,https://pinacoteca.org.br,Q1464673
-ORG_0020,MPBA_FR,Museo Provincial de Bellas Artes Franklin Rawson,Museo Provincial,San Juan,Argentina,https://museofranklinrawson.org,Q16609935
-ORG_0021,UNSAM_TAREA,"IIPC-TAREA, Universidad Nacional de San Martín",Instituto de Investigación en Patrimonio,Buenos Aires,Argentina,https://unsam.edu.ar/tarea,Q7894297
-ORG_0022,LOM,LOM Ediciones,Editorial Independiente,Santiago,Chile,https://lom.cl,Q5961605
-ORG_0023,CCE_GUATEMALA,Centro Cultural de España en Guatemala,Centro Cultural AECID,Ciudad de Guatemala,Guatemala,https://cceguatemala.org,Q5761159
-ORG_0024,M100,Centro Cultural Matucana 100,Centro Cultural,Santiago,Chile,https://m100.cl,Q5763160
-ORG_0025,CCU,Corporación Cultural CCU,Corporación Privada,Santiago,Chile,https://ccuenelarte.cl,Q2931448
-ORG_0026,MMDH,Museo de la Memoria y los Derechos Humanos,Museo de Memoria,Santiago,Chile,https://museodelamemoria.cl,Q2006767
-ORG_0027,M_LINARES,Museo de Arte y Artesanía de Linares,Museo Regional SERPAT,Linares,Chile,https://www.museodelinares.gob.cl,Q6033842
-ORG_0028,PINACOTECA_UDEC,Pinacoteca Universidad de Concepción (Casa del Arte),Museo Universitario,Concepción,Chile,https://pinacoteca.udec.cl,Q5047879
-ORG_0029,BND_BN,Biblioteca Nacional Digital / Biblioteca Nacional de Chile,Biblioteca Nacional SERPAT,Santiago,Chile,https://www.bibliotecanacionaldigital.gob.cl,Q2478544
-ORG_0030,UNIFESP,Universidade Federal de São Paulo,Universidad Pública,São Paulo,Brasil,https://unifesp.br,Q1142270
-ORG_0031,UBA_CAIA,CAIA / Universidad de Buenos Aires,Centro de Investigación,Buenos Aires,Argentina,https://caia.org.ar,Q193798
-ORG_0032,UNMDP,Universidad Nacional de Mar del Plata,Universidad Pública,Mar del Plata,Argentina,https://mdp.edu.ar,Q3551676
-ORG_0033,PUC,Pontificia Universidad Católica de Chile,Universidad Privada Tradicional,Santiago,Chile,https://uc.cl,Q287900
-ORG_0034,UNAB,Universidad Andrés Bello,Universidad Privada,Santiago,Chile,https://unab.cl,Q7894220
-ORG_0035,CENFOTO_UDP,"CENFOTO, Universidad Diego Portales",Centro de Patrimonio Fotográfico,Santiago,Chile,https://cenfoto.udp.cl,Q50682284
-ORG_0036,IMCR,Instituto Mexicano de Curaduría y Restauración,Instituto de Especialización,Ciudad de México,México,https://imcr.mx,
-ORG_0037,ISUCH,"Instituto de Estudios Secundarios, Facultad de Artes UCH",Colegio Experimental de Artes,Santiago,Chile,https://isuch.uchile.cl,
-ORG_0038,,PUDU. Cultural Data Lab,Laboratorio,Santiago,Chile,https://pudu.cl,
-ORG_0039,MNSC_MEX,Museo Nacional de San Carlos,Museo Nacional de Arte,Ciudad de México,México,https://mnsancarlos.inba.gob.mx,Q6940509
-ORG_0040,ICG,Isabel Croxatto Galería,Galería de Arte Contemporáneo,Santiago (Vitacura),Chile,https://isabelcroxattogaleria.com,
-ORG_0041,CECAL_UDEC,CECAL UdeC - Centro de Extensión Cultural Alfonso Lagos (Universidad de Concepción),Centro de Extensión Universitario,Chillán (Región de Ñuble),Chile,https://cecal.udec.cl,Q113665601
-ORG_0042,MUSAC,MUSAC - Museo de Arte Contemporáneo de Castilla y León,Museo de Arte Contemporáneo,León,España,https://musac.es,Q1398246
-ORG_0043,PDA,Promoción del Arte,Departamento / Área Ministerial,Madrid,España,,
-ORG_0044,ISL,Instituto de Seguridad Laboral,Organismo Gubernamental,Santiago,Chile,https://isl.gob.cl,
+id_organizacion,sigla,nombre_oficial,tipo_institucion,ciudad,pais,url_oficial
+ORG_0001,MAC,Museo de Arte Contemporáneo,Museo Universitario,Santiago,Chile,https://mac.uchile.cl
+ORG_0002,MNBA,Museo Nacional de Bellas Artes,Museo Nacional,Santiago,Chile,https://www.mnba.gob.cl
+ORG_0003,UCH,Universidad de Chile,Universidad Estatal,Santiago,Chile,https://uchile.cl
+ORG_0004,UAI,Universidad Adolfo Ibáñez,Universidad Privada,Santiago,Chile,https://uai.cl
+ORG_0005,UB,Universitat de Barcelona,Universidad Pública,Barcelona,España,https://ub.edu
+ORG_0006,CNCR,Centro Nacional de Conservación y Restauración,Centro Técnico de Restauración,Santiago,Chile,https://www.cncr.gob.cl
+ORG_0007,SERPAT,Servicio Nacional del Patrimonio Cultural,Servicio Público Estatal,Santiago,Chile,https://www.patrimoniocultural.gob.cl
+ORG_0008,MINCAP,"Ministerio de las Culturas, las Artes y el Patrimonio",Ministerio de Estado,Santiago,Chile,https://www.cultura.gob.cl
+ORG_0009,UAH,Universidad Alberto Hurtado,Universidad Privada,Santiago,Chile,https://uahurtado.cl
+ORG_0010,USACH,Universidad de Santiago de Chile (IDEA),Universidad Estatal,Santiago,Chile,https://usach.cl
+ORG_0011,MAPA,Museo de Arte Popular Americano Tomás Lago,Museo Universitario,Santiago,Chile,https://mapa.uchile.cl
+ORG_0012,MSSA,Museo de la Solidaridad Salvador Allende,Museo de Arte Contemporáneo y Memoria,Santiago,Chile,https://mssa.cl
+ORG_0013,MECD_ES,"Ministerio de Educación, Cultura y Deporte (España)",Ministerio de Estado,Madrid,España,https://www.cultura.gob.es
+ORG_0014,MICIU_ES,"Ministerio de Ciencia, Innovación y Universidades (España)",Ministerio de Estado,Madrid,España,https://www.universidades.gob.es
+ORG_0015,HARVARD,Harvard University,Universidad Privada,"Cambridge, MA",Estados Unidos,https://harvard.edu
+ORG_0016,TYPA,Fundación TyPA (Teoría y Práctica de las Artes),Fundación Cultural,Buenos Aires,Argentina,https://typa.org.ar
+ORG_0017,WIKIMEDIA_AR,Wikimedia Argentina,Capítulo Wikimedia,Buenos Aires,Argentina,https://wikimedia.org.ar
+ORG_0018,MALI,Museo de Arte de Lima,Museo de Arte,Lima,Perú,https://mali.pe
+ORG_0019,PINACOTECA_SP,Pinacoteca do Estado de São Paulo,Museo de Arte,São Paulo,Brasil,https://pinacoteca.org.br
+ORG_0020,MPBA_FR,Museo Provincial de Bellas Artes Franklin Rawson,Museo Provincial,San Juan,Argentina,https://museofranklinrawson.org
+ORG_0021,UNSAM_TAREA,"IIPC-TAREA, Universidad Nacional de San Martín",Instituto de Investigación en Patrimonio,Buenos Aires,Argentina,https://unsam.edu.ar/tarea
+ORG_0022,LOM,LOM Ediciones,Editorial Independiente,Santiago,Chile,https://lom.cl
+ORG_0023,CCE_GUATEMALA,Centro Cultural de España en Guatemala,Centro Cultural AECID,Ciudad de Guatemala,Guatemala,https://cceguatemala.org
+ORG_0024,M100,Centro Cultural Matucana 100,Centro Cultural,Santiago,Chile,https://m100.cl
+ORG_0025,CCU,Corporación Cultural CCU,Corporación Privada,Santiago,Chile,https://ccuenelarte.cl
+ORG_0026,MMDH,Museo de la Memoria y los Derechos Humanos,Museo de Memoria,Santiago,Chile,https://museodelamemoria.cl
+ORG_0027,M_LINARES,Museo de Arte y Artesanía de Linares,Museo Regional SERPAT,Linares,Chile,https://www.museodelinares.gob.cl
+ORG_0028,PINACOTECA_UDEC,Pinacoteca Universidad de Concepción (Casa del Arte),Museo Universitario,Concepción,Chile,https://pinacoteca.udec.cl
+ORG_0029,BND_BN,Biblioteca Nacional Digital / Biblioteca Nacional de Chile,Biblioteca Nacional SERPAT,Santiago,Chile,https://www.bibliotecanacionaldigital.gob.cl
+ORG_0030,UNIFESP,Universidade Federal de São Paulo,Universidad Pública,São Paulo,Brasil,https://unifesp.br
+ORG_0031,UBA_CAIA,CAIA / Universidad de Buenos Aires,Centro de Investigación,Buenos Aires,Argentina,https://caia.org.ar
+ORG_0032,UNMDP,Universidad Nacional de Mar del Plata,Universidad Pública,Mar del Plata,Argentina,https://mdp.edu.ar
+ORG_0033,PUC,Pontificia Universidad Católica de Chile,Universidad Privada Tradicional,Santiago,Chile,https://uc.cl
+ORG_0034,UNAB,Universidad Andrés Bello,Universidad Privada,Santiago,Chile,https://unab.cl
+ORG_0035,CENFOTO_UDP,"CENFOTO, Universidad Diego Portales",Centro de Patrimonio Fotográfico,Santiago,Chile,https://cenfoto.udp.cl
+ORG_0036,IMCR,Instituto Mexicano de Curaduría y Restauración,Instituto de Especialización,Ciudad de México,México,https://imcr.mx
+ORG_0037,ISUCH,"Instituto de Estudios Secundarios, Facultad de Artes UCH",Colegio Experimental de Artes,Santiago,Chile,https://isuch.uchile.cl
+ORG_0038,,PUDU. Cultural Data Lab,Laboratorio,Santiago,Chile,https://pudu.cl
+ORG_0039,MNSC_MEX,Museo Nacional de San Carlos,Museo Nacional de Arte,Ciudad de México,México,https://mnsancarlos.inba.gob.mx
+ORG_0040,ICG,Isabel Croxatto Galería,Galería de Arte Contemporáneo,Santiago (Vitacura),Chile,https://isabelcroxattogaleria.com
+ORG_0041,CECAL_UDEC,CECAL UdeC - Centro de Extensión Cultural Alfonso Lagos (Universidad de Concepción),Centro de Extensión Universitario,Chillán (Región de Ñuble),Chile,https://cecal.udec.cl
+ORG_0042,MUSAC,MUSAC - Museo de Arte Contemporáneo de Castilla y León,Museo de Arte Contemporáneo,León,España,https://musac.es
+ORG_0043,PDA,Promoción del Arte,Departamento / Área Ministerial,Madrid,España,
+ORG_0044,ISL,Instituto de Seguridad Laboral,Organismo Gubernamental,Santiago,Chile,https://isl.gob.cl
