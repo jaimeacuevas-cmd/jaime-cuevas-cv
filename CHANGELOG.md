@@ -6,6 +6,32 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.3.0] - 2026-12-21
+
+### Added
+- **Migración del dataset maestro a SQLite 3FN** (`scripts/migrar_xlsx_a_sqlite.py`, `db/schema.sql`), a partir del diagnóstico de `AUDITORIA_DATASET_2026-12-21.md` y de la revisión bibliográfica de `BIBLIOGRAFIA_FUNDAMENTOS.md §2.6`. El `.xlsx` sigue siendo la interfaz de edición humana; `scripts/build.py` lo migra en cada ejecución a `db/jaime_cuevas.db` (no versionado) antes de construir el grafo.
+  - Claves foráneas reales con `ON DELETE RESTRICT` en vez de convención de nombres.
+  - Vocabulario cerrado de predicados RDF (`predicados_permitidos`) con FK desde `relaciones_grafo_lod`.
+  - Tablas de unión `publicaciones_autores`, `exposiciones_cocuradores`, `exposiciones_artistas` (1FN), con texto libre obligatorio cuando no hay `id_agente` que resuelva el nombre (ej.: coautores externos sin ficha propia).
+  - Tabla `eventos_geograficos` con FK polimórfica, reemplazando el bloque de 7 columnas geoespaciales copiado idéntico en 7 hojas.
+  - `data/reportes/*.csv`: evidencia de cada corrección automática, FK inválida, ID duplicado o nombre libre sin resolver — nada se descarta en silencio.
+- `scripts/etl/ingestion.py::SQLiteReader` y adaptación de `scripts/build.py`, `scripts/etl/transformation.py` (se simplifica `_transform_links`), `scripts/etl/validation.py` (`_check_predicate_vocabulary`, `_check_duplicate_columns`) y `scripts/etl/audit_checklist.py` (`_check_link_loss`).
+- Suite mínima de pruebas automatizadas (`tests/`, pytest) ejecutada en CI antes del pipeline ETL: 25 pruebas sobre el esquema 3FN y el pipeline completo.
+- Sección «Esquema SQLite (3FN)» en `DATA_DICTIONARY.md`.
+
+### Fixed
+- **93/324 relaciones (29%) de `Relaciones_Grafo_LOD` que se descartaban en silencio** por un desplazamiento de columna entre `predicado_cidoc` e `id_destino` → ahora 324/324 (0% de pérdida), corregido de forma 100% mecánica y verificada fila por fila.
+- **5 filas que perdían su año** por la columna gemela `ano`/`año` (226 filas adicionales tenían la duplicación sin pérdida real) → unificadas en `anio_edtf`.
+- **29 filas con grafía no canónica** del predicado (`crm:P129_is_subject_of` / `crm:P129_subject_of`) → unificadas a `crm:P129i_is_subject_of`.
+- **1 ubicación (`LOC_0065`) sin Wikidata detectado** porque el pipeline solo leía `wikidata_id` y no su columna gemela `wikidata` → recuperado.
+- **5 ubicaciones marcadas incorrectamente como "sede primaria"** por un valor de `precision_type` desplazado a la columna `is_user_primary` → corregido.
+
+### Known issues (documentadas, no resueltas en esta versión)
+- `ORG_0038` identifica a dos organizaciones distintas («PUDU. Cultural Data Lab» e «Instituto de Seguridad Laboral») y `DIG_0006` tiene una segunda fila con columnas desplazadas que en realidad describe QUINSAC (ver `REL_310`). Ambos casos se excluyen deliberadamente de `db/jaime_cuevas.db` (nunca se elige una copia al azar) hasta que se corrijan a mano en el `.xlsx`; el detalle completo está en `AUDITORIA_DATASET_2026-12-21.md §8` y `data/reportes/ids_duplicados.csv`.
+- Se evaluó reemplazar el `.xlsx` por CSVs normalizados por tabla (una interfaz de edición ya en 1FN/2FN/3FN por diseño). Se decidió no hacerlo en esta versión: cambia la ergonomía de edición de Jaime, no solo el pipeline, y merece su propia discusión dedicada.
+
+---
+
 ## [1.2.0] - 2026-12-21
 
 ### Added

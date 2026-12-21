@@ -278,14 +278,64 @@ Estos archivos se generan automáticamente por `scripts/build.py`:
 
 ---
 
+## Esquema SQLite (3FN) — `db/schema.sql`
+
+Desde la migración documentada en `AUDITORIA_DATASET_2026-12-21.md` y
+`CHANGELOG.md [1.3.0]`, el `.xlsx` sigue siendo **la interfaz de edición
+humana**, pero deja de ser la fuente que lee el pipeline. Antes de
+transformar, `scripts/build.py` ejecuta `scripts/migrar_xlsx_a_sqlite.py`,
+que regenera `db/jaime_cuevas.db` (no versionado, ver `.gitignore`) contra
+un esquema en Tercera Forma Normal con:
+
+- **Claves foráneas reales** (`REFERENCES ... ON DELETE RESTRICT`), no solo
+  convención de nombres: `id_organizacion`, `id_agente`, `id_lugar_origen`,
+  `parent_org_id`, etc. se verifican con `PRAGMA foreign_key_check` en cada
+  migración y en `tests/test_esquema_sqlite.py`.
+- **Vocabulario cerrado de predicados** (`predicados_permitidos`, con FK
+  desde `relaciones_grafo_lod.predicado_cidoc`): un predicado fuera de esa
+  lista no puede insertarse — es lo que, a nivel de esquema, impide que
+  vuelva a pasar inadvertido el bug de columna desplazada que afectaba a
+  93/324 relaciones (auditoría §1).
+- **Tablas de unión** en vez de campos `|`-separados: `publicaciones_autores`,
+  `exposiciones_cocuradores`, `exposiciones_artistas` (auditoría §4). Cada
+  una admite un `id_agente` NULL con un valor de texto libre obligatorio,
+  para no perder ni inventar datos cuando el coautor/artista no tiene una
+  ficha en `personas` (caso real: solo 12/34 coautores de `Publicaciones`
+  calzan por nombre exacto con `Agentes_y_Artistas`).
+- **`eventos_geograficos`**: una sola tabla con FK polimórfica
+  (`tipo_entidad`, `id_entidad`) en vez del bloque de 7 columnas
+  geoespaciales copiado idéntico en 7 hojas (auditoría §5).
+- **Columnas gemelas colapsadas**: `anio_edtf` (ano/año, auditoría §2) y
+  `lugares.wikidata_id` (wikidata_id/wikidata, auditoría §6).
+
+`scripts/etl/ingestion.py::SQLiteReader` reconstruye desde esta base la
+misma forma de filas que el antiguo `ExcelReader` (mismo bloque geoespacial
+denormalizado, mismos campos `|`-separados), para que
+`scripts/etl/transformation.py::DataTransformer` no tenga que cambiar: lo
+único que cambia es que los datos ya llegan validados.
+
+Dos IDs quedaron detectados como duplicados y **excluidos deliberadamente**
+de la base hasta que se corrijan a mano en el `.xlsx` (nunca se elige una
+copia al azar): `ORG_0038` (dos organizaciones distintas con el mismo ID) y
+`DIG_0006` (una fila con columnas desplazadas que en realidad describe
+QUINSAC). Ver `data/reportes/ids_duplicados.csv` y auditoría §8.
+
+---
+
 ## Integridad Referencial
 
-Validaciones clave:
+Validaciones clave (ahora reales, no solo de convención — ver sección anterior):
 
-1. **FK en Relaciones_Grafo_LOD**: `id_origen` e `id_destino` deben existir
-2. **FK en Lugares**: `parent_org_id` debe ser válido ORG_NNNN o vacío
-3. **Unicidad**: Todos los IDs deben ser únicos dentro de su tipo
-4. **Secuencia**: IDs REL_NNNN son secuenciales sin gaps
+1. **FK en `relaciones_grafo_lod`**: `id_origen`/`id_destino` son texto libre
+   (relación polimórfica, no declarable en SQL puro) pero `predicado_cidoc`
+   sí tiene FK real contra `predicados_permitidos`.
+2. **FK en `lugares`**: `parent_org_id` tiene FK real contra `organizaciones`;
+   si no existe o es ambiguo, se guarda `NULL` y se documenta en
+   `data/reportes/fk_invalida.csv` (nunca se inventa un valor).
+3. **Unicidad**: cada tabla tiene su ID como `PRIMARY KEY`; un ID duplicado
+   en el `.xlsx` se detecta y ambas copias se excluyen (ver arriba).
+4. **Secuencia**: los IDs `REL_NNNN` no necesitan ser secuenciales sin gaps;
+   lo único que se exige es que `id_relacion` sea único.
 
 ---
 
@@ -294,11 +344,17 @@ Validaciones clave:
 ### Build Validation
 ```bash
 python3 scripts/build.py
+# Regenera primero db/jaime_cuevas.db desde el .xlsx y luego el grafo.
 # Esperado:
-# ✓ 274 nodes
-# ✓ 265 links
-# ✓ <150 warnings
-# ✓ 0 errors
+# ✓ PRAGMA foreign_key_check sin violaciones
+# ✓ 0 relaciones de Relaciones_Grafo_LOD perdidas entre el grafo completo y el filtrado
+# ✓ 0 predicados fuera del vocabulario permitido
+# ✓ AUDIT PASSED (0 issues)
+```
+
+```bash
+python3 -m pytest tests/ -v
+# 25 pruebas: esquema 3FN (FK, duplicados, vocabulario) + pipeline (0 pérdida, outputs no vacíos)
 ```
 
 ### Checks Automáticos
@@ -306,8 +362,10 @@ python3 scripts/build.py
 2. ✓ ORCID RFC format check
 3. ✓ Wikidata Q-ID validation (rechazo de sintéticos)
 4. ✓ Geographic coordinate bounds
-5. ✓ Referential integrity
-6. ✓ Duplicate detection
+5. ✓ Referential integrity (FK real en SQLite, no solo convención)
+6. ✓ Duplicate detection (a nivel de ID y de fila completa)
+7. ✓ Vocabulario cerrado de predicados (`_check_predicate_vocabulary`)
+8. ✓ Columnas gemelas/ambiguas que no deberían reaparecer (`_check_duplicate_columns`)
 
 ---
 
@@ -320,7 +378,8 @@ python3 scripts/build.py
 - **Wikidata**: https://www.wikidata.org/
 - **ORCID**: https://orcid.org/
 - **Revisión bibliográfica ampliada** (CIDOC-CRM, extensiones, Linked Art, VRA Core, Wikidata, SKOS, normalización de BBDD): ver [`BIBLIOGRAFIA_FUNDAMENTOS.md`](./BIBLIOGRAFIA_FUNDAMENTOS.md), construida a partir del catálogo por hash SHA-256 de la biblioteca privada `bibliografia_central` (`data/fuentes_del_proyecto.csv`).
+- **Auditoría y migración a SQLite 3FN**: ver [`AUDITORIA_DATASET_2026-12-21.md`](./AUDITORIA_DATASET_2026-12-21.md) (hallazgos y criterios de éxito) y `db/schema.sql`/`scripts/migrar_xlsx_a_sqlite.py` (implementación).
 
 ---
 
-*Versión: 1.1.0 - Actualizado: 2026-09-05*
+*Versión: 1.3.0 - Actualizado: 2026-12-21*

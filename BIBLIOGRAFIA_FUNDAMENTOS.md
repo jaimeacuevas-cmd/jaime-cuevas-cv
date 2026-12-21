@@ -54,10 +54,12 @@ Esta adopción **no mueve ni copia ningún archivo**: los originales siguen vivi
 
 ### 2.6 Fundamentos de bases de datos relacionales
 
-El dataset maestro (`data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx`) ya opera con convenciones relacionales (`ORG_NNNN`, `PER_NNNN` como claves foráneas; integridad referencial verificada según `DATA_DICTIONARY.md`). Tres materiales catalogados en `bibliografia_central/originales/06_marco_teorico_y_metodologia/bbdd/` dan base teórica formal a esa práctica ya existente:
+**Aplicado en `CHANGELOG.md [1.3.0]`**: el dataset maestro (`data/CV_Dataset_Maestro_Jaime_Cuevas.xlsx`, que sigue siendo la interfaz de edición humana) ya no depende solo de convención de nombres para su integridad referencial. `scripts/migrar_xlsx_a_sqlite.py` lo migra, en cada build, a un esquema en Tercera Forma Normal (`db/schema.sql`) con claves foráneas reales (`ON DELETE RESTRICT`), un vocabulario cerrado de predicados y tablas de unión para los campos antes aplanados — ver `AUDITORIA_DATASET_2026-12-21.md` para el diagnóstico y las cifras exactas. Los dos materiales que motivaron esto siguen siendo la base teórica de la implementación:
 
-- **El modelo relacional** y **el modelo entidad-relación** — permiten formalizar como diagrama ER las 12 hojas del dataset antes de seguir ampliándolas, haciendo explícitas las relaciones que hoy son solo convención de nombres.
-- **Normalización de bases de datos** — un checklist de 1FN–3FN aplicable directamente a `Relaciones_Grafo_LOD`, la hoja con más riesgo de redundancia a medida que el grafo crece (ya pasó de 215 a 265 enlaces en la versión 1.1.0 según `CHANGELOG.md`).
+- **El modelo relacional** y **el modelo entidad-relación** — formalizados ahora como el diagrama ER implícito en `db/schema.sql` (11 tablas de entidad + 3 de unión + `eventos_geograficos` + `relaciones_grafo_lod` + `predicados_permitidos`).
+- **Normalización de bases de datos** — el checklist de 1FN–3FN se aplicó directamente: 1FN resolvió los campos `|`-separados de coautores/co-curadores/artistas (auditoría §4) y el bloque geoespacial copiado en 7 hojas (auditoría §5); 3FN resolvió las columnas gemelas `ano`/`año` y `wikidata_id`/`wikidata` (auditoría §2 y §6) y el predicado fuera de vocabulario que descartaba en silencio el 29% de `Relaciones_Grafo_LOD` (auditoría §1).
+
+Pendiente, evaluado pero fuera de esta migración por decisión explícita: reemplazar el `.xlsx` por CSVs normalizados por tabla como interfaz de edición (ver discusión de la sesión que cerró esta fase) — queda como propuesta para una instancia dedicada, porque cambia la ergonomía de edición de Jaime, no solo el pipeline.
 
 ## 3. Recomendaciones priorizadas
 
