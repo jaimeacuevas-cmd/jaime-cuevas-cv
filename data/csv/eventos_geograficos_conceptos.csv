@@ -1,20 +1,20 @@
 id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
-1,1,,Polo de conocimiento
-2,1,,Especialización digital
+1,1,VOC_0051,Polo de conocimiento
+2,1,VOC_0035,Especialización digital
 3,2,,Homologación
 4,2,,Inserción europea
 5,3,,Especialización crítica
 6,3,,Estudios visuales
 7,4,,Formación fundacional
-8,5,,Políticas públicas
+8,5,VOC_0052,Políticas públicas
 9,5,,Gestión estatal
-10,6,,Diplomacia cultural
+10,6,VOC_0031,Diplomacia cultural
 11,6,,Relaciones internacionales
 12,7,,Museología crítica
 13,7,,Mediación
 14,8,,Práctica curatorial
 15,8,,Conservación preventiva
-16,9,,Logística patrimonial
+16,9,VOC_0044,Logística patrimonial
 17,9,,Seguros y montajes
 18,10,VOC_0005,Decolonialidad
 19,10,,Redes latinoamericanas
@@ -27,22 +27,22 @@ id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
 26,15,,Género
 27,16,,Seguridad y prevención laboral
 28,17,,Investigación patrimonial
-29,17,,Catalogación
-30,17,,Conservación
+29,17,VOC_0024,Catalogación
+30,17,VOC_0027,Conservación
 31,18,,Financiamiento y políticas públicas
 32,19,,Arbitraje académico
 33,19,,Redes de conocimiento
-34,20,,Formación
+34,20,VOC_0037,Formación
 35,20,,Difusión de imaginarios
-36,21,,Plataforma editorial
-37,21,,Circulación de imagen
+36,21,VOC_0049,Plataforma editorial
+37,21,VOC_0025,Circulación de imagen
 38,22,,Museografía
-39,22,,Redes conceptuales
+39,22,VOC_0054,Redes conceptuales
 40,23,,Pedagogía institucional
 41,24,,Archivo y memoria política
-42,25,,Catalogación
-43,25,,Identidad material
-44,26,,Conservación
+42,25,VOC_0024,Catalogación
+43,25,VOC_0042,Identidad material
+44,26,VOC_0027,Conservación
 45,26,,Monumentos Nacionales
 46,27,,Formación inicial
 47,27,,Discipulaje académico
@@ -52,117 +52,117 @@ id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
 51,29,,Circulación regional
 52,29,,Patrimonio visual
 53,30,,Investigación artística
-54,30,,Catalogación
+54,30,VOC_0024,Catalogación
 55,30,,Plataforma digital
 56,30,,Circulación transnacional
 57,31,,Gestión de proyectos
-58,31,,Logística patrimonial
+58,31,VOC_0044,Logística patrimonial
 59,32,,Estrategia digital nacional
-60,32,,Políticas públicas
-61,33,,Formación
+60,32,VOC_0052,Políticas públicas
+61,33,VOC_0037,Formación
 62,33,,Historia del arte
 63,33,,Curaduría
-64,34,,Red transnacional
-65,34,,Mercado del arte
+64,34,VOC_0053,Red transnacional
+65,34,VOC_0046,Mercado del arte
 66,35,,Desarmar imaginarios hegemónicos
-67,35,,Subalternidad
+67,35,VOC_0055,Subalternidad
 68,36,,Memoria política
 69,36,,Exilio y territorio
 70,37,,Redes gremiales
 71,37,,Asociatividad
-72,38,,Descolonización de la mirada
+72,38,VOC_0030,Descolonización de la mirada
 73,38,,Canon hegemónico
-74,39,,Espacio y territorio
+74,39,VOC_0034,Espacio y territorio
 75,39,,Antimonumentalidad
 76,40,,Gestión de archivo
-77,40,,Plataforma emergente
-78,41,,Subalternidad
+77,40,VOC_0050,Plataforma emergente
+78,41,VOC_0055,Subalternidad
 79,41,,Deconstrucción de imaginarios
-80,42,,Institucionalización del arte
+80,42,VOC_0043,Institucionalización del arte
 81,42,,Discurso hegemónico
-82,43,,Red transnacional
+82,43,VOC_0053,Red transnacional
 83,43,,Atribuciones
-84,44,,Mercado del arte
+84,44,VOC_0046,Mercado del arte
 85,44,,Circulación de copias
-86,45,,Geografía del coleccionismo
-87,45,,Trazabilidad
-88,46,,Estéticas del poder
-89,46,,Subalternidad
+86,45,VOC_0038,Geografía del coleccionismo
+87,45,VOC_0056,Trazabilidad
+88,46,VOC_0036,Estéticas del poder
+89,46,VOC_0055,Subalternidad
 90,47,,Alteridad indígena
 91,47,,Discurso civilizatorio
-92,48,,Agencia femenina
+92,48,VOC_0023,Agencia femenina
 93,48,,Redes de sociabilidad
 94,49,,Frontera y colonialismo
 95,49,,Alteridad patagónica
-96,50,,Plataforma editorial
-97,50,,Circulación de imagen
-98,51,,Subalternidad
+96,50,VOC_0049,Plataforma editorial
+97,50,VOC_0025,Circulación de imagen
+98,51,VOC_0055,Subalternidad
 99,51,,Perspectiva de género
 100,52,,Exhibición internacional
 101,52,,Zona de contacto
 102,53,,Logística territorial
-103,53,,Descentralización
-104,54,,Trazabilidad territorial
+103,53,VOC_0028,Descentralización
+104,54,VOC_0057,Trazabilidad territorial
 105,54,,Frontera
 106,55,,Riesgo y conservación
 107,55,,Logística urbana
 108,56,,Articulación interinstitucional
-109,57,,Geografía del coleccionismo privado
-110,58,,Trazabilidad territorial
+109,57,VOC_0039,Geografía del coleccionismo privado
+110,58,VOC_0057,Trazabilidad territorial
 111,58,,Borde periurbano
-112,59,,Geografía del coleccionismo privado
-113,60,,Geografía del coleccionismo privado
-114,61,,Geografía del coleccionismo privado
-115,62,,Geografía del coleccionismo privado
-116,63,,Trazabilidad territorial
-117,64,,Descentralización
-118,64,,Coleccionismo regional
-119,65,,Descentralización
-120,65,,Coleccionismo regional
-121,66,,Geografía radical
+112,59,VOC_0039,Geografía del coleccionismo privado
+113,60,VOC_0039,Geografía del coleccionismo privado
+114,61,VOC_0039,Geografía del coleccionismo privado
+115,62,VOC_0039,Geografía del coleccionismo privado
+116,63,VOC_0057,Trazabilidad territorial
+117,64,VOC_0028,Descentralización
+118,64,VOC_0026,Coleccionismo regional
+119,65,VOC_0028,Descentralización
+120,65,VOC_0026,Coleccionismo regional
+121,66,VOC_0041,Geografía radical
 122,66,,Desjerarquización del arte
 123,66,,Coleccionismo decolonial
 124,67,,Asociatividad y mutualismo artístico
-125,68,,Descolonización de la mirada
+125,68,VOC_0030,Descolonización de la mirada
 126,68,,Canon
-127,69,,Espacio y territorio
-128,69,,Geografía radical
-129,70,,Micropolítica urbana
+127,69,VOC_0034,Espacio y territorio
+128,69,VOC_0041,Geografía radical
+129,70,VOC_0047,Micropolítica urbana
 130,70,VOC_0016,Espacio practicado
-131,71,,Memoria social
+131,71,VOC_0045,Memoria social
 132,71,,Derechos Humanos
-133,72,,Descentralización institucional
-134,72,,Plataforma emergente
-135,73,,Redes conceptuales
+133,72,VOC_0029,Descentralización institucional
+134,72,VOC_0050,Plataforma emergente
+135,73,VOC_0054,Redes conceptuales
 136,73,,Arte conceptual
-137,74,,Descentralización
-138,74,,Eje Sur
-139,75,,Descentralización
-140,75,,Eje Sur
-141,76,,Descentralización
-142,76,,Eje Sur
-143,77,,Descentralización
-144,77,,Eje Sur
-145,78,,Descentralización
-146,78,,Eje Sur
+137,74,VOC_0028,Descentralización
+138,74,VOC_0032,Eje Sur
+139,75,VOC_0028,Descentralización
+140,75,VOC_0032,Eje Sur
+141,76,VOC_0028,Descentralización
+142,76,VOC_0032,Eje Sur
+143,77,VOC_0028,Descentralización
+144,77,VOC_0032,Eje Sur
+145,78,VOC_0028,Descentralización
+146,78,VOC_0032,Eje Sur
 147,79,,Riesgo socioambiental
 148,79,,Habitabilidad
 149,80,,Ficción estética
 150,80,,Retrato contemporáneo
 151,80,,Materialidad
-152,81,,Patrimonio arquitectónico
+152,81,VOC_0048,Patrimonio arquitectónico
 153,81,VOC_0004,Microhistoria urbana
 154,82,,Redes transatlánticas
 155,82,,Circulación de modelos
 156,83,VOC_0005,Pensamiento decolonial
 157,83,,Desjerarquización del museo
 158,84,VOC_0008,Geografía del mercado del arte
-159,85,,Geografía del coleccionismo
-160,85,,Trazabilidad
-161,86,,Agencia femenina
+159,85,VOC_0038,Geografía del coleccionismo
+160,85,VOC_0056,Trazabilidad
+161,86,VOC_0023,Agencia femenina
 162,86,,Circulación Sur-Sur
 163,87,,Redes intelectuales globales
-164,88,,Red transnacional
+164,88,VOC_0053,Red transnacional
 165,88,,Matriz
 166,89,,Escuela Cuyana
 167,89,,Discipulaje
@@ -172,22 +172,22 @@ id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
 171,91,,Mercado
 172,92,,Circulación transatlántica
 173,92,,Coleccionismo imperial
-174,93,,Memoria social
-175,93,,Micropolítica urbana
-176,94,,Descentralización institucional
-177,94,,Plataforma emergente
-178,95,,Polo de conocimiento
-179,95,,Especialización digital
+174,93,VOC_0045,Memoria social
+175,93,VOC_0047,Micropolítica urbana
+176,94,VOC_0029,Descentralización institucional
+177,94,VOC_0050,Plataforma emergente
+178,95,VOC_0051,Polo de conocimiento
+179,95,VOC_0035,Especialización digital
 180,96,,Democratización del arte
 181,96,,Plataforma educativa
 182,97,,Gestión y movilidad internacional
 183,98,,Perfeccionamiento idiomático
 184,99,,Reconocimiento y mérito académico
-185,100,,Plataforma editorial
+185,100,VOC_0049,Plataforma editorial
 186,100,,Fomento y circulación de la fotografía contemporánea
 187,101,,Difusión pública
 188,101,,Esfera radial
-189,102,,Geografía digital
+189,102,VOC_0040,Geografía digital
 190,102,,Patrimonio sonoro
 191,103,,Intercambio intelectual regional
 192,104,,Circulación y mercado del arte
@@ -198,36 +198,36 @@ id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
 197,107,,Red Sur-Sur
 198,108,,Otredad e imaginarios
 199,109,,Revisión crítica de colecciones
-200,110,,Estéticas del poder
-201,110,,Subalternidad
-202,111,,Institucionalización del arte
+200,110,VOC_0036,Estéticas del poder
+201,110,VOC_0055,Subalternidad
+202,111,VOC_0043,Institucionalización del arte
 203,112,,Memoria urbana
-204,112,,Descentralización
+204,112,VOC_0028,Descentralización
 205,113,,Prácticas curatoriales
 206,114,,Patrimonio y ciudad
-207,115,,Esfera pública impresa
-208,116,,Esfera pública impresa
+207,115,VOC_0033,Esfera pública impresa
+208,116,VOC_0033,Esfera pública impresa
 209,117,,Prensa regional
-210,117,,Descentralización
+210,117,VOC_0028,Descentralización
 211,118,,Gestión de archivo emergente
-212,119,,Diplomacia cultural
+212,119,VOC_0031,Diplomacia cultural
 213,119,,Plataforma formativa
-214,120,,Geografía digital
+214,120,VOC_0040,Geografía digital
 215,120,,Redes interamericanas
-216,121,,Geografía digital
+216,121,VOC_0040,Geografía digital
 217,121,VOC_0005,Decolonialidad
-218,122,,Geografía digital
-219,122,,Identidad material
-220,123,,Geografía digital
+218,122,VOC_0040,Geografía digital
+219,122,VOC_0042,Identidad material
+220,123,VOC_0040,Geografía digital
 221,123,,Mediación patrimonial
 222,124,,Mediación presencial
 223,125,VOC_0001,Humanidades Digitales
-224,125,,Acceso abierto
+224,125,VOC_0022,Acceso abierto
 225,126,,Declaración de significado patrimonial
-226,127,,Geografía digital
+226,127,VOC_0040,Geografía digital
 227,127,,Mediación audiovisual
 228,128,VOC_0001,Humanidades Digitales
-229,128,,Acceso abierto
+229,128,VOC_0022,Acceso abierto
 230,129,,Cartografía Digital
 231,129,,Geografía del Arte
 232,130,VOC_0020,Archivo Digital
@@ -236,7 +236,7 @@ id_evento_geo_concepto,id_evento_geo,id_concepto,concepto_libre
 235,131,,Grafo Semántico
 236,132,,Web Semántica
 237,132,,Accesibilidad Universal
-238,132,,Patrimonio arquitectónico
+238,132,VOC_0048,Patrimonio arquitectónico
 239,133,VOC_0001,Humanidades Digitales
 240,133,,Redes Transatlánticas
 241,134,,Difusión oral

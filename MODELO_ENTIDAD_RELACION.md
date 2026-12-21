@@ -185,3 +185,35 @@ Lo que sí faltaba, frente a la convención del curso, era declarar **en RDF** (
 **Caveat de fuentes**: los tres documentos de Centelles citados arriba están en `bibliografia_central` con estado `sin_ficha` (texto "capa0" extraído, sin citas verificadas por locus de página) y **no están declarados** en `data/fuentes_del_proyecto.csv` de este proyecto. Por el protocolo transversal ("ningún proyecto puede adoptar una fuente de `bibliografia_central` que no haya declarado localmente primero"), no se citan aquí como ficha sellada — se nombran solo como procedencia del criterio TBox/ABox aplicado, pendiente de catalogación formal si se quiere citar con mayor peso evidencial en el futuro.
 
 → **Tratamiento**: ver `CHANGELOG.md [1.15.0]` y `tests/test_pipeline.py::test_ttl_declara_owl_imports_de_la_tbox_externa`. Cambio aditivo en el TTL (nuevas triples `owl:imports`); no afecta a `graph_data.json`, SHACL ni al resto del pipeline.
+
+## 9. Atomización de `rol_principal`/`nacionalidad` y enriquecimiento del tesauro (21/12/2026)
+
+Tras construir el visor HTML (`scripts/generar_visor_db.py`), se evaluó qué datos del dataset seguían necesitando depuración, atomización o enriquecimiento. Dos hallazgos concretos:
+
+**`personas.rol_principal`**: 42/43 personas (98%) tenían 2-4 roles concatenados con `|`, nunca detectado por la auditoría 1FN de `[1.4.0]` (que solo revisó los campos ya conocidos). Salió a:
+```sql
+CREATE TABLE personas_roles (
+    id_agente TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    orden     INTEGER NOT NULL,
+    rol       TEXT NOT NULL,
+    PRIMARY KEY (id_agente, orden)
+);
+```
+`scripts/etl/ingestion.py::SQLiteReader._multivaluado_por_persona()` lo reconstruye con el mismo patrón `' | '.join()` ya usado para `escala_territorial`/`concepto_espacial` (ver `_geo_por_actividad()`): `graph_data.json.role` no cambia de forma para el frontend, solo deja de violar 1FN en la capa editable (`data/csv/personas_roles.csv`).
+
+**`personas.nacionalidad`**: 8/43 personas (19%) con doble nacionalidad (`"Española | Chilena"`, `"Chilena | Mapuche"`...). A diferencia de `rol_principal`, este campo tenía un **defecto RDF real, no solo de 1FN**: `scripts/etl/output_generator.py::_agent_to_turtle_properties()` exportaba el literal compuesto completo como un único triple `schema:nationality`, pese a que esa propiedad de schema.org es repetible (debe ser un triple por valor). Salió a:
+```sql
+CREATE TABLE personas_nacionalidades (
+    id_agente    TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    orden        INTEGER NOT NULL,
+    nacionalidad TEXT NOT NULL,
+    PRIMARY KEY (id_agente, orden)
+);
+```
+Y se corrigió el punto exacto de exportación: `node['nationality'].split(' | ')` genera ahora un triple `schema:nationality` por nacionalidad. Verificado con `rdflib`: `jc:PER_0001` tiene hoy `schema:nationality "Española"` y `schema:nationality "Chilena"` como dos triples distintos (antes, un solo literal `"Española | Chilena"`).
+
+**Enriquecimiento del tesauro**: `eventos_geograficos_conceptos.concepto_libre` tenía 238/248 filas (96%) sin resolver contra `tesauro_conceptos` (21 conceptos, insuficiente), con 36 términos que se repetían 2 o más veces (`Descentralización` ×10, `Geografía digital` ×6, `Subalternidad` ×5, `Geografía del coleccionismo privado` ×5, `Eje Sur` ×5...). Se promovieron a nuevos `skos:Concept` (`VOC_0022`-`VOC_0057`), cada uno con una faceta asignada por juicio heurístico propio — **no verificada contra Getty AAT ni contra el criterio de Jaime como historiador del arte**. Deliberadamente se dejaron `definicion_alcance` y `uri_aat_getty` vacíos para los 36 (nunca inventados, a diferencia de los 21 conceptos originales que sí tienen ambos campos completos): quedan marcados como "promovidos, pendientes de revisión" por su ausencia de definición, sin necesidad de una columna de estado adicional. Se resolvieron 98 de las 238 filas antes sin resolver contra estos nuevos conceptos (coincidencia exacta de texto); las 140 restantes son términos con una sola ocurrencia, dejados en texto libre por no justificar un concepto formal.
+
+**Qué se evaluó y se decidió NO tocar en esta pasada**: el resto de identificadores de autoridad `sin_verificar` (cubiertos por la tarea programada en curso); 3 actividades con título compuesto por `|` (`EDU_0015`, `CAR_0012`, `PRJ_0015`) — requieren el criterio de Jaime, no una regla automática; personas/organizaciones/lugares sin ninguna autoridad externa (algunas, como 6 "Artista Histórico/Contemporáneo", podrían tener Wikidata — oportunidad futura, no abordada).
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.17.0]`, `AUDITORIA_DATASET_2026-12-21.md §19`, `tests/test_esquema_sqlite.py::test_personas_no_tiene_rol_principal_ni_nacionalidad` y `tests/test_pipeline.py::test_ttl_emite_un_triple_schema_nationality_por_nacionalidad`. Verificado: migración sin filas rechazadas, 66/66 pruebas, build con SHACL conforme.

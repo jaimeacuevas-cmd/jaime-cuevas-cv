@@ -75,6 +75,7 @@ def test_tablas_con_fallback_libre_nunca_vacio(conn, tabla, col_libre):
     "actividades_medio", "actividades_portafolio", "actividades_agentes",
     "actividades_palabras_clave", "actividades_lugares",
     "tesauro_conceptos_alt_labels", "personas_identificadores",
+    "personas_roles", "personas_nacionalidades",
     "eventos_geograficos_escalas", "eventos_geograficos_conceptos",
 ])
 def test_tablas_de_extension_o_union_tienen_filas(conn, tabla):
@@ -237,6 +238,27 @@ def test_personas_no_tiene_columnas_de_identificadores_repetidas(conn):
     repetidas = {"linkedin_url", "academia_edu_url", "google_scholar_url",
                  "arteinformado_url", "github_url"}
     assert not (columnas & repetidas), f"columnas repetidas aún presentes: {columnas & repetidas}"
+
+
+def test_personas_no_tiene_rol_principal_ni_nacionalidad(conn):
+    """Revisión del 21/12/2026 (MODELO_ENTIDAD_RELACION.md §9): rol_principal
+    (42/43 filas, 98%, con '|') y nacionalidad (8/43, doble nacionalidad)
+    salieron a personas_roles/personas_nacionalidades. nacionalidad tenía
+    además un defecto RDF real: se exportaba como un único literal compuesto
+    en schema:nationality en vez de un triple por nacionalidad."""
+    columnas = {row[1] for row in conn.execute("PRAGMA table_info(personas)")}
+    assert "rol_principal" not in columnas
+    assert "nacionalidad" not in columnas
+
+    n_personas = conn.execute("SELECT COUNT(*) FROM personas").fetchone()[0]
+    n_con_rol = conn.execute("SELECT COUNT(DISTINCT id_agente) FROM personas_roles").fetchone()[0]
+    n_con_nacionalidad = conn.execute("SELECT COUNT(DISTINCT id_agente) FROM personas_nacionalidades").fetchone()[0]
+    assert n_con_rol == n_personas, "toda persona debe tener al menos un rol en personas_roles"
+    assert n_con_nacionalidad <= n_personas
+
+    for tabla, col in [("personas_roles", "rol"), ("personas_nacionalidades", "nacionalidad")]:
+        con_pipe = conn.execute(f"SELECT COUNT(*) FROM {tabla} WHERE {col} LIKE '%|%'").fetchone()[0]
+        assert con_pipe == 0, f"{tabla}.{col} todavía tiene filas con '|' sin partir"
 
 
 def test_tesauro_conceptos_no_tiene_terminos_alternativos_en_la_tabla_base(conn):

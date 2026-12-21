@@ -6,6 +6,24 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.17.0] - 2026-12-21
+
+### Added
+- **`tesauro_conceptos`: 36 nuevos `skos:Concept`** (`VOC_0022`-`VOC_0057`), promovidos de `eventos_geograficos_conceptos.concepto_libre` (238/248 filas, 96%, sin resolver contra el tesauro de 21 conceptos) por frecuencia (≥2 ocurrencias: `Descentralización` ×10, `Geografía digital` ×6, `Subalternidad` ×5...). `definicion_alcance`/`uri_aat_getty` se dejan vacíos a propósito (nunca inventados) hasta revisión de Jaime; la faceta asignada a cada uno es un juicio heurístico, no verificado. 98/238 filas de `eventos_geograficos_conceptos` quedan resueltas contra estos nuevos conceptos.
+- `tests/test_esquema_sqlite.py::test_personas_no_tiene_rol_principal_ni_nacionalidad`, `tests/test_pipeline.py::test_ttl_emite_un_triple_schema_nationality_por_nacionalidad`.
+
+### Changed
+- **`personas_roles(id_agente, orden, rol)`** (nueva tabla): normaliza `rol_principal` (42/43 personas, 98%, con 2-4 roles concatenados con `|` -- defecto de 1FN no detectado por la auditoría original de `[1.4.0]`). `scripts/etl/ingestion.py::SQLiteReader` lo reconstruye con `' | '.join()` (mismo patrón que `escala_territorial`/`concepto_espacial`): `graph_data.json.role` no cambia de forma.
+- **`personas_nacionalidades(id_agente, orden, nacionalidad)`** (nueva tabla): normaliza `nacionalidad` (8/43 personas, 19%, con doble nacionalidad), que además tenía un **defecto RDF real**: `scripts/etl/output_generator.py` exportaba el literal compuesto completo como un único triple `schema:nationality` (propiedad repetible en schema.org). Corregido: ahora un triple por nacionalidad.
+- `db/schema.sql`: `personas` pierde las columnas `rol_principal` y `nacionalidad`.
+- `data/csv/personas.csv`: pierde esas dos columnas; nuevos `data/csv/personas_roles.csv` (94 filas) y `data/csv/personas_nacionalidades.csv` (51 filas).
+- `scripts/migrar_csv_a_sqlite.py`: añade las 4 tablas nuevas a `ORDEN_CARGA`/`COLUMNAS_NUMERICAS`.
+- `scripts/generar_visor_db.py`/`productos/visor_base_jaime_cuevas.html`: regenerado para reflejar el esquema nuevo (roles y nacionalidades como badges separados en la ficha de Personas, en vez de un único campo con `|`).
+
+Hallazgo de una revisión pedida explícitamente ("evalúa si quedan datos que sean necesarios de depurar, atomizar, enriquecer") tras completar el visor HTML -- ver `MODELO_ENTIDAD_RELACION.md §9` y `AUDITORIA_DATASET_2026-12-21.md §19` para el detalle completo, incluyendo qué se evaluó y se decidió no tocar todavía.
+
+---
+
 ## [1.16.0] - 2026-12-21
 
 ### Added

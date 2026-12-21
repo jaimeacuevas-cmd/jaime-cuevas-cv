@@ -451,6 +451,31 @@ def test_graph_json_nombra_clase_cidoc_explicita(grafo_completo):
     assert by_type.get("Location") == "crm:E53_Place"
 
 
+def test_ttl_emite_un_triple_schema_nationality_por_nacionalidad(grafo_completo):
+    """Revisión del 21/12/2026 (MODELO_ENTIDAD_RELACION.md §9): nacionalidad
+    salió de 'personas' a personas_nacionalidades (8/43 personas con doble
+    nacionalidad) porque el TTL exportaba el literal compuesto completo
+    ('Española | Chilena') como un único schema:nationality -- defecto RDF
+    real, ya que la propiedad es repetible. Debe haber un triple por
+    nacionalidad, nunca uno con '|' dentro del literal."""
+    import rdflib
+    from rdflib.namespace import Namespace
+
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    g = rdflib.Graph()
+    g.parse(data=ttl, format="turtle")
+
+    SCHEMA = Namespace("https://schema.org/")
+    jc = Namespace("https://jaimecuevas.com/resource/")
+    nacionalidades = list(g.objects(jc.PER_0001, SCHEMA.nationality))
+    assert {str(n) for n in nacionalidades} == {"Española", "Chilena"}
+    assert all("|" not in str(n) for n in g.objects(None, SCHEMA.nationality))
+
+
 def test_ttl_declara_owl_imports_de_la_tbox_externa(grafo_completo):
     """Revisión ABox/TBox del 21/12/2026 (ver bibliografía de Miquel Centelles,
     UB, sobre separar TBox 'ont:'/ABox 'data:'): el TTL es ABox puro -- 0

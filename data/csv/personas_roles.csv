@@ -1,0 +1,95 @@
+id_agente,orden,rol
+PER_0001,1,Innovación Patrimonial & Arquitectura de datos
+PER_0001,2,Historiador del Arte
+PER_0001,3,Curador de Colecciones
+PER_0002,1,Investigadora
+PER_0002,2,Editora
+PER_0003,1,Doctora en Historia del Arte
+PER_0003,2,Directora Núcleo Historia del Arte UAI
+PER_0004,1,Historiador del Arte
+PER_0004,2,Co-curador
+PER_0004,3,Co-editor
+PER_0005,1,Historiadora del Arte
+PER_0005,2,Co-autora Libro Catastro Afromestizos
+PER_0006,1,Doctora en Literatura
+PER_0006,2,Investigadora Responsable Proyecto Harvard-UAI
+PER_0007,1,Doctora en Historia del Arte
+PER_0007,2,Investigadora Responsable (IP) FONDECYT Regular 1241154 Mármoles y Bronces
+PER_0008,1,Curadora
+PER_0008,2,Fundadora Museo del Mundo
+PER_0008,3,Co-curadora Prácticas de Reiteración
+PER_0009,1,Investigadora
+PER_0009,2,Co-autora Proyecto Callejera Madrid
+PER_0010,1,Co-autora Catálogo Salón de Estudiantes 2013
+PER_0011,1,Curadora de Fotografía
+PER_0011,2,Directora Proyecto Rodrigo Rojas De Negri
+PER_0011,3,Editora Principal S/T Revista
+PER_0012,1,Artista Visual
+PER_0012,2,Directora Museo de Arte Popular Americano (MAPA)
+PER_0013,1,Doctor en Historia del Arte
+PER_0013,2,Académico Senior UAI
+PER_0014,1,Historiadora
+PER_0014,2,Docente e Investigadora UAI
+PER_0015,1,Pintor del Siglo XIX
+PER_0015,2,Eje Central Proyecto Quinsac y Episodio Monvoisin
+PER_0016,1,Pintora del Siglo XIX
+PER_0016,2,Taller Monvoisin
+PER_0017,1,Pintora del Siglo XIX
+PER_0017,2,"Discípula Monvoisin (San Juan, Argentina)"
+PER_0018,1,Pintor del Siglo XIX
+PER_0018,2,Discípulo Monvoisin (Chile)
+PER_0019,1,Pintor del Siglo XIX
+PER_0019,2,Discípulo Monvoisin (Chile)
+PER_0020,1,Pintor
+PER_0020,2,Grabador
+PER_0020,3,Director MNBA
+PER_0020,4,Monumentos Nacionales Murales
+PER_0021,1,Artista Visual (Arpilleras/Pintura)
+PER_0021,2,Folclorista
+PER_0022,1,Fotógrafo
+PER_0022,2,Sujeto de Investigación y Archivo Fotográfico
+PER_0023,1,Artista Conceptual
+PER_0023,2,Sujeto de Exposición Antología MAC
+PER_0024,1,Pintor del Siglo XIX
+PER_0024,2,Fundador Sociedad Nacional de Bellas Artes
+PER_0025,1,Pintor
+PER_0025,2,Primer Director Academia de Pintura de Chile
+PER_0026,1,Pintor
+PER_0026,2,Adquisiciones SNBA
+PER_0027,1,Pintor
+PER_0027,2,Presidente SNBA
+PER_0028,1,Escultor
+PER_0028,2,Director Escuela de Bellas Artes
+PER_0029,1,Pintor
+PER_0029,2,Adquisiciones SNBA
+PER_0030,1,Pintor
+PER_0030,2,Adquisiciones SNBA
+PER_0031,1,Artista Visual Contemporáneo
+PER_0031,2,Prácticas de Reiteración
+PER_0032,1,Artista Visual
+PER_0032,2,Museo del Mundo
+PER_0033,1,Artista Visual Contemporáneo
+PER_0033,2,Colección CCU
+PER_0034,1,Artista Visual
+PER_0034,2,Premio Nacional de Artes Plásticas 2013
+PER_0035,1,Artista Visual Contemporánea
+PER_0035,2,Pabellón Bienal de Venecia 2019
+PER_0036,1,Pintora
+PER_0036,2,Exposición Violeta y sus contemporáneas
+PER_0037,1,Pintora
+PER_0037,2,Exposición Violeta y sus contemporáneas
+PER_0038,1,Escultora
+PER_0038,2,Pintora
+PER_0038,3,Educadora de Museos
+PER_0039,1,Pintora
+PER_0039,2,Grupo Montparnasse
+PER_0040,1,Artista Visual
+PER_0040,2,Sujeto de Exposición Laboratorio Arte y Crisis M100
+PER_0041,1,Artista Visual
+PER_0041,2,Académica UMCE
+PER_0041,3,Sujeto de Exposición Laboratorio Arte y Crisis M100
+PER_0042,1,Artista Visual
+PER_0042,2,Sujeto de Exposición Laboratorio Arte y Crisis M100
+PER_0043,1,Artista Visual
+PER_0043,2,Académico UCT
+PER_0043,3,Sujeto de Exposición Laboratorio Arte y Crisis M100

@@ -104,7 +104,8 @@ jc:PER_0001 a crm:E21_Person ;
     rdfs:label "Jaime Arnaldo Cuevas Pérez" ;
     skos:exactMatch <https://orcid.org/0000-0002-2563-6676> ;
     schema:url <https://scholar.google.com/citations?user=M_10CSUAAAAJ&hl=es> ;
-    schema:nationality "Española | Chilena" .
+    schema:nationality "Española" ;
+    schema:nationality "Chilena" .
 
 jc:PER_0002 a crm:E21_Person ;
     rdfs:label "Gloria Cortés Aliaga" ;
@@ -130,7 +131,8 @@ jc:PER_0006 a crm:E21_Person ;
 
 jc:PER_0007 a crm:E21_Person ;
     rdfs:label "Noemí Cinelli" ;
-    schema:nationality "Italiana | Chilena" .
+    schema:nationality "Italiana" ;
+    schema:nationality "Chilena" .
 
 jc:PER_0008 a crm:E21_Person ;
     rdfs:label "Camila Caris Seguel" ;
@@ -138,7 +140,8 @@ jc:PER_0008 a crm:E21_Person ;
 
 jc:PER_0009 a crm:E21_Person ;
     rdfs:label "Estefanía Granja" ;
-    schema:nationality "Ecuatoriana | Española" .
+    schema:nationality "Ecuatoriana" ;
+    schema:nationality "Española" .
 
 jc:PER_0010 a crm:E21_Person ;
     rdfs:label "Daniela Colleoni" ;
@@ -195,7 +198,8 @@ jc:PER_0022 a crm:E21_Person ;
 
 jc:PER_0023 a crm:E21_Person ;
     rdfs:label "Luis Camnitzer" ;
-    schema:nationality "Uruguaya | Estadounidense" .
+    schema:nationality "Uruguaya" ;
+    schema:nationality "Estadounidense" .
 
 jc:PER_0024 a crm:E21_Person ;
     rdfs:label "Pedro Lira Rencoret" ;
@@ -203,11 +207,13 @@ jc:PER_0024 a crm:E21_Person ;
 
 jc:PER_0025 a crm:E21_Person ;
     rdfs:label "Alessandro Ciccarelli Manzoni" ;
-    schema:nationality "Italiana | Chilena" .
+    schema:nationality "Italiana" ;
+    schema:nationality "Chilena" .
 
 jc:PER_0026 a crm:E21_Person ;
     rdfs:label "Oskar Trepte" ;
-    schema:nationality "Alemana | Chilena" .
+    schema:nationality "Alemana" ;
+    schema:nationality "Chilena" .
 
 jc:PER_0027 a crm:E21_Person ;
     rdfs:label "Pedro Reszka Moreau" ;
@@ -223,7 +229,8 @@ jc:PER_0029 a crm:E21_Person ;
 
 jc:PER_0030 a crm:E21_Person ;
     rdfs:label "Aristodemo Lattanzi Borghini" ;
-    schema:nationality "Italiana | Chilena" .
+    schema:nationality "Italiana" ;
+    schema:nationality "Chilena" .
 
 jc:PER_0031 a crm:E21_Person ;
     rdfs:label "Wladymir Bernechea" ;
@@ -263,7 +270,8 @@ jc:PER_0039 a crm:E21_Person ;
 
 jc:PER_0040 a crm:E21_Person ;
     rdfs:label "Sebastián Calfuqueo Aliste" ;
-    schema:nationality "Chilena | Mapuche" .
+    schema:nationality "Chilena" ;
+    schema:nationality "Mapuche" .
 
 jc:PER_0041 a crm:E21_Person ;
     rdfs:label "Soledad Pinto" ;
@@ -1110,6 +1118,150 @@ jc:VOC_0021 a skos:Concept ;
     skos:altLabel "Extractivismo" ;
     skos:altLabel "Zonas de Sacrificio" ;
     skos:inScheme jc:FAC_0021 .
+
+jc:VOC_0022 a skos:Concept ;
+    rdfs:label "Acceso abierto" ;
+    skos:inScheme jc:FAC_0001 .
+
+jc:VOC_0023 a skos:Concept ;
+    rdfs:label "Agencia femenina" ;
+    skos:inScheme jc:FAC_0006 .
+
+jc:VOC_0024 a skos:Concept ;
+    rdfs:label "Catalogación" ;
+    skos:inScheme jc:FAC_0001 .
+
+jc:VOC_0025 a skos:Concept ;
+    rdfs:label "Circulación de imagen" ;
+    skos:inScheme jc:FAC_0005 .
+
+jc:VOC_0026 a skos:Concept ;
+    rdfs:label "Coleccionismo regional" ;
+    skos:inScheme jc:FAC_0004 .
+
+jc:VOC_0027 a skos:Concept ;
+    rdfs:label "Conservación" ;
+    skos:inScheme jc:FAC_0003 .
+
+jc:VOC_0028 a skos:Concept ;
+    rdfs:label "Descentralización" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0029 a skos:Concept ;
+    rdfs:label "Descentralización institucional" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0030 a skos:Concept ;
+    rdfs:label "Descolonización de la mirada" ;
+    skos:inScheme jc:FAC_0020 .
+
+jc:VOC_0031 a skos:Concept ;
+    rdfs:label "Diplomacia cultural" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0032 a skos:Concept ;
+    rdfs:label "Eje Sur" ;
+    skos:inScheme jc:FAC_0008 .
+
+jc:VOC_0033 a skos:Concept ;
+    rdfs:label "Esfera pública impresa" ;
+    skos:inScheme jc:FAC_0019 .
+
+jc:VOC_0034 a skos:Concept ;
+    rdfs:label "Espacio y territorio" ;
+    skos:inScheme jc:FAC_0008 .
+
+jc:VOC_0035 a skos:Concept ;
+    rdfs:label "Especialización digital" ;
+    skos:inScheme jc:FAC_0012 .
+
+jc:VOC_0036 a skos:Concept ;
+    rdfs:label "Estéticas del poder" ;
+    skos:inScheme jc:FAC_0020 .
+
+jc:VOC_0037 a skos:Concept ;
+    rdfs:label "Formación" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0038 a skos:Concept ;
+    rdfs:label "Geografía del coleccionismo" ;
+    skos:inScheme jc:FAC_0004 .
+
+jc:VOC_0039 a skos:Concept ;
+    rdfs:label "Geografía del coleccionismo privado" ;
+    skos:inScheme jc:FAC_0004 .
+
+jc:VOC_0040 a skos:Concept ;
+    rdfs:label "Geografía digital" ;
+    skos:inScheme jc:FAC_0008 .
+
+jc:VOC_0041 a skos:Concept ;
+    rdfs:label "Geografía radical" ;
+    skos:inScheme jc:FAC_0008 .
+
+jc:VOC_0042 a skos:Concept ;
+    rdfs:label "Identidad material" ;
+    skos:inScheme jc:FAC_0003 .
+
+jc:VOC_0043 a skos:Concept ;
+    rdfs:label "Institucionalización del arte" ;
+    skos:inScheme jc:FAC_0019 .
+
+jc:VOC_0044 a skos:Concept ;
+    rdfs:label "Logística patrimonial" ;
+    skos:inScheme jc:FAC_0009 .
+
+jc:VOC_0045 a skos:Concept ;
+    rdfs:label "Memoria social" ;
+    skos:inScheme jc:FAC_0013 .
+
+jc:VOC_0046 a skos:Concept ;
+    rdfs:label "Mercado del arte" ;
+    skos:inScheme jc:FAC_0004 .
+
+jc:VOC_0047 a skos:Concept ;
+    rdfs:label "Micropolítica urbana" ;
+    skos:inScheme jc:FAC_0011 .
+
+jc:VOC_0048 a skos:Concept ;
+    rdfs:label "Patrimonio arquitectónico" ;
+    skos:inScheme jc:FAC_0011 .
+
+jc:VOC_0049 a skos:Concept ;
+    rdfs:label "Plataforma editorial" ;
+    skos:inScheme jc:FAC_0012 .
+
+jc:VOC_0050 a skos:Concept ;
+    rdfs:label "Plataforma emergente" ;
+    skos:inScheme jc:FAC_0012 .
+
+jc:VOC_0051 a skos:Concept ;
+    rdfs:label "Polo de conocimiento" ;
+    skos:inScheme jc:FAC_0012 .
+
+jc:VOC_0052 a skos:Concept ;
+    rdfs:label "Políticas públicas" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0053 a skos:Concept ;
+    rdfs:label "Red transnacional" ;
+    skos:inScheme jc:FAC_0018 .
+
+jc:VOC_0054 a skos:Concept ;
+    rdfs:label "Redes conceptuales" ;
+    skos:inScheme jc:FAC_0002 .
+
+jc:VOC_0055 a skos:Concept ;
+    rdfs:label "Subalternidad" ;
+    skos:inScheme jc:FAC_0020 .
+
+jc:VOC_0056 a skos:Concept ;
+    rdfs:label "Trazabilidad" ;
+    skos:inScheme jc:FAC_0001 .
+
+jc:VOC_0057 a skos:Concept ;
+    rdfs:label "Trazabilidad territorial" ;
+    skos:inScheme jc:FAC_0008 .
 
 jc:EDU_0001 a crm:E7_Activity ;
     rdfs:label "Máster Universitario en Humanidades Digitales" .

@@ -53,7 +53,11 @@ CREATE TABLE personas (
     id_agente           TEXT PRIMARY KEY,
     nombre_completo      TEXT NOT NULL,
     nombre_corto         TEXT,
-    rol_principal        TEXT,
+    -- rol_principal sale a personas_roles (ver más abajo, tras
+    -- personas_identificadores): 42/43 personas (98%) tenían 2-4 roles
+    -- concatenados con '|' -- mismo defecto de 1FN que un campo '|' en
+    -- cualquier otra tabla (hallazgo de la revisión del 21/12/2026, no
+    -- detectado por la auditoría 1FN original de [1.4.0]).
     -- Vocabulario cerrado verificado contra los 9 valores reales del dataset
     -- (no es un binario Persona/Organización; ver auditoría [1.3.0]). Base
     -- teórica (BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 9, Hjørland 2013, ficha
@@ -73,7 +77,13 @@ CREATE TABLE personas (
                              'Artista Histórico', 'Artista Histórica',
                              'Artista Contemporáneo', 'Artista Contemporánea'
                          )),
-    nacionalidad         TEXT,
+    -- nacionalidad sale a personas_nacionalidades (ver más abajo): 8/43
+    -- personas (19%) tienen doble nacionalidad concatenada con '|', y ese
+    -- literal compuesto se exportaba sin dividir a schema:nationality en
+    -- el TTL -- defecto RDF real (schema:nationality es una propiedad
+    -- repetible: debe ser un triple por nacionalidad, no un literal
+    -- compuesto), no solo un problema de 1FN en la base. Ver
+    -- MODELO_ENTIDAD_RELACION.md §9 revisión 21/12/2026.
     periodo_actividad    TEXT,
     url_perfil_o_bio     TEXT,
     perfil_profesional   TEXT
@@ -93,6 +103,29 @@ CREATE TABLE personas_identificadores (
     tipo      TEXT NOT NULL CHECK (tipo IN ('linkedin', 'academia_edu', 'google_scholar', 'arteinformado', 'github')),
     valor     TEXT NOT NULL,
     PRIMARY KEY (id_agente, tipo)
+);
+
+-- Normaliza rol_principal (antes TEXT '|'-separado, 42/43 filas, 98%).
+-- orden preserva el orden original de declaración en el dataset (el
+-- primero suele ser el rol más relevante/principal).
+CREATE TABLE personas_roles (
+    id_agente TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    orden     INTEGER NOT NULL,
+    rol       TEXT NOT NULL,
+    PRIMARY KEY (id_agente, orden)
+);
+
+-- Normaliza nacionalidad (antes TEXT '|'-separado, 8/43 filas con doble
+-- nacionalidad). A diferencia de personas_roles, este campo sí tenía un
+-- defecto RDF real aguas abajo: scripts/etl/output_generator.py exportaba
+-- el literal compuesto completo como un único triple schema:nationality,
+-- en vez de un triple por nacionalidad (propiedad repetible) -- corregido
+-- junto con esta migración. Ver MODELO_ENTIDAD_RELACION.md §9.
+CREATE TABLE personas_nacionalidades (
+    id_agente    TEXT NOT NULL REFERENCES personas(id_agente) ON DELETE RESTRICT,
+    orden        INTEGER NOT NULL,
+    nacionalidad TEXT NOT NULL,
+    PRIMARY KEY (id_agente, orden)
 );
 
 CREATE TABLE organizaciones (

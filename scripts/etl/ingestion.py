@@ -150,6 +150,16 @@ class SQLiteReader:
             "SELECT id_agente, valor FROM personas_identificadores WHERE tipo = ?", (tipo,)
         )}
 
+    def _multivaluado_por_persona(self, tabla: str, columna_valor: str) -> Dict[str, List[str]]:
+        """{id_agente: [valores en orden]} de personas_roles/personas_nacionalidades
+        (mismo patrón que _geo_por_actividad() para escala_territorial/concepto_espacial)."""
+        out: Dict[str, List[str]] = {}
+        for id_agente, valor in self.conn.execute(
+            f"SELECT id_agente, {columna_valor} FROM {tabla} ORDER BY id_agente, orden"
+        ):
+            out.setdefault(id_agente, []).append(valor)
+        return out
+
     def read_verificaciones_autoridades(self) -> List[Dict[str, Any]]:
         """PROV-O (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 6): filas de
         personas_autoridades/organizaciones_autoridades/lugares_autoridades
@@ -382,6 +392,8 @@ class SQLiteReader:
         scholar = self._identificadores_por_persona('google_scholar')
         arteinformado = self._identificadores_por_persona('arteinformado')
         github = self._identificadores_por_persona('github')
+        roles = self._multivaluado_por_persona('personas_roles', 'rol')
+        nacionalidades = self._multivaluado_por_persona('personas_nacionalidades', 'nacionalidad')
 
         personas = self._rows("SELECT * FROM personas")
         for p in personas:
@@ -391,6 +403,15 @@ class SQLiteReader:
             p['google_scholar_url'] = scholar.get(p['id_agente'], '')
             p['arteinformado_url'] = arteinformado.get(p['id_agente'], '')
             p['github_url'] = github.get(p['id_agente'], '')
+            # rol_principal/nacionalidad salen de personas_roles/personas_nacionalidades
+            # (antes columnas '|'-separadas, ver db/schema.sql y MODELO_ENTIDAD_RELACION.md
+            # §9); se reconstruyen aquí con el mismo patrón ' | '.join() ya usado para
+            # escala_territorial/concepto_espacial, así DataTransformer no cambia. El
+            # defecto RDF real de 'nacionalidad' (schema:nationality compuesto) se
+            # corrige en output_generator.py, no aquí -- lo que se reconstruye aquí es
+            # solo la forma de fila 'estilo xlsx', no cómo se exporta a RDF.
+            p['rol_principal'] = ' | '.join(roles.get(p['id_agente'], []))
+            p['nacionalidad'] = ' | '.join(nacionalidades.get(p['id_agente'], []))
 
         organizaciones = self._rows("SELECT * FROM organizaciones")
         for o in organizaciones:

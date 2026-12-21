@@ -28,6 +28,7 @@ OUT_PATH = RAIZ / "productos" / "visor_base_jaime_cuevas.html"
 BLOQUES = {
     "Bloque 1 · Núcleo (Personas, Organizaciones, Lugares)": [
         "personas", "organizaciones", "lugares", "personas_identificadores",
+        "personas_roles", "personas_nacionalidades",
     ],
     "Bloque 2 · Actividades (E7_Activity unificada)": [
         "tipos_actividad", "actividades",
@@ -464,6 +465,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     actividades_portafolio: Object.fromEntries(T.actividades_portafolio.map(r => [r.id_actividad, r])),
   };
 
+  // rol_principal/nacionalidad salen de personas (ver db/schema.sql §9): se
+  // reagrupan aquí en {id_agente: [valores en orden]} para mostrarlas igual
+  // que antes (lista ordenada), ya reflejando la atomización real.
+  const rolesPorPersona = {};
+  T.personas_roles.slice().sort((a,b)=>a.orden-b.orden).forEach(r => (rolesPorPersona[r.id_agente] ||= []).push(r.rol));
+  const nacionalidadesPorPersona = {};
+  T.personas_nacionalidades.slice().sort((a,b)=>a.orden-b.orden).forEach(r => (nacionalidadesPorPersona[r.id_agente] ||= []).push(r.nacionalidad));
+
   const PREFIX_MAP = {
     'PER_': 'personas', 'ORG_': 'organizaciones', 'LOC_': 'lugares', 'VOC_': 'tesauro_conceptos',
     'EDU_': 'actividades', 'CAR_': 'actividades', 'PUB_': 'actividades', 'EXP_': 'actividades',
@@ -874,7 +883,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       if (activeEntity === 'personas') {
         title = r.nombre_completo;
         const nAct = T.actividades.filter(a=>a.id_agente===id).length;
-        meta = `<span class="badge b-id">${esc(id)}</span> <span>${esc(r.tipo_agente)}</span> · <span>${esc(r.nacionalidad || '—')}</span> · <span>${nAct} actividades</span>`;
+        meta = `<span class="badge b-id">${esc(id)}</span> <span>${esc(r.tipo_agente)}</span> · <span>${esc((nacionalidadesPorPersona[id]||[]).join(', ') || '—')}</span> · <span>${nAct} actividades</span>`;
       } else if (activeEntity === 'organizaciones') {
         title = r.nombre_oficial;
         meta = `<span class="badge b-id">${esc(id)}</span> <span>${esc(r.tipo_institucion || '—')}</span> · <span>${esc([r.ciudad, r.pais].filter(Boolean).join(', ') || '—')}</span>`;
@@ -927,18 +936,20 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       const auts = T.personas_autoridades.filter(x => x.id_agente === p.id_agente);
       const actRealizadas = T.actividades.filter(x => x.id_agente === p.id_agente);
       const otrosRoles = T.actividades_agentes.filter(x => x.id_agente === p.id_agente);
+      const roles = rolesPorPersona[p.id_agente] || [];
+      const nacionalidades = nacionalidadesPorPersona[p.id_agente] || [];
 
       pane.innerHTML = `
         <div class="detail-header">
           <div class="id-line">
             <span class="badge b-id">${esc(p.id_agente)}</span>
             <span class="badge b-info">${esc(p.tipo_agente)}</span>
-            ${p.nacionalidad ? `<span class="badge b-id">${esc(p.nacionalidad)}</span>` : ''}
+            ${nacionalidades.map(n => `<span class="badge b-id">${esc(n)}</span>`).join(' ')}
           </div>
           <h2>${esc(p.nombre_completo)}</h2>
           <div class="kv-grid">
             <div class="kv"><div class="k">Nombre corto</div><div class="v">${esc(p.nombre_corto || '—')}</div></div>
-            <div class="kv"><div class="k">Rol principal</div><div class="v">${esc(p.rol_principal || '—')}</div></div>
+            <div class="kv"><div class="k">Roles — <code>personas_roles</code></div><div class="v">${roles.length ? roles.map(r => `<span class="badge b-info">${esc(r)}</span>`).join(' ') : '—'}</div></div>
             <div class="kv"><div class="k">Periodo de actividad</div><div class="v">${esc(p.periodo_actividad || '—')}</div></div>
             <div class="kv"><div class="k">Perfil / bio (URL)</div><div class="v">${p.url_perfil_o_bio ? `<a href="${esc(p.url_perfil_o_bio)}" target="_blank" rel="noopener">${esc(p.url_perfil_o_bio)}</a>` : '—'}</div></div>
           </div>

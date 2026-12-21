@@ -467,7 +467,14 @@ class OutputGenerator:
             lines.append(f'    schema:url <{node["urls"]["scholar"]}> ;')
 
         if node.get('nationality'):
-            lines.append(f'    schema:nationality "{node["nationality"]}" ;')
+            # schema:nationality es repetible: un triple por nacionalidad, no un
+            # único literal compuesto (defecto detectado en la revisión del
+            # 21/12/2026 -- ver MODELO_ENTIDAD_RELACION.md §9 y personas_nacionalidades
+            # en db/schema.sql. node['nationality'] llega como 'A | B' reconstruido
+            # por SQLiteReader desde personas_nacionalidades, igual que otros campos
+            # multivaluados; se separa aquí, en el único punto que genera RDF).
+            for nacionalidad in node['nationality'].split(' | '):
+                lines.append(f'    schema:nationality "{self._escape_turtle_string(nacionalidad)}" ;')
 
         return lines
 

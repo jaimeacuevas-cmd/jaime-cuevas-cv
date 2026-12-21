@@ -42,6 +42,8 @@ ORDEN_CARGA = [
     "tesauro_facetas",
     "tesauro_conceptos",
     "personas_identificadores",
+    "personas_roles",
+    "personas_nacionalidades",
     "personas_autoridades",
     "organizaciones_autoridades",
     "lugares_autoridades",
@@ -69,6 +71,8 @@ COLUMNAS_NUMERICAS = {
     "lugares": {"latitud", "longitud", "is_user_primary", "is_core"},
     "actividades_agentes": {"orden"},
     "exposiciones_cocuradores": {"orden"},
+    "personas_roles": {"orden"},
+    "personas_nacionalidades": {"orden"},
 }
 
 # Universos de ID conocidos para validar las FK polimórficas de
