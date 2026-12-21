@@ -449,3 +449,42 @@ def test_graph_json_nombra_clase_cidoc_explicita(grafo_completo):
     assert by_type.get("Agent") == "crm:E21_Person"
     assert by_type.get("Organization") == "crm:E74_Group"
     assert by_type.get("Location") == "crm:E53_Place"
+
+
+def test_ttl_declara_owl_imports_de_la_tbox_externa(grafo_completo):
+    """Revisión ABox/TBox del 21/12/2026 (ver bibliografía de Miquel Centelles,
+    UB, sobre separar TBox 'ont:'/ABox 'data:'): el TTL es ABox puro -- 0
+    owl:Class/owl:ObjectProperty/owl:DatatypeProperty propias -- pero hasta
+    ahora no declaraba en RDF (solo en MODELO_ENTIDAD_RELACION.md §3) qué
+    TBox externa asumen sus instancias. jc: debe declararse owl:Ontology con
+    un owl:imports por cada ontología externa que el dataset usa de verdad
+    como clase/propiedad (no xsd:, que es solo tipos de datos)."""
+    import rdflib
+    from rdflib.namespace import OWL
+
+    from etl.output_generator import OutputGenerator
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"])
+
+    g = rdflib.Graph()
+    g.parse(data=ttl, format="turtle")
+
+    jc_ontology = rdflib.URIRef("https://jaimecuevas.com/resource/")
+    assert (jc_ontology, rdflib.RDF.type, OWL.Ontology) in g
+
+    imports = set(g.objects(jc_ontology, OWL.imports))
+    esperadas = {
+        rdflib.URIRef("http://www.cidoc-crm.org/cidoc-crm/"),
+        rdflib.URIRef("http://www.cidoc-crm.org/extensions/crmgeo/"),
+        rdflib.URIRef("http://www.cidoc-crm.org/extensions/crmdig/"),
+        rdflib.URIRef("http://www.w3.org/ns/prov#"),
+        rdflib.URIRef("http://www.w3.org/2004/02/skos/core#"),
+        rdflib.URIRef("https://schema.org/"),
+        rdflib.URIRef("http://purl.org/dc/elements/1.1/"),
+        rdflib.URIRef("http://purl.org/ontology/bibo/"),
+        rdflib.URIRef("http://www.w3.org/ns/org#"),
+        rdflib.URIRef("http://www.w3.org/ns/dcat#"),
+        rdflib.URIRef("http://www.w3.org/2003/01/geo/wgs84_pos#"),
+    }
+    assert imports == esperadas, f"owl:imports no coincide: {imports.symmetric_difference(esperadas)}"

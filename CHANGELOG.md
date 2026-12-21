@@ -6,6 +6,15 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.15.0] - 2026-12-21
+
+### Added
+- **Declaración formal de TBox externa en el TTL** (`scripts/etl/output_generator.py::generate_turtle`): a raíz de revisar si el dataset tiene ABox/TBox "como en la bibliografía de la UB de Miquel Centelles" (curso "Trabajo con Datos: Bases de Datos y Web Semántico", Màster en Humanitats Digitals), se confirmó que `jaime_knowledge_graph.ttl` es ABox puro — 0 `owl:Class`/`owl:ObjectProperty`/`owl:DatatypeProperty` propios, todo instancias tipadas con clases/propiedades de ontologías externas — pero no declaraba en RDF, solo en `MODELO_ENTIDAD_RELACION.md §3`, cuáles. Se añade `jc: a owl:Ontology` con un `owl:imports` por cada ontología externa realmente usada como clase/propiedad en el dataset (CIDOC-CRM, CRMgeo, CRMdig, PROV-O, SKOS, schema.org, dc, bibo, org, dcat, geo/wgs84 — se excluye `xsd:`, solo tipos de datos). No se crea ninguna clase o propiedad propia del proyecto: es, deliberadamente, solo la lista de qué TBox se importa, no una TBox nueva.
+- `tests/test_pipeline.py::test_ttl_declara_owl_imports_de_la_tbox_externa`.
+- Nota sobre fuentes: el material de Centelles consultado (`TAD_2526_OWL_1`, `TAD_2526_OWL_2_1`, `TAD_2526_reglesVinculacio-Part1`, en `bibliografia_central`) está hoy catalogado con estado `sin_ficha` (texto extraído, sin citas verificadas por locus de página) y **no está declarado** en `data/fuentes_del_proyecto.csv` de este proyecto — por el protocolo transversal de la biblioteca, no se cita formalmente en `BIBLIOGRAFIA_FUNDAMENTOS.md` hasta que se declare localmente. Esta entrada documenta solo el cambio en el TTL, que no depende de esa cita formal.
+
+---
+
 ## [1.14.0] - 2026-12-21
 
 ### Fixed

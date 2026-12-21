@@ -330,6 +330,37 @@ class OutputGenerator:
         ttl_lines.append('@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .')
         ttl_lines.append('@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .')
         ttl_lines.append('@prefix jc:     <https://jaimecuevas.com/resource/> .')
+        ttl_lines.append('@prefix owl:    <http://www.w3.org/2002/07/owl#> .')
+        ttl_lines.append('')
+
+        # Declaración formal de TBox externa (BIBLIOGRAFIA_FUNDAMENTOS.md §3,
+        # revisión ABox/TBox del 21/12/2026): este grafo es ABox puro -- no
+        # declara ninguna crm:Exx/Pxx ni skos:Concept como clase/propiedad
+        # propia (0 owl:Class/owl:ObjectProperty/owl:DatatypeProperty en todo
+        # el dataset), solo instancias tipadas con clases y propiedades de
+        # ontologías externas. Siguiendo la convención de separar TBox/ABox
+        # que enseña la asignatura "Trabajo con Datos: Bases de Datos y Web
+        # Semántico" (Miquel Centelles, UB, Màster en Humanitats Digitals),
+        # se declara aquí, en RDF (no solo en Markdown como hasta ahora:
+        # MODELO_ENTIDAD_RELACION.md §3), qué TBox externa asume cada
+        # instancia del grafo, mediante owl:imports -- uno por cada prefijo
+        # que el dataset usa realmente como clase/propiedad (se excluye xsd,
+        # que es solo tipos de datos, y jc, el propio namespace de instancias).
+        ttl_lines.append('jc: a owl:Ontology ;')
+        ttl_lines.append('    rdfs:label "Grafo de conocimiento de Jaime Cuevas (ABox)"@es ;')
+        ttl_lines.append('    rdfs:comment "Conjunto de instancias (ABox); no declara TBox propia. Reutiliza íntegramente las clases y propiedades de las ontologías importadas."@es ;')
+        ttl_lines.append('    owl:imports')
+        ttl_lines.append('        <http://www.cidoc-crm.org/cidoc-crm/> ,')
+        ttl_lines.append('        <http://www.cidoc-crm.org/extensions/crmgeo/> ,')
+        ttl_lines.append('        <http://www.cidoc-crm.org/extensions/crmdig/> ,')
+        ttl_lines.append('        <http://www.w3.org/ns/prov#> ,')
+        ttl_lines.append('        <http://www.w3.org/2004/02/skos/core#> ,')
+        ttl_lines.append('        <https://schema.org/> ,')
+        ttl_lines.append('        <http://purl.org/dc/elements/1.1/> ,')
+        ttl_lines.append('        <http://purl.org/ontology/bibo/> ,')
+        ttl_lines.append('        <http://www.w3.org/ns/org#> ,')
+        ttl_lines.append('        <http://www.w3.org/ns/dcat#> ,')
+        ttl_lines.append('        <http://www.w3.org/2003/01/geo/wgs84_pos#> .')
         ttl_lines.append('')
 
         # UNE-ISO 25964-1: esquemas de clasificación (facetas) del tesauro,

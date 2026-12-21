@@ -15,6 +15,23 @@
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix jc:     <https://jaimecuevas.com/resource/> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+
+jc: a owl:Ontology ;
+    rdfs:label "Grafo de conocimiento de Jaime Cuevas (ABox)"@es ;
+    rdfs:comment "Conjunto de instancias (ABox); no declara TBox propia. Reutiliza íntegramente las clases y propiedades de las ontologías importadas."@es ;
+    owl:imports
+        <http://www.cidoc-crm.org/cidoc-crm/> ,
+        <http://www.cidoc-crm.org/extensions/crmgeo/> ,
+        <http://www.cidoc-crm.org/extensions/crmdig/> ,
+        <http://www.w3.org/ns/prov#> ,
+        <http://www.w3.org/2004/02/skos/core#> ,
+        <https://schema.org/> ,
+        <http://purl.org/dc/elements/1.1/> ,
+        <http://purl.org/ontology/bibo/> ,
+        <http://www.w3.org/ns/org#> ,
+        <http://www.w3.org/ns/dcat#> ,
+        <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 
 jc:FAC_0001 a skos:ConceptScheme ;
     skos:prefLabel "Archivística y Metadatos" .
