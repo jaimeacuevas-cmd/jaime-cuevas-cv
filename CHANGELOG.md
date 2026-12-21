@@ -20,6 +20,9 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 ### Known issues (documentadas, no resueltas en esta versión)
 - **`normalize_period(row.get('periodo'))` en `_transform_education`/`_transform_position`/`_transform_exhibition`/`_transform_project` siempre devuelve `None`**: esas filas traen `periodo_inicio`/`periodo_fin` por separado, nunca una clave `'periodo'`. Defecto preexistente, independiente del formato EDTF — fuera del alcance de "corrige el EDTF", no corregido aquí.
 
+### Evaluación (sin implementar)
+- **`BIBLIOGRAFIA_FUNDAMENTOS.md §3` reescrita** con una evaluación priorizada y razonada ("por qué", no solo "qué") de qué integrar a continuación en la estructura de la base, a partir de la bibliografía ya revisada: UNE-ISO 25964-1 para `tesauro_conceptos.esquema_clasificacion` (reemplaza la recomendación anterior, más vaga, de "SKOS real"), formalización de CRMgeo para `lugares`/`cartografia.geojson` (clases concretas: `wgs84:Point`/`SP6_Declarative_Place`/`SP4`), CRMdig para `actividades_portafolio` (candidato nuevo, no mencionado antes), SHACL para validar el TTL exportado (hueco nuevo: la validación actual solo cubre los diccionarios Python previos a exportar), PROV-O como triples RDF reales (no solo terminología relacional), CIDOC-CRM nombrado explícitamente en el TTL, y documentar la base teórica de los vocabularios `CHECK` cerrados (Hjørland 2013). Ningún ítem de esta lista se implementó en esta versión: es una propuesta para decidir con el usuario cuál abordar primero.
+
 ---
 
 ## [1.5.0] - 2026-12-21

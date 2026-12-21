@@ -25,9 +25,10 @@ Esta adopción **no mueve ni copia ningún archivo**: los originales siguen vivi
 
 ### 2.2 Extensiones espacio-temporales y de procedencia
 
-- **CRMgeo** (extensión de CIDOC-CRM hacia GeoSPARQL) — relevante de forma directa: el proyecto ya tiene un fichero geoespacial independiente, `data/cartografia.geojson`, sin relación ontológica declarada con el grafo RDF. CRMgeo es exactamente el puente formal que falta entre ambos ficheros.
+- **CRMgeo** (extensión de CIDOC-CRM hacia GeoSPARQL) — relevante de forma directa: el proyecto ya tiene un fichero geoespacial independiente, `data/cartografia.geojson`, sin relación ontológica declarada con el grafo RDF. CRMgeo es exactamente el puente formal que falta entre ambos ficheros. Da además clases concretas y no solo un principio general: `wgs84:Point` como subclase de `SP6 Declarative Place`, y `SP4 Spatial Coordinate Reference System` para declarar explícitamente el sistema de referencia — hoy `cartografia.geojson` solo anota `"projection": "WGS84"` como metadato informal, sin una clase formal que lo represente.
+- **CRMdig** (extensión de CIDOC-CRM para documentación de patrimonio digital y su procedencia) — no mencionada hasta ahora en este documento. Relevante para `Portafolio_Digital_Web`/`actividades_portafolio` (repositorios, SPARQL endpoints, texto alternativo WCAG): modela formalmente la cadena de producción/derivación de un objeto *digital* (distinto de `P108_has_produced`, que ya cubre la producción de un objeto físico o intelectual). Complementa, no reemplaza, el tratamiento de procedencia de PROV-O (§2.2 arriba): PROV-O es agnóstico de dominio, CRMdig es específico de patrimonio digitalizado/nativo-digital.
 - **W3C PROV-O** (ontología de procedencia) — permite registrar en el propio grafo *quién* afirmó algo, *con qué fuente* y *cuándo se verificó*, con el mismo rigor que `bibliografia_central` ya aplica a sus fichas base (`estado_sello: "verificada por Jaime Cuevas (2026-12-16)..."`). Aplicarlo cerraría el círculo: la disciplina de procedencia que ya existe en la biblioteca de fuentes pasaría también al grafo de conocimiento del CV. **Parcialmente aplicado en `CHANGELOG.md [1.5.0]`**: `personas_autoridades`/`organizaciones_autoridades`/`lugares_autoridades` modelan sin nombrarlos un `prov:Entity` (el identificador externo) y un `prov:Activity` de verificación (`fecha_consulta_edtf`≈`prov:endedAtTime`), y ahora registran también el `prov:Agent` responsable en `observaciones` (ver `MODELO_ENTIDAD_RELACION.md §6.1`) — pero **no** como triples RDF propios en `jaime_knowledge_graph.ttl`: sigue pendiente llevar esta disciplina al grafo exportado, que es lo que esta recomendación pedía originalmente.
-- **EDTF (Extended Date/Time Format, Library of Congress)** — estándar para fechas parciales o inciertas. El dataset maestro ya tiene casos así (`2018–2025`, `1918–1950`); formalizarlos en EDTF en vez de strings libres mejora la consistencia y la exportabilidad del grafo.
+- **EDTF (Extended Date/Time Format, Library of Congress, 2019)** — estándar para fechas parciales o inciertas. **Aplicado en `CHANGELOG.md [1.6.0]`**: `personas.periodo_actividad` y `relaciones_grafo_lod.anio_edtf` usaban un guion simple como separador de rango (`'2018-2025'`), que no es sintaxis EDTF — el separador correcto de intervalo es `/` (`'2018/2025'`) y el extremo abierto es `..` (`'1989/..'`, reemplazando la notación informal `'1989-presente'` que usaba el dataset). `actividades.periodo_inicio`/`periodo_fin` (columnas ya separadas) tenían 7 filas con el rango completo cargado en `periodo_inicio`, corregidas dividiendo el valor, no reformateando el separador. Ver `AUDITORIA_DATASET_2026-12-21.md §11`.
 
 ### 2.3 Modelos complementarios para objetos patrimoniales
 
@@ -37,7 +38,7 @@ Esta adopción **no mueve ni copia ningún archivo**: los originales siguen vivi
 ### 2.4 Grafos de conocimiento basados en Wikidata y Web Semántica
 
 - **Centelles & Ferran-Ferrer (2025), *Using Wikidata's Ontology in Practice*** — flujo de trabajo neuro-simbólico y comunitario para integrar datasets de humanidades con Wikidata. Da un procedimiento reproducible para la validación de Q-IDs que `MAINTENANCE.md` ya exige («rechazo de sintéticos») pero sin un flujo documentado. **Parcialmente aplicado en `CHANGELOG.md [1.5.0]`**: el modelo de `rank` de Wikidata (preferred/normal/deprecated, cita verificada en la ficha sellada de esta fuente) valida, a posteriori, los tres `estado_verificacion` de `*_autoridades`; y la idea de "control de calidad iterativo, consultas repetidas tras cada lote" motiva directamente `scripts/verificar_autoridades_wikidata.py` y la tarea programada que lo ejecuta cada 2 horas (ver `MODELO_ENTIDAD_RELACION.md §6.1`/`§6.2`). Sigue sin existir un flujo documentado paso a paso para *añadir* un Q-ID nuevo (solo para verificar uno existente) — ese hueco de `MAINTENANCE.md` que esta fuente señala no se cerró del todo.
-- **Centelles & Ferran-Ferrer (2024), *Taxonomies and Ontologies in Wikipedia and Wikidata*** — distingue con precisión taxonomía (jerarquías tipo `tipo_publicacion`, `escala_territorial`) de ontología propiamente dicha; útil para auditar si el dataset mezcla ambas cosas sin declararlo.
+- **Centelles & Ferran-Ferrer (2024), *Taxonomies and Ontologies in Wikipedia and Wikidata*** — distingue con precisión taxonomía (jerarquías tipo `tipo_publicacion`, `escala_territorial`) de ontología propiamente dicha; útil para auditar si el dataset mezcla ambas cosas sin declararlo. Cita además la norma **UNE-ISO 25964-1** (tesauros): las tres relaciones estándar (equivalencia, jerárquica, asociativa) más la teoría de facetas ("los facetas son mutuamente excluyentes, y el conjunto de facetas permite una representación completa del conocimiento") — un estándar con nombre propio para reemplazar la recomendación genérica "SKOS real" de la versión anterior de esta lista (ver §3). También identifica **P31 (instance of)/P279 (subclass of)/"part of"** como los "ejes fundamentales" de Wikidata — valida, a posteriori, el método ya usado en este proyecto para verificar QIDs (comprobar `instance of` contra la API, `AUDITORIA_DATASET_2026-12-21.md §10`/`§10.1`). Y señala **SHACL** (Shapes Constraint Language) como el estándar para validar formalmente un grafo RDF — un hueco real todavía no cerrado aquí: `scripts/etl/validation.py::DataValidator` valida los diccionarios Python previos a la exportación, pero nunca el `jaime_knowledge_graph.ttl` final que de verdad se publica.
 - **Pastor-Sánchez (2021), *Wikidata: ontologías y vocabularios*** y **Pastor-Sánchez, *Arquitectura de la web semántica*** — marco en español, útil para documentar ante lectores no técnicos por qué el CV se apoya en Wikidata como columna vertebral de interoperabilidad.
 - **Berners-Lee, *Linked Data* (Design Issues, 2006)** — las cuatro reglas canónicas de Linked Data son el criterio mínimo para verificar si el proyecto efectivamente publica LOD (URIs dereferenciables, SPARQL, enlaces salientes) o solo lo menciona en el README.
 - **SKOS Primer (W3C)** — el dataset maestro ya tiene una hoja llamada `Tesauro_SKOS`, pero nada indica que use realmente el vocabulario SKOS (`skos:Concept`, `skos:broader`, `skos:narrower`). Formalizarla con SKOS real la haría interoperable.
@@ -46,7 +47,7 @@ Esta adopción **no mueve ni copia ningún archivo**: los originales siguen vivi
 
 ### 2.5 Organización del conocimiento y perspectiva crítica
 
-- **Hjørland (2013), *Theories of Knowledge Organization — Theories of Knowledge*** — argumento central: ningún sistema de clasificación es neutro; cada uno encarna una teoría del conocimiento. Da fundamento teórico a la perspectiva «crítica, decolonial y de género» que el README ya reivindica, y exige que los «glifos ontológicos» y el tesauro del proyecto declaren explícitamente su posición, no solo su forma.
+- **Hjørland (2013), *Theories of Knowledge Organization — Theories of Knowledge*** — argumento central: ningún sistema de clasificación es neutro; cada uno encarna una teoría del conocimiento. Da fundamento teórico a la perspectiva «crítica, decolonial y de género» que el README ya reivindica, y exige que los «glifos ontológicos» y el tesauro del proyecto declaren explícitamente su posición, no solo su forma. Aplicado a los vocabularios cerrados del esquema (`tipo_agente`, `tipos_actividad`, `fuente_autoridad`): hoy son listas `CHECK` derivadas empíricamente de los valores que aparecían en el dataset, no de una categorización teórica explícita — el argumento de Hjørland pide documentar *por qué* esas categorías y no otras, en vez de solo listarlas (ver §3, recomendación de menor prioridad estructural pero de documentación directa).
 - **López Poza & Peña-Sueiro (2014), *Humanidades digitales: desafíos, logros y perspectivas de futuro*** — marco general para justificar metodológicamente por qué un CV se construye como infraestructura de datos (grafo + dataset + geoespacial) y no solo como documento de texto.
 - **Gasser (2025), *Transformative Digital Collections of Art: Data in Museums and Digital Art History*** — criterios para decidir qué datos de una colección (MNBA, QUINSAC) merecen modelarse como colección digital transformadora y cuáles son solo metadatos descriptivos.
 - **Ferran-Ferrer & Centelles (2025), *HerStory-NeSyAI: Designing Inclusive Metadata Architectures... for Epistemic Justice in Silenced Narratives*** — directamente aplicable al catastro de afromestizos y a la auditoría de asimetrías de género que el README ya declara como líneas de trabajo: propone cómo diseñar las propiedades del grafo para que visibilicen, en vez de invisibilizar de nuevo, autorías silenciadas.
@@ -96,14 +97,116 @@ conveniencia por tipo (nadie la ha pedido aún).
 
 ## 3. Recomendaciones priorizadas
 
-De mayor a menor impacto estructural, y en el orden en que tiene sentido abordarlas:
+Lista revisada el 21/12/2026 tras una segunda pasada de lectura de la bibliografía
+(preguntándose explícitamente "qué más indican las fuentes que sea pertinente, y
+por qué" — no solo releyendo lo ya aplicado). Dos ítems de la versión anterior de
+esta lista ya se completaron o cambiaron de forma concreta; se marcan como tal en
+vez de borrarse, para que quede visible el progreso real. El resto se reordena por
+impacto estructural y costo de implementación, con el razonamiento explícito de
+por qué (no solo qué).
 
-1. **CRMgeo** para enlazar `cartografia.geojson` con el grafo RDF (hoy desconectados).
-2. **PROV-O** para que el grafo registre procedencia/fecha de verificación, replicando la disciplina que `bibliografia_central` ya exige a sus fuentes.
-3. **SKOS real** para la hoja `Tesauro_SKOS`, hoy SKOS solo de nombre.
-4. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en vez de una ontología propia implícita.
-5. **EDTF** para fechas inciertas o en rango.
-6. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM completo resulta demasiado pesado de mantener.
+1. ~~**EDTF** para fechas inciertas o en rango.~~ **Hecho (`CHANGELOG.md [1.6.0]`)**:
+   `personas.periodo_actividad`/`relaciones_grafo_lod.anio_edtf` ya usan `/` como
+   separador de intervalo y `..` como extremo abierto; `actividades.periodo_inicio`/
+   `periodo_fin` ya no cargan un rango completo en una sola columna. Ver
+   `AUDITORIA_DATASET_2026-12-21.md §11`.
+
+2. **UNE-ISO 25964-1 para `tesauro_conceptos.esquema_clasificacion`** (reemplaza
+   la recomendación anterior, más vaga, de "SKOS real"). *Por qué*: este campo es
+   hoy texto libre sin estructura (ya señalado como antipatrón en
+   `DIAGNOSTICO_COMPARATIVO_COLECCION_MATURANA.md`); Centelles & Ferran (2024) da
+   un estándar con nombre propio y tres relaciones exactas (equivalencia,
+   jerárquica, asociativa) más teoría de facetas, no solo "usar SKOS" en
+   abstracto. *Qué integrar*: una tabla `tesauro_conceptos_relaciones(id_concepto,
+   tipo_relacion CHECK IN ('equivalencia','jerarquica','asociativa'),
+   id_concepto_relacionado, fuente)` — mismo patrón ya probado en este esquema
+   (`*_autoridades`, `actividades_agentes`) de tabla de unión con un discriminador
+   de tipo, en vez de una ontología SKOS completa que nadie en este proyecto va a
+   consultar vía SPARQL todavía. *Costo*: bajo — una tabla más, sin tocar el resto
+   del esquema; migrar `esquema_clasificacion` a esta tabla es trabajo manual de
+   clasificación, no de ingeniería.
+
+3. **CRMgeo (formalización, no solo mención) para `lugares`/`cartografia.geojson`**.
+   *Por qué*: el proyecto ya declara coordenadas (`lugares.latitud`/`longitud`) y
+   un GeoJSON aparte sin vínculo ontológico declarado entre ambos; CRMgeo da clases
+   concretas (`wgs84:Point` como subclase de `SP6 Declarative Place`, `SP4 Spatial
+   Coordinate Reference System` para el sistema de referencia) que hoy no existen
+   ni como metadato formal (`cartografia.geojson` solo anota `"projection":
+   "WGS84"` en texto, sin una clase que lo represente). *Qué integrar*: al exportar
+   el TTL, declarar cada `lugares` como `crmgeo:SP6_Declarative_Place` con una
+   geometría `wgs84:Point`, y una única instancia de `SP4_Spatial_Coordinate_
+   Reference_System` con el EPSG correspondiente (4326 para WGS84), referenciada
+   por todos los puntos — no requiere cambiar `db/schema.sql` (las columnas
+   `latitud`/`longitud` ya existen), solo el paso de exportación a TTL. *Costo*:
+   medio — toca `scripts/etl/output_generator.py` más que el esquema.
+
+4. **CRMdig para `actividades_portafolio`/`Portafolio_Digital_Web`** (candidato
+   nuevo, no mencionado en ninguna versión anterior de este documento). *Por qué*:
+   es la única fila de "actividad" cuyo objeto es intrínsecamente digital
+   (repositorios, endpoints SPARQL, accesibilidad WCAG) — CRMdig modela
+   formalmente la cadena de producción/derivación de un objeto digital, que
+   `P108_has_produced` (genérico, ya usado para el resto de `actividades`) no
+   distingue de la producción de un objeto físico o intelectual. *Qué integrar*:
+   ninguna tabla nueva todavía — primero decidir, documentándolo, si el volumen
+   actual (11 filas en `actividades_portafolio`) justifica una extensión CRMdig
+   real o si basta con nombrar la clase en el TTL exportado. *Costo*: bajo si solo
+   se nombra la clase; alto si se modela la cadena de producción digital completa
+   — no se recomienda ese alcance completo todavía, por desproporcionado al tamaño
+   actual de esa tabla.
+
+5. **SHACL para validar `jaime_knowledge_graph.ttl`** (hueco nuevo, no identificado
+   hasta esta revisión). *Por qué*: `scripts/etl/validation.py::DataValidator`
+   valida los diccionarios Python *antes* de exportar a TTL — nunca se valida el
+   archivo TTL que de verdad se publica y que un consumidor externo (SPARQL,
+   otra herramienta LOD) leería. Es una capa de validación distinta y
+   complementaria a la ya existente, no una repetición. *Qué integrar*: un archivo
+   de shapes SHACL (`data/shapes.ttl`) que declare, por tipo de nodo, las
+   propiedades obligatorias y sus rangos (p. ej. todo `Agent` debe tener `label`;
+   `period.start`, si existe, debe ser un entero), más un paso nuevo en
+   `scripts/build.py` que valide el TTL exportado contra esas shapes antes de
+   `AUDIT PASSED`. *Costo*: medio — herramienta nueva (`pyshacl` u otra
+   implementación), un archivo de shapes a mantener, un paso más en el build.
+
+6. **PROV-O como triples RDF reales en el TTL exportado** (eleva la prioridad de
+   la recomendación anterior, que seguía pendiente). *Por qué*: `[1.5.0]` ya alineó
+   la terminología relacional (`estado_verificacion`, `fecha_consulta_edtf`,
+   agente verificador en `observaciones`) con los conceptos de PROV-O, pero
+   `jaime_knowledge_graph.ttl` no exporta ningún triple `prov:Entity`/
+   `prov:Activity`/`prov:Agent` — la disciplina de procedencia vive solo en la
+   base relacional, no llega al grafo que de verdad se publica. *Qué integrar*:
+   en la exportación TTL, por cada fila `verificado` de `*_autoridades`, un triple
+   `prov:wasGeneratedBy` enlazando el identificador externo con una actividad de
+   verificación fechada (`fecha_consulta_edtf`) y atribuida a un `prov:Agent`
+   (hoy solo texto en `observaciones`). *Costo*: medio, ya hay el dato relacional
+   completo — solo falta el paso de exportación.
+
+7. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
+   vez de una ontología propia implícita. Sin cambio respecto a la versión
+   anterior de esta lista: sigue pendiente, y sigue teniendo sentido hacerlo junto
+   con (6), ya que ambos tocan el mismo paso de exportación TTL.
+
+8. **Documentar la base teórica de los vocabularios `CHECK` cerrados** (`tipo_agente`,
+   `tipos_actividad`, `fuente_autoridad`) — recomendación de Hjørland (2013),
+   explícita sobre la perspectiva crítica/decolonial/de género que el README ya
+   declara. *Por qué*: estas listas se derivaron empíricamente de los valores que
+   ya aparecían en el dataset maestro, no de una categorización teórica
+   justificada — Hjørland argumenta que toda clasificación revela (o esconde) una
+   postura teórica, y el README de este proyecto reivindica una postura
+   explícita. *Qué integrar*: no una tabla nueva, sino un comentario en
+   `db/schema.sql` junto a cada `CHECK`, y una sección en `MODELO_ENTIDAD_RELACION.md`
+   que explique el criterio de cada categoría. *Costo*: bajo, pero es trabajo de
+   reflexión/redacción, no de ingeniería — no se prioriza su implementación
+   automática en esta pasada.
+
+9. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM
+   completo (ítem 7) resulta demasiado pesado de mantener. Sin cambio: sigue como
+   alternativa de respaldo, no como recomendación activa.
+
+**Nota de alcance**: esta lista es una evaluación y propuesta, no una
+implementación. Ningún ítem de 2–9 se ha tocado en el esquema (`db/schema.sql`)
+ni en el pipeline todavía; se documentan aquí priorizados, con el razonamiento
+de por qué cada uno importa y qué tocaría concretamente, para decidir con el
+usuario cuál abordar primero.
 
 ## 4. Procedencia de esta revisión
 
