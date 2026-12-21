@@ -27,7 +27,7 @@
       "period": {
         "start": 1989,
         "end": null,
-        "display": "1989-presente"
+        "display": "1989/.."
       },
       "orcid": "0000-0002-2563-6676",
       "wikidata": null,
@@ -57,7 +57,7 @@
       "period": {
         "start": 2010,
         "end": null,
-        "display": "2010-presente"
+        "display": "2010/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -347,7 +347,7 @@
       "period": {
         "start": 1794,
         "end": 1870,
-        "display": "1794-1870"
+        "display": "1794/1870"
       },
       "orcid": null,
       "wikidata": null,
@@ -377,7 +377,7 @@
       "period": {
         "start": 1822,
         "end": 1878,
-        "display": "1822-1878"
+        "display": "1822/1878"
       },
       "orcid": null,
       "wikidata": null,
@@ -407,7 +407,7 @@
       "period": {
         "start": 1818,
         "end": 1899,
-        "display": "1818-1899"
+        "display": "1818/1899"
       },
       "orcid": null,
       "wikidata": null,
@@ -437,7 +437,7 @@
       "period": {
         "start": 1814,
         "end": 1879,
-        "display": "1814-1879"
+        "display": "1814/1879"
       },
       "orcid": null,
       "wikidata": null,
@@ -467,7 +467,7 @@
       "period": {
         "start": 1820,
         "end": 1900,
-        "display": "1820-1900"
+        "display": "1820/1900"
       },
       "orcid": null,
       "wikidata": null,
@@ -497,7 +497,7 @@
       "period": {
         "start": 1918,
         "end": 1993,
-        "display": "1918-1993"
+        "display": "1918/1993"
       },
       "orcid": null,
       "wikidata": null,
@@ -527,7 +527,7 @@
       "period": {
         "start": 1917,
         "end": 1967,
-        "display": "1917-1967"
+        "display": "1917/1967"
       },
       "orcid": null,
       "wikidata": null,
@@ -557,7 +557,7 @@
       "period": {
         "start": 1967,
         "end": 1986,
-        "display": "1967-1986"
+        "display": "1967/1986"
       },
       "orcid": null,
       "wikidata": null,
@@ -587,7 +587,7 @@
       "period": {
         "start": 1937,
         "end": null,
-        "display": "1937-presente"
+        "display": "1937/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -617,7 +617,7 @@
       "period": {
         "start": 1811,
         "end": 1879,
-        "display": "1811-1879"
+        "display": "1811/1879"
       },
       "orcid": null,
       "wikidata": null,
@@ -647,7 +647,7 @@
       "period": {
         "start": 1890,
         "end": 1969,
-        "display": "1890-1969"
+        "display": "1890/1969"
       },
       "orcid": null,
       "wikidata": null,
@@ -677,7 +677,7 @@
       "period": {
         "start": 1872,
         "end": 1960,
-        "display": "1872-1960"
+        "display": "1872/1960"
       },
       "orcid": null,
       "wikidata": null,
@@ -707,7 +707,7 @@
       "period": {
         "start": 1855,
         "end": 1941,
-        "display": "1855-1941"
+        "display": "1855/1941"
       },
       "orcid": null,
       "wikidata": null,
@@ -737,7 +737,7 @@
       "period": {
         "start": 1880,
         "end": 1964,
-        "display": "1880-1964"
+        "display": "1880/1964"
       },
       "orcid": null,
       "wikidata": null,
@@ -767,7 +767,7 @@
       "period": {
         "start": 1886,
         "end": 1964,
-        "display": "1886-1964"
+        "display": "1886/1964"
       },
       "orcid": null,
       "wikidata": null,
@@ -849,7 +849,7 @@
       "period": {
         "start": 1972,
         "end": null,
-        "display": "1972-presente"
+        "display": "1972/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -879,7 +879,7 @@
       "period": {
         "start": 1956,
         "end": null,
-        "display": "1956-presente"
+        "display": "1956/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -909,7 +909,7 @@
       "period": {
         "start": 1971,
         "end": null,
-        "display": "1971-presente"
+        "display": "1971/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -939,7 +939,7 @@
       "period": {
         "start": 1906,
         "end": 1996,
-        "display": "1906-1996"
+        "display": "1906/1996"
       },
       "orcid": null,
       "wikidata": null,
@@ -969,7 +969,7 @@
       "period": {
         "start": 1920,
         "end": 2022,
-        "display": "1920-2022"
+        "display": "1920/2022"
       },
       "orcid": null,
       "wikidata": null,
@@ -999,7 +999,7 @@
       "period": {
         "start": 1901,
         "end": 1972,
-        "display": "1901-1972"
+        "display": "1901/1972"
       },
       "orcid": null,
       "wikidata": null,
@@ -1029,7 +1029,7 @@
       "period": {
         "start": 1894,
         "end": 1983,
-        "display": "1894-1983"
+        "display": "1894/1983"
       },
       "orcid": null,
       "wikidata": null,
@@ -1059,7 +1059,7 @@
       "period": {
         "start": 1991,
         "end": null,
-        "display": "1991-presente"
+        "display": "1991/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -1089,7 +1089,7 @@
       "period": {
         "start": 1978,
         "end": null,
-        "display": "1978-presente"
+        "display": "1978/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -1119,7 +1119,7 @@
       "period": {
         "start": 1977,
         "end": null,
-        "display": "1977-presente"
+        "display": "1977/.."
       },
       "orcid": null,
       "wikidata": null,
@@ -5701,7 +5701,7 @@
       "source": "PRJ_0008",
       "target": "PRJ_0008_N01",
       "predicate": "crm:P9_consists_of",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América integra el Nodo Argentina - San Juan (Museo Franklin Rawson)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -5710,7 +5710,7 @@
       "source": "PRJ_0008",
       "target": "PRJ_0008_N02",
       "predicate": "crm:P9_consists_of",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América integra el Nodo Argentina - Buenos Aires (IIPC-TAREA UNSAM)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -5719,7 +5719,7 @@
       "source": "PRJ_0008",
       "target": "PRJ_0008_N03",
       "predicate": "crm:P9_consists_of",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América integra el Nodo Perú (MALI)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -5728,7 +5728,7 @@
       "source": "PRJ_0008",
       "target": "PRJ_0008_N04",
       "predicate": "crm:P9_consists_of",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América integra el Nodo Brasil (Pinacoteca de São Paulo)",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -6997,7 +6997,7 @@
       "source": "PER_0002",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Gloria Cortés co-dirige el proyecto Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7006,7 +7006,7 @@
       "source": "PER_0006",
       "target": "PRJ_0007",
       "predicate": "crm:P14i_performed",
-      "year": "2015-2020",
+      "year": "2015/2020",
       "description": "Antonia Viu participó en proyecto Cultures of reading",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7015,7 +7015,7 @@
       "source": "PER_0014",
       "target": "PRJ_0001",
       "predicate": "crm:P14i_performed",
-      "year": "2018-2024",
+      "year": "2018/2024",
       "description": "Katherine Vyhmeister trabajó en proyecto Arquitectura Art Déco",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7024,7 +7024,7 @@
       "source": "PER_0001",
       "target": "PER_0013",
       "predicate": "crm:P14i_performed",
-      "year": "2005-2010",
+      "year": "2005/2010",
       "description": "Jaime Cuevas fue asistente de investigación de Fernando Guzmán en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7033,7 +7033,7 @@
       "source": "PER_0001",
       "target": "PER_0003",
       "predicate": "crm:P14i_performed",
-      "year": "2005-2010",
+      "year": "2005/2010",
       "description": "Jaime Cuevas fue asistente de investigación de Marcela Drien en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7042,7 +7042,7 @@
       "source": "PER_0001",
       "target": "PER_0014",
       "predicate": "crm:P14i_performed",
-      "year": "2005-2010",
+      "year": "2005/2010",
       "description": "Jaime Cuevas fue asistente de investigación de Katherine Vyhmeister en la UAI",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7069,7 +7069,7 @@
       "source": "PER_0006",
       "target": "ORG_0015",
       "predicate": "crm:P14i_performed",
-      "year": "2015-2017",
+      "year": "2015/2017",
       "description": "Antonia Viu realizó pasantía académica en Harvard University",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7078,7 +7078,7 @@
       "source": "PER_0001",
       "target": "PRJ_0017",
       "predicate": "crm:P14i_performed",
-      "year": "2019-2020",
+      "year": "2019/2020",
       "description": "Jaime Cuevas participó en curación de Callejera Madrid",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -7249,7 +7249,7 @@
       "source": "PER_0015",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Raymond Monvoisin es sujeto del proyecto Monvoisin en América",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -8023,7 +8023,7 @@
       "source": "PRJ_0008",
       "target": "LOC_0016",
       "predicate": "crm:P7_took_place_at",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América - Nodo Brasil tomó lugar en Pinacoteca do Estado",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -8032,7 +8032,7 @@
       "source": "PRJ_0008",
       "target": "LOC_0017",
       "predicate": "crm:P7_took_place_at",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América - Nodo Argentina (San Juan) tomó lugar en Museo Franklin Rawson",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -8041,7 +8041,7 @@
       "source": "PRJ_0008",
       "target": "LOC_0014",
       "predicate": "crm:P7_took_place_at",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en Fundación TyPA/CAIA UBA",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
@@ -8050,7 +8050,7 @@
       "source": "PRJ_0008",
       "target": "LOC_0018",
       "predicate": "crm:P7_took_place_at",
-      "year": "2017-2025",
+      "year": "2017/2025",
       "description": "Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en IIPC-TAREA, UNSAM",
       "_sheet_name": "Relaciones_Grafo_LOD"
     },

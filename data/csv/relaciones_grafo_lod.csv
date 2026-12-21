@@ -10,10 +10,10 @@ REL_0009,EXP_0001,crm:P9_consists_of,EXP_0001_M01,2025,Episodio Monvoisin incluy
 REL_0010,EXP_0001,crm:P9_consists_of,EXP_0001_M02,2025,Episodio Monvoisin incluye traslado de obra José Tomás de Urmeneta desde Victoria
 REL_0011,EXP_0001,crm:P9_consists_of,EXP_0001_M03,2025,Episodio Monvoisin incluye traslado de Palacio Cousiño
 REL_0012,EXP_0001,crm:P9_consists_of,EXP_0001_M04,2025,Episodio Monvoisin incluye traslado de Abdicación de O'Higgins desde Maipú
-REL_0013,PRJ_0008,crm:P9_consists_of,PRJ_0008_N01,2017-2025,Monvoisin en América integra el Nodo Argentina - San Juan (Museo Franklin Rawson)
-REL_0014,PRJ_0008,crm:P9_consists_of,PRJ_0008_N02,2017-2025,Monvoisin en América integra el Nodo Argentina - Buenos Aires (IIPC-TAREA UNSAM)
-REL_0015,PRJ_0008,crm:P9_consists_of,PRJ_0008_N03,2017-2025,Monvoisin en América integra el Nodo Perú (MALI)
-REL_0016,PRJ_0008,crm:P9_consists_of,PRJ_0008_N04,2017-2025,Monvoisin en América integra el Nodo Brasil (Pinacoteca de São Paulo)
+REL_0013,PRJ_0008,crm:P9_consists_of,PRJ_0008_N01,2017/2025,Monvoisin en América integra el Nodo Argentina - San Juan (Museo Franklin Rawson)
+REL_0014,PRJ_0008,crm:P9_consists_of,PRJ_0008_N02,2017/2025,Monvoisin en América integra el Nodo Argentina - Buenos Aires (IIPC-TAREA UNSAM)
+REL_0015,PRJ_0008,crm:P9_consists_of,PRJ_0008_N03,2017/2025,Monvoisin en América integra el Nodo Perú (MALI)
+REL_0016,PRJ_0008,crm:P9_consists_of,PRJ_0008_N04,2017/2025,Monvoisin en América integra el Nodo Brasil (Pinacoteca de São Paulo)
 REL_0017,PRJ_0008,crm:P129i_is_subject_of,COM_0001,2024,Monvoisin en América es difundido en entrevista radial El Semáforo
 REL_0018,PRJ_0008,crm:P129i_is_subject_of,COM_0002,2024,Monvoisin en América es analizado en podcast La Hora del Museo
 REL_0019,PRJ_0008,crm:P129i_is_subject_of,COM_0020,2020,Monvoisin en América genera el ciclo de 5 conversatorios Live en Instagram MNBA
@@ -154,16 +154,16 @@ REL_0168,PER_0008,crm:P11_had_participant,EXP_0008,Camila Caris Seguel participa
 REL_0169,PER_0011,crm:P11_had_participant,EXP_0007,Montserrat Rojas Corradi participated/curated EXP_0007,
 REL_0170,PER_0011,crm:P11_had_participant,EXP_0009,Montserrat Rojas Corradi participated/curated EXP_0009,
 REL_0171,PER_0002,crm:P14i_performed,PUB_0001,2023,Gloria Cortés co-editó y co-autorizó el libro Monvoisin en América
-REL_0172,PER_0002,crm:P14i_performed,PRJ_0008,2017-2025,Gloria Cortés co-dirige el proyecto Monvoisin en América
-REL_0173,PER_0006,crm:P14i_performed,PRJ_0007,2015-2020,Antonia Viu participó en proyecto Cultures of reading
-REL_0174,PER_0014,crm:P14i_performed,PRJ_0001,2018-2024,Katherine Vyhmeister trabajó en proyecto Arquitectura Art Déco
-REL_0175,PER_0001,crm:P14i_performed,PER_0013,2005-2010,Jaime Cuevas fue asistente de investigación de Fernando Guzmán en la UAI
-REL_0176,PER_0001,crm:P14i_performed,PER_0003,2005-2010,Jaime Cuevas fue asistente de investigación de Marcela Drien en la UAI
-REL_0177,PER_0001,crm:P14i_performed,PER_0014,2005-2010,Jaime Cuevas fue asistente de investigación de Katherine Vyhmeister en la UAI
+REL_0172,PER_0002,crm:P14i_performed,PRJ_0008,2017/2025,Gloria Cortés co-dirige el proyecto Monvoisin en América
+REL_0173,PER_0006,crm:P14i_performed,PRJ_0007,2015/2020,Antonia Viu participó en proyecto Cultures of reading
+REL_0174,PER_0014,crm:P14i_performed,PRJ_0001,2018/2024,Katherine Vyhmeister trabajó en proyecto Arquitectura Art Déco
+REL_0175,PER_0001,crm:P14i_performed,PER_0013,2005/2010,Jaime Cuevas fue asistente de investigación de Fernando Guzmán en la UAI
+REL_0176,PER_0001,crm:P14i_performed,PER_0003,2005/2010,Jaime Cuevas fue asistente de investigación de Marcela Drien en la UAI
+REL_0177,PER_0001,crm:P14i_performed,PER_0014,2005/2010,Jaime Cuevas fue asistente de investigación de Katherine Vyhmeister en la UAI
 REL_0178,PER_0001,crm:P14i_performed,ORG_0031,2016,Jaime Cuevas participó en congreso internacional de CAIA en Buenos Aires
 REL_0179,PER_0001,crm:P14i_performed,ORG_0017,2022,Jaime Cuevas ganó Premio Iberoamericano de Wikimedia Argentina/TyPA
-REL_0181,PER_0006,crm:P14i_performed,ORG_0015,2015-2017,Antonia Viu realizó pasantía académica en Harvard University
-REL_0184,PER_0001,crm:P14i_performed,PRJ_0017,2019-2020,Jaime Cuevas participó en curación de Callejera Madrid
+REL_0181,PER_0006,crm:P14i_performed,ORG_0015,2015/2017,Antonia Viu realizó pasantía académica en Harvard University
+REL_0184,PER_0001,crm:P14i_performed,PRJ_0017,2019/2020,Jaime Cuevas participó en curación de Callejera Madrid
 REL_0185,PER_0015,crm:P129i_is_subject_of,PUB_0001,2023,Raymond Monvoisin es sujeto principal de Monvoisin en América
 REL_0186,PER_0015,crm:P129i_is_subject_of,PUB_0010,2023,Monvoisin es tema central en introducción
 REL_0187,PER_0015,crm:P129i_is_subject_of,PUB_0014,2023,Catastro y documentación de obra de Monvoisin
@@ -182,7 +182,7 @@ REL_0199,PER_0016,crm:P14i_performed,EXP_0001,2025,Clara Filleul participó en e
 REL_0200,PER_0017,crm:P14i_performed,EXP_0001,2025,Procesa Sarmiento participó en exposición Episodio Monvoisin
 REL_0201,PER_0018,crm:P14i_performed,EXP_0001,2025,Gregorio Torres participó en exposición Episodio Monvoisin
 REL_0202,PER_0019,crm:P14i_performed,EXP_0001,2025,Francisco Javier Mandiola participó en exposición Episodio Monvoisin
-REL_0203,PER_0015,crm:P14i_performed,PRJ_0008,2017-2025,Raymond Monvoisin es sujeto del proyecto Monvoisin en América
+REL_0203,PER_0015,crm:P14i_performed,PRJ_0008,2017/2025,Raymond Monvoisin es sujeto del proyecto Monvoisin en América
 REL_0204,PER_0016,crm:P14i_performed,PRJ_0006,2023,Clara Filleul es sujeto del proyecto sobre ausencias femeninas
 REL_0205,PER_0017,crm:P14i_performed,PRJ_0006,2023,Procesa Sarmiento es sujeto del proyecto sobre ausencias femeninas
 REL_0206,PER_0005,crm:P14i_performed,PUB_0002,2019,Milencka Vidal co-autora de Catastro y visualidad de afromestizos
@@ -269,10 +269,10 @@ REL_311,EXP_0001,crm:P14i_performed,PRJ_0008,,Exposición Episodio Monvoisin coo
 REL_312,CAR_0014,crm:P14i_performed,PRJ_0008,,Rol investigador vinculado al proyecto
 REL_313,CAR_0015,crm:P14i_performed,EXP_0001,,Gestor coordinó logística de Exposición Episodio Monvoisin
 REL_314,CAR_0017,crm:P14i_performed,EXP_DESACATOS,,Pasante en investigación para Exposición Desacatos
-REL_0320,PRJ_0008,crm:P7_took_place_at,LOC_0016,2017-2025,Monvoisin en América - Nodo Brasil tomó lugar en Pinacoteca do Estado
-REL_0321,PRJ_0008,crm:P7_took_place_at,LOC_0017,2017-2025,Monvoisin en América - Nodo Argentina (San Juan) tomó lugar en Museo Franklin Rawson
-REL_0322,PRJ_0008,crm:P7_took_place_at,LOC_0014,2017-2025,Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en Fundación TyPA/CAIA UBA
-REL_0323,PRJ_0008,crm:P7_took_place_at,LOC_0018,2017-2025,"Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en IIPC-TAREA, UNSAM"
+REL_0320,PRJ_0008,crm:P7_took_place_at,LOC_0016,2017/2025,Monvoisin en América - Nodo Brasil tomó lugar en Pinacoteca do Estado
+REL_0321,PRJ_0008,crm:P7_took_place_at,LOC_0017,2017/2025,Monvoisin en América - Nodo Argentina (San Juan) tomó lugar en Museo Franklin Rawson
+REL_0322,PRJ_0008,crm:P7_took_place_at,LOC_0014,2017/2025,Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en Fundación TyPA/CAIA UBA
+REL_0323,PRJ_0008,crm:P7_took_place_at,LOC_0018,2017/2025,"Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en IIPC-TAREA, UNSAM"
 REL_0325,COM_0011,crm:P7_took_place_at,LOC_0065,2016,III Encuentro CAIA/UBA tomó lugar en Facultad de Filosofía y Letras
 REL_0326,COM_0007,crm:P7_took_place_at,LOC_0040,2017,X Jornadas de história da arte tomó lugar en UNIFESP (São Paulo)
 REL_0330,ORG_0043,crm:P355_is_area_of,ORG_0013,2025,"Promoción del Arte es un área del Ministerio de Educación, Cultura y Deporte"

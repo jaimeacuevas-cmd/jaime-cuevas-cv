@@ -131,7 +131,7 @@ def normalize_url(url: Optional[str]) -> Optional[str]:
 
 def normalize_period(period: Optional[str]) -> Optional[dict]:
     """
-    Normalize period strings: '2020-2023' or '2020-presente'
+    Normalize EDTF interval strings: '2020/2023' or '2020/..' (open end).
     Returns dict with 'start' and 'end' or None.
     """
     if not period or period in ('[N/A]', 'N/A', ''):
@@ -139,8 +139,8 @@ def normalize_period(period: Optional[str]) -> Optional[dict]:
 
     period_str = str(period).strip()
 
-    # Pattern: YYYY-YYYY or YYYY-presente
-    pattern = r'^(\d{4})\s*-\s*(.+)$'
+    # EDTF Level 0/1 interval: YYYY/YYYY or YYYY/.. (open end)
+    pattern = r'^(\d{4})\s*/\s*(.+)$'
     match = re.match(pattern, period_str)
 
     if not match:
@@ -150,7 +150,7 @@ def normalize_period(period: Optional[str]) -> Optional[dict]:
     end_str = match.group(2).lower().strip()
 
     end_year = None
-    if end_str not in ('presente', 'present', 'ongoing', 'current'):
+    if end_str not in ('..', 'presente', 'present', 'ongoing', 'current'):
         try:
             end_year = int(end_str)
         except ValueError:

@@ -244,3 +244,30 @@ def test_tesauro_conceptos_no_tiene_terminos_alternativos_en_la_tabla_base(conn)
     filas con '|') salió a tesauro_conceptos_alt_labels."""
     columnas = {row[1] for row in conn.execute("PRAGMA table_info(tesauro_conceptos)")}
     assert "terminos_alternativos" not in columnas
+
+
+def test_periodos_no_usan_guion_crudo_como_separador_de_rango(conn):
+    """Auditoría §11 (EDTF): 'YYYY-YYYY'/'YYYY-presente' no es EDTF Level 0/1
+    (el separador de intervalo es '/', el final abierto es '..'). Verifica
+    que ninguna fila use el formato incorrecto tras la corrección."""
+    import re
+
+    patron_rango_crudo = re.compile(r"^\d{4}-\d{4}$|^\d{4}-presente$")
+
+    filas = conn.execute(
+        "SELECT id_agente, periodo_actividad FROM personas WHERE periodo_actividad IS NOT NULL"
+    ).fetchall()
+    malos = [f for f in filas if patron_rango_crudo.match(f[1] or "")]
+    assert not malos, f"personas.periodo_actividad con rango no-EDTF: {malos}"
+
+    filas = conn.execute(
+        "SELECT id_relacion, anio_edtf FROM relaciones_grafo_lod WHERE anio_edtf IS NOT NULL"
+    ).fetchall()
+    malos = [f for f in filas if patron_rango_crudo.match(f[1] or "")]
+    assert not malos, f"relaciones_grafo_lod.anio_edtf con rango no-EDTF: {malos}"
+
+    filas = conn.execute(
+        "SELECT id_actividad, periodo_inicio FROM actividades WHERE periodo_inicio IS NOT NULL"
+    ).fetchall()
+    malos = [f for f in filas if re.match(r"^\d{4}-\d{4}$", f[1] or "")]
+    assert not malos, f"actividades.periodo_inicio con rango sin dividir: {malos}"

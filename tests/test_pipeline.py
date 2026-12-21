@@ -128,3 +128,25 @@ def test_autoridades_externas_e_identificadores_llegan_al_grafo(grafo_completo):
 
     mnba_loc = nodes["LOC_0001"]
     assert mnba_loc["wikidata"] == "Q775376"
+
+
+def test_periodo_actividad_edtf_se_parsea_correctamente(grafo_completo):
+    """Regresión: personas.periodo_actividad pasó de 'YYYY-YYYY'/'YYYY-presente'
+    (no EDTF) a 'YYYY/YYYY'/'YYYY/..' (EDTF Level 0/1). normalize_period()
+    debe seguir devolviendo start/end, no None, para estos valores."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+
+    jaime = nodes["PER_0001"]
+    assert jaime["period"] == {"start": 1989, "end": None, "display": "1989/.."}
+
+    monvoisin = nodes["PER_0015"]
+    assert monvoisin["period"] == {"start": 1794, "end": 1870, "display": "1794/1870"}
+
+
+def test_actividades_periodo_dividido_no_queda_como_rango_crudo(grafo_completo):
+    """Regresión: PUB_0017/PRJ_0008*/PRJ_0015 tenían el rango 'YYYY-YYYY'
+    entero en periodo_inicio con periodo_fin vacío. Tras dividirlo, el año
+    de la Publicación debe venir ya limpio desde la fuente."""
+    nodes = {n["id"]: n for n in grafo_completo["nodes"]}
+    pub_0017 = nodes["PUB_0017"]
+    assert pub_0017["year"] == 2014

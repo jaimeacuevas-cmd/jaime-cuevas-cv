@@ -121,6 +121,28 @@ Dada la tasa de error encontrada al verificar QID *sin* duplicado aparente (2 de
 
 → **Tratamiento**: `scripts/verificar_autoridades_wikidata.py` (nuevo) descarga evidencia (label/descripción/P31 de Wikidata) en lotes de 6 QID por ejecución — nunca decide por sí solo si un QID es correcto, solo reúne evidencia para que se decida con criterio ("nunca adivinado") — y una tarea programada (`trig_01AMhbbae3i3G1YyyqMaTyB5`, cada 2 horas) la ejecuta, aplica los casos con evidencia clara, corre la suite de pruebas y el build, y commitea el progreso, hasta agotar la cola de 100 filas pendientes o hasta que el usuario la detenga.
 
+## 11. Incumplimiento de EDTF en campos de periodo y coma sin escapar en `fuentes_del_proyecto.csv` (hallazgo tras revisar qué más indica la bibliografía, 21/12/2026)
+
+Al revisar qué más era pertinente de la bibliografía ya adoptada (`BIBLIOGRAFIA_FUNDAMENTOS.md`), se leyó la ficha sellada de LOC EDTF 2019 (`fichas_base/37411c18f3fd_LOC_EDTF_2019.md`, citada en `data/fuentes_del_proyecto.csv` desde `[1.4.0]` para "sustituir fechas en texto libre... por EDTF en ano/fecha_exacta"), y se encontró que ese reemplazo nunca se había completado: tres campos de fecha usaban un guion simple (`YYYY-YYYY`, `YYYY-presente`) como separador de rango, que **no es sintaxis EDTF válida** — EDTF Level 0/1 usa `/` como separador de intervalo (`2008/2011`) y `..` para un extremo abierto (`1989/..`), reservando el guion para los componentes internos de una sola fecha (`2005-09-24`).
+
+Medido contra los datos reales:
+
+| Campo | Filas con rango no-EDTF | Ejemplo |
+|---|---|---|
+| `personas.periodo_actividad` | 28/43 (65%; el resto son años sueltos o etiquetas no-fecha como "Contemporánea") | `'1794-1870'`, `'1989-presente'` |
+| `relaciones_grafo_lod.anio_edtf` | 17/115 valores distintos | `'2005-2010'`, `'2017-2025'` |
+| `actividades.periodo_inicio` (con `periodo_fin` vacío) | 7 filas (`PUB_0017`, `PRJ_0008`, `PRJ_0008_N01..N04`, `PRJ_0015`) | `'2014-2017'` con `periodo_fin=''` |
+
+Para `actividades`, el esquema ya provee `periodo_inicio`/`periodo_fin` como columnas separadas — el defecto no era de sintaxis EDTF sino que el rango completo se había cargado entero en `periodo_inicio`, dejando `periodo_fin` vacío. Se corrigió **dividiendo** esas 7 filas (p. ej. `PUB_0017`: `periodo_inicio='2014'`, `periodo_fin='2017'`), no reformateando un separador, porque ahí sí existe la columna correcta para el dato.
+
+Para `personas.periodo_actividad` y `relaciones_grafo_lod.anio_edtf` (campos de una sola columna, sin un par inicio/fin disponible) se convirtió el separador: `YYYY-YYYY` → `YYYY/YYYY`, `YYYY-presente` → `YYYY/..` (notación EDTF para un intervalo abierto, reemplazando la palabra "open" de borradores previos de la especificación). Se verificó que `scripts/etl/transformation.py` solo consume estos valores a través de `normalize_period()` (para `periodo_actividad`, en `_transform_agent`) y como paso directo sin parseo (para `anio_edtf`, en el transform de relaciones) — `normalize_period()` se actualizó en consecuencia (`scripts/etl/utils.py`) para reconocer `/` como separador y `..` como extremo abierto.
+
+**Hallazgo colateral, no corregido aquí**: `normalize_period(row.get('periodo'))` se invoca en `_transform_education`/`_transform_position`/`_transform_exhibition`/`_transform_project`, pero ninguna de esas filas trae una clave `'periodo'` (traen `periodo_inicio`/`periodo_fin` por separado) — esas 4 llamadas siempre devuelven `None`, con o sin este arreglo. Es un defecto preexistente, independiente del formato EDTF, que no se tocó en esta pasada por quedar fuera del pedido explícito ("corrige el EDTF").
+
+Aparte, al revisar `data/fuentes_del_proyecto.csv` para esta misma pregunta, se encontró que **5 de sus 29 filas tenían una coma sin entrecomillar** dentro de `aplicacion_propuesta_en_jaime_cuevas_cv` (PROV-O, Linked Art "Objects - Aboutness", Centelles & Ferran 2024, Hjørland 2013, "El modelo relacional"), lo que rompía la alineación de columnas bajo un parser CSV estándar (`csv.DictReader` leía el inicio de `estado_ficha_base` como si fuera parte del campo anterior). Se corrigió entrecomillando esos 5 campos (y escapando la comilla interna de uno de ellos, que citaba literalmente `"palabras_clave"`). Al verificar la columna `estado_ficha_base` resultante contra el directorio real `bibliografia_central/fichas_base/` (verdad de base, por hash SHA-256), se encontró además que la fila de EDTF decía `sin ficha base (solo catalogado)` pese a que su ficha sí existe y está sellada (la misma citada arriba) — un desfase no relacionado con el bug de comillas, también corregido.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.6.0]`. Pruebas de regresión nuevas: `tests/test_esquema_sqlite.py::test_periodos_no_usan_guion_crudo_como_separador_de_rango`, `tests/test_pipeline.py::test_periodo_actividad_edtf_se_parsea_correctamente`, `tests/test_pipeline.py::test_actividades_periodo_dividido_no_queda_como_rango_crudo`, `tests/test_fuentes_del_proyecto.py` (nuevo archivo, cubre la alineación de columnas de `fuentes_del_proyecto.csv`, sin cobertura previa).
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

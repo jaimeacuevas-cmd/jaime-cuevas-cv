@@ -6,6 +6,22 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.6.0] - 2026-12-21
+
+### Fixed
+- **Incumplimiento de EDTF en campos de periodo** (`AUDITORIA_DATASET_2026-12-21.md §11`, hallazgo al revisar qué más indicaba la bibliografía ya adoptada — ficha sellada LOC EDTF 2019, `fichas_base/37411c18f3fd_LOC_EDTF_2019.md`): `personas.periodo_actividad` (28/43 filas) y `relaciones_grafo_lod.anio_edtf` (17/115 valores distintos) usaban un guion simple como separador de rango (`'1794-1870'`, `'2017-2025'`), que no es sintaxis EDTF — se convirtieron a notación EDTF Level 0/1 real: `/` como separador de intervalo (`'1794/1870'`) y `..` como extremo abierto (`'1989/..'`, reemplazando `'1989-presente'`). `scripts/etl/utils.py::normalize_period()` se actualizó para parsear `/`/`..` en vez de `-`/`presente`.
+- **7 filas de `actividades.csv` con un rango de años completo cargado en `periodo_inicio` y `periodo_fin` vacío** (`PUB_0017`, `PRJ_0008`, `PRJ_0008_N01`–`_N04`, `PRJ_0015`): se dividieron en las dos columnas que el esquema ya provee para esto (p. ej. `PUB_0017`: `periodo_inicio='2014'`, `periodo_fin='2017'`), en vez de solo reformatear el separador — confirmado sin efecto visible en el grafo exportado (`_transform_publication` ya dividía `ano` defensivamente por `-`, que pasa a ser un no-op; `_transform_project` nunca lee `ano_adjudicacion`).
+- **5 filas de `data/fuentes_del_proyecto.csv` con una coma sin entrecomillar** dentro de `aplicacion_propuesta_en_jaime_cuevas_cv` (PROV-O, Linked Art "Objects - Aboutness", Centelles & Ferran 2024, Hjørland 2013, "El modelo relacional"), que rompían la alineación de columnas bajo `csv.DictReader` — entrecomilladas (y escapada la comilla interna de una de ellas, que citaba literalmente `"palabras_clave"`).
+- **`estado_ficha_base` desactualizado para la fila de EDTF** en el mismo archivo: decía `sin ficha base (solo catalogado)` pese a que su ficha ya existe y está sellada (verificado contra `bibliografia_central/fichas_base/` por hash SHA-256, no contra el CSV, que es el dato derivado) — corregido a `sellada (fichas_base/37411c18f3fd_LOC_EDTF_2019.md)`.
+
+### Added
+- 5 tests de regresión: `tests/test_esquema_sqlite.py::test_periodos_no_usan_guion_crudo_como_separador_de_rango` (sin guiones crudos en `personas`/`relaciones_grafo_lod`/`actividades`), `tests/test_pipeline.py::test_periodo_actividad_edtf_se_parsea_correctamente` y `::test_actividades_periodo_dividido_no_queda_como_rango_crudo` (extremo a extremo, grafo final), `tests/test_fuentes_del_proyecto.py` (nuevo archivo: alineación de columnas y valores válidos de `estado_ficha_base` — sin cobertura previa, ya que este CSV no se ingiere en SQLite).
+
+### Known issues (documentadas, no resueltas en esta versión)
+- **`normalize_period(row.get('periodo'))` en `_transform_education`/`_transform_position`/`_transform_exhibition`/`_transform_project` siempre devuelve `None`**: esas filas traen `periodo_inicio`/`periodo_fin` por separado, nunca una clave `'periodo'`. Defecto preexistente, independiente del formato EDTF — fuera del alcance de "corrige el EDTF", no corregido aquí.
+
+---
+
 ## [1.5.0] - 2026-12-21
 
 ### Added
