@@ -255,6 +255,19 @@ La brecha real estaba en `data/graph_data.json`: cada nodo exponía únicamente 
 
 → **Tratamiento**: ver `CHANGELOG.md [1.12.0]`. Prueba de regresión nueva: `tests/test_pipeline.py::test_graph_json_nombra_clase_cidoc_explicita` (verifica que ningún nodo real cae en el fallback `rdf:Resource` y que `type` se conserva intacto).
 
+## 18. Base teórica de los vocabularios `CHECK` cerrados (ítem 9, 21/12/2026)
+
+`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 9 señalaba que `tipo_agente`, `fuente_autoridad` y `tipos_actividad` se derivaron empíricamente de los valores ya presentes en el dataset maestro, no de una categorización teórica — y pedía, siguiendo a Hjørland (2013) (ficha sellada `65b20b734ff0_...`, 18 citas verificadas), documentar el criterio real de cada uno sin inventar una justificación retroactiva que no se aplicó al construirlos. Trabajo de reflexión/redacción, no de ingeniería: sin cambio de esquema ni de datos.
+
+Añadido: nueva sección `MODELO_ENTIDAD_RELACION.md §7`, con el criterio de cada vocabulario (resumen):
+- `tipo_agente`: marca el género gramatical explícitamente en el valor (`Histórico`/`Histórica`, etc.), alineado con la perspectiva de género que `README.md` ya declara, en vez de dejarlo implícito.
+- `fuente_autoridad`/`estado_verificacion`: cada fuente externa se restringe al tipo de entidad para el que es estándar (ORCID→personas, GeoNames→lugares, Wikidata→las tres); `estado_verificacion` nunca da por válido un identificador sin verificación activa ("nunca en silencio", mismo criterio que descartó 5 QIDs reales en `§10`).
+- `tipos_actividad`: hereda las 7 categorías con que el paradigma académico-museístico occidental organiza una trayectoria profesional (formación, cargo, publicación, curaduría, proyecto/fondo, medio, portafolio) — se documenta como tal, sin universalizarlas ni corregirlas.
+
+Comentarios equivalentes, más breves, añadidos junto a cada `CHECK` en `db/schema.sql` con referencia cruzada a la sección completa.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.13.0]`. Sin pruebas nuevas (no hay comportamiento que verificar); `python3 -I scripts/migrar_csv_a_sqlite.py` y la suite completa (61/61) se re-ejecutaron para confirmar que los comentarios SQL no alteran el esquema.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

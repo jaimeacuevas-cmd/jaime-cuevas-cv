@@ -6,6 +6,13 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.13.0] - 2026-12-21
+
+### Documented
+- **Base teórica de los vocabularios `CHECK` cerrados** (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 9), siguiendo a Hjørland (2013) (`bibliografia_central/fichas_base/65b20b734ff0_...`, ficha sellada, 18 citas verificadas): "a classification tends to reveal the theoretical outlook of its creator". Sin cambio de esquema ni de datos — es documentación, no comportamiento. Nueva sección `MODELO_ENTIDAD_RELACION.md §7` con el criterio real de `tipo_agente` (marca el género gramatical explícitamente en el propio valor, alineado con la perspectiva de género que `README.md` declara), `fuente_autoridad`/`estado_verificacion` (nunca da por válido un identificador sin verificación activa — "nunca en silencio") y `tipos_actividad` (hereda las categorías del paradigma académico-museístico occidental, sin universalizarlas). Comentarios equivalentes añadidos junto a cada `CHECK` en `db/schema.sql`.
+
+---
+
 ## [1.12.0] - 2026-12-21
 
 ### Added

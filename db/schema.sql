@@ -29,6 +29,17 @@ CREATE TABLE predicados_permitidos (
 -- Vocabulario cerrado de tipos de actividad (reemplaza la separación en 7
 -- tablas físicas: ver MODELO_ENTIDAD_RELACION.md §1). Sus valores viven en
 -- data/csv/tipos_actividad.csv, por la misma razón que predicados_permitidos.
+-- Base teórica (BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 9, Hjørland 2013, cita
+-- CB_65b20b73_40403e5f: "A given paradigm reveals itself in the way books
+-- of art history are organized ... and in the way art exhibitions are
+-- organized"): estas 7 categorías no son universales ni neutras -- son las
+-- categorías con que la academia e instituciones museísticas occidentales
+-- organizan y valoran una trayectoria profesional (formación, cargo,
+-- publicación, curaduría, proyecto/fondo, medio, portafolio digital), y no
+-- aplicarían igual a otro tipo de práctica patrimonial (p. ej. oficios
+-- tradicionales, transmisión oral). Se heredan deliberadamente del propio
+-- dataset maestro de Jaime, sin universalizarlas. Ver
+-- MODELO_ENTIDAD_RELACION.md §7.
 CREATE TABLE tipos_actividad (
     tipo_actividad TEXT PRIMARY KEY,
     clase_cidoc    TEXT NOT NULL DEFAULT 'E7_Activity',
@@ -44,7 +55,18 @@ CREATE TABLE personas (
     nombre_corto         TEXT,
     rol_principal        TEXT,
     -- Vocabulario cerrado verificado contra los 9 valores reales del dataset
-    -- (no es un binario Persona/Organización; ver auditoría [1.3.0]).
+    -- (no es un binario Persona/Organización; ver auditoría [1.3.0]). Base
+    -- teórica (BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 9, Hjørland 2013, ficha
+    -- sellada bibliografia_central/fichas_base/65b20b734ff0_..., cita
+    -- CB_65b20b73_ec032d86: "a classification tends to reveal the
+    -- theoretical outlook of its creator"): esta lista marca el género
+    -- gramatical explícitamente en el propio valor (Histórico/Histórica,
+    -- Contemporáneo/Contemporánea) en vez de dejarlo implícito o inferido
+    -- del nombre -- decisión alineada con la perspectiva de género que
+    -- README.md ya declara, no un efecto colateral de cómo se escribió el
+    -- Excel original. Ver MODELO_ENTIDAD_RELACION.md §7 para el criterio
+    -- completo de esta y las otras dos listas cerradas (fuente_autoridad,
+    -- tipos_actividad).
     tipo_agente          TEXT NOT NULL CHECK (tipo_agente IN (
                              'Persona', 'Persona (Colaborador)', 'Persona (Investigador)',
                              'Persona (Artista Contemporáneo)', 'Persona (Artista Contemporánea)',
@@ -119,6 +141,22 @@ CREATE TABLE lugares (
 -- 'descartado' conserva el identificador erróneo como registro histórico
 -- (nunca se borra en silencio); el índice único parcial garantiza que solo
 -- exista una fila "vigente" (verificado o sin_verificar) por entidad+fuente.
+--
+-- Base teórica del vocabulario fuente_autoridad y de estado_verificacion
+-- (BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 9, Hjørland 2013, cita
+-- CB_65b20b73_cc635e4e: "Concepts and semantic relations are not a priori
+-- or neutral, but should be examined in relation to their implications
+-- for the users they are meant to serve"): cada fuente se restringe al
+-- tipo de entidad para el que fue diseñada como estándar de identidad
+-- (Wikidata: cobertura general; ORCID: específico de personas
+-- investigadoras; GeoNames: específico de lugares) en vez de aceptar
+-- cualquier identificador externo como intercambiable. estado_verificacion
+-- nunca da por válido un identificador solo porque la consulta a la API
+-- respondió sin error -- "nunca en silencio/nunca adivinado", el mismo
+-- criterio que llevó a descartar 5 QIDs en AUDITORIA_DATASET_2026-12-21.md
+-- §10 -- lo que Hjørland llama examinar las implicaciones de una
+-- clasificación, no solo su disponibilidad técnica. Ver
+-- MODELO_ENTIDAD_RELACION.md §7.
 -- =====================================================================
 CREATE TABLE personas_autoridades (
     id_autoridad        INTEGER PRIMARY KEY AUTOINCREMENT,

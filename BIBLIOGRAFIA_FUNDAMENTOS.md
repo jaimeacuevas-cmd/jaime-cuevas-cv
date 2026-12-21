@@ -273,18 +273,21 @@ por qué (no solo qué).
    corrección forzada) — nombrarlo tal como se usa hoy no agrava nada que no
    estuviera ya documentado.
 
-9. **Documentar la base teórica de los vocabularios `CHECK` cerrados** (`tipo_agente`,
-   `tipos_actividad`, `fuente_autoridad`) — recomendación de Hjørland (2013),
-   explícita sobre la perspectiva crítica/decolonial/de género que el README ya
-   declara. *Por qué*: estas listas se derivaron empíricamente de los valores que
-   ya aparecían en el dataset maestro, no de una categorización teórica
-   justificada — Hjørland argumenta que toda clasificación revela (o esconde) una
-   postura teórica, y el README de este proyecto reivindica una postura
-   explícita. *Qué integrar*: no una tabla nueva, sino un comentario en
-   `db/schema.sql` junto a cada `CHECK`, y una sección en `MODELO_ENTIDAD_RELACION.md`
-   que explique el criterio de cada categoría. *Costo*: bajo, pero es trabajo de
-   reflexión/redacción, no de ingeniería — no se prioriza su implementación
-   automática en esta pasada.
+9. ~~**Documentar la base teórica de los vocabularios `CHECK` cerrados**
+   (`tipo_agente`, `tipos_actividad`, `fuente_autoridad`)~~ **Hecho
+   (`CHANGELOG.md [1.13.0]`, `AUDITORIA_DATASET_2026-12-21.md §18`,
+   `MODELO_ENTIDAD_RELACION.md §7`)**: siguiendo a Hjørland (2013) (ficha
+   sellada `65b20b734ff0_...`, 18 citas verificadas), se documentó el
+   criterio real de cada lista — no una justificación teórica retroactiva
+   que no se aplicó al construirlas. `tipo_agente` marca el género
+   gramatical explícitamente en el valor, alineado con la perspectiva de
+   género que el README declara; `fuente_autoridad`/`estado_verificacion`
+   nunca da por válido un identificador sin verificación activa ("nunca en
+   silencio"); `tipos_actividad` hereda las categorías del paradigma
+   académico-museístico occidental, documentado como tal sin
+   universalizarlo. Comentarios equivalentes, más breves, junto a cada
+   `CHECK` en `db/schema.sql`. Sin cambio de esquema ni de datos, como
+   preveía el costo estimado: trabajo de reflexión/redacción.
 
 10. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM
     completo (ítem 8) resulta demasiado pesado de mantener. Sin cambio: sigue
