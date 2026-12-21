@@ -1024,6 +1024,18 @@
         'Agent': { label: 'Colaboradores', icon: '👥', order: 8 }
       };
 
+      // Anillo centrado en el centro real del viewport (igual que
+      // setGraphLayout('radial') más abajo), no en el origen (0,0) de las
+      // coordenadas de D3: forceCenter(width/2, height/2) solo mueve a los
+      // nodos libres, y estos 8 nodos de categoría van fijos (fx/fy) --
+      // si su anillo quedaba centrado en (0,0), el grafo entero aparecía
+      // desplazado hacia la esquina superior-izquierda del viewport en vez
+      // de centrado (bug reportado 21/12/2026: "nodos lejanos del centro
+      // y vista descentrada").
+      const graphContainer = document.getElementById('tab-graph');
+      const centerX = (graphContainer.clientWidth || 850) / 2;
+      const centerY = (graphContainer.clientHeight || 540) / 2;
+
       const categoryNodes = [];
       const categoryIds = new Set(['PER_0001']);
 
@@ -1031,24 +1043,28 @@
         if (categoryMap[type]) {
           const categoryId = `CAT_${type}`;
           const meta = categoryMap[type];
+          const angle = (meta.order - 1) * 2 * Math.PI / 8;
           categoryNodes.push({
             id: categoryId,
             label: `${meta.label} (${nodeIds.length})`,
             type: 'Category',
             category_type: type,
             count: nodeIds.length,
-            x: Math.cos((meta.order - 1) * 2 * Math.PI / 8) * 200,
-            y: Math.sin((meta.order - 1) * 2 * Math.PI / 8) * 200,
-            fx: Math.cos((meta.order - 1) * 2 * Math.PI / 8) * 200,
-            fy: Math.sin((meta.order - 1) * 2 * Math.PI / 8) * 200
+            x: centerX + Math.cos(angle) * 200,
+            y: centerY + Math.sin(angle) * 200,
+            fx: centerX + Math.cos(angle) * 200,
+            fy: centerY + Math.sin(angle) * 200
           });
           categoryIds.add(categoryId);
         }
       });
 
       // Show Jaime + category nodes
+      const jaimeNode = fullGraphData.nodes.find(n => n.id === 'PER_0001');
+      jaimeNode.fx = centerX;
+      jaimeNode.fy = centerY;
       activeNodes = [
-        fullGraphData.nodes.find(n => n.id === 'PER_0001'),
+        jaimeNode,
         ...categoryNodes
       ];
 

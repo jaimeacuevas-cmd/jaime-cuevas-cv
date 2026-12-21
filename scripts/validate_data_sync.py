@@ -9,30 +9,94 @@ import re
 from pathlib import Path
 
 def extract_bundled_data_from_html(html_path):
-    """Extract window.BUNDLED_DATA from HTML."""
+    """Extract window.BUNDLED_DATA from HTML.
+
+    scripts/build.py (_inject_bundled_data) emite literalmente:
+        window.BUNDLED_DATA = {
+          graph: <JSON>,
+          geo: <JSON>,
+          ttl: `<texto Turtle, con \\, ` y ${ escapados>`
+        };
+    graph/geo son JSON válido, pero ttl es un *template literal* de
+    JavaScript, no JSON -- el propio texto Turtle contiene ':' en casi
+    cada línea (p. ej. "crm: <http://...>"), así que una regex ingenua que
+    convierte "clave:" en "\"clave\":" corrompe el contenido y nunca logra
+    parsear un bundle real (bug encontrado el 21/12/2026: el chequeo
+    fallaba en todo build, aunque el HTML servido era JS válido y el
+    navegador lo ejecutaba sin error). Se parsea cada campo con el
+    conocimiento real de su formato en vez de tratar todo el bloque como
+    JSON de una pieza.
+    """
     with open(html_path, 'r', encoding='utf-8') as f:
         html = f.read()
 
-    # Find the BUNDLED_DATA script - handle object format with unquoted keys
-    match = re.search(r'window\.BUNDLED_DATA\s*=\s*\{(.*?)\n\s*\};', html, re.DOTALL)
-    if not match:
+    marker = 'window.BUNDLED_DATA = {'
+    start = html.find(marker)
+    if start == -1:
         return None
+    pos = start + len(marker)
+
+    decoder = json.JSONDecoder()
+
+    def _parse_json_field(nombre, pos):
+        m = re.compile(r'\s*' + nombre + r':\s*').match(html, pos)
+        if not m:
+            raise ValueError(f"no se encontró el campo '{nombre}' en la posición esperada")
+        valor, fin = decoder.raw_decode(html, m.end())
+        return valor, fin
 
     try:
-        # Extract the object content and convert to valid JSON
-        content = match.group(1)
+        graph, pos = _parse_json_field('graph', pos)
+        m = re.compile(r'\s*,\s*').match(html, pos)
+        if not m:
+            raise ValueError("no se encontró la ',' entre 'graph' y 'geo'")
+        geo, pos = _parse_json_field('geo', m.end())
 
-        # Convert unquoted keys (graph:, geo:, ttl:) to quoted JSON keys
-        # This regex finds: word: {...} and converts to "word": {...}
-        json_str = re.sub(r'(\w+):\s*', r'"\1": ', content)
+        m = re.compile(r'\s*,\s*ttl:\s*`').match(html, pos)
+        if not m:
+            raise ValueError("no se encontró el campo 'ttl' (template literal)")
+        ttl_start = m.end()
 
-        # Parse as JSON object
-        obj = json.loads('{' + json_str + '}')
-        return obj
-    except (json.JSONDecodeError, TypeError) as e:
+        # build.py escapa el Turtle, en este orden, como '\\' -> '\\\\',
+        # '`' -> '\\`', '${' -> '\\${'. Se invierte con un escaneo de
+        # izquierda a derecha (no contando backslashes desde la derecha:
+        # si el propio Turtle trajera un backslash justo antes de un
+        # backtick, ese conteo podría confundirse con un cierre real).
+        out = []
+        i = ttl_start
+        n = len(html)
+        ttl_end = None
+        while i < n:
+            ch = html[i]
+            if ch == '\\':
+                if html[i:i + 2] == '\\\\':
+                    out.append('\\')
+                    i += 2
+                elif html[i:i + 2] == '\\`':
+                    out.append('`')
+                    i += 2
+                elif html[i:i + 3] == '\\${':
+                    out.append('${')
+                    i += 3
+                else:
+                    # No debería ocurrir con el escape de build.py; se
+                    # conserva tal cual en vez de fallar en silencio.
+                    out.append(ch)
+                    i += 1
+            elif ch == '`':
+                ttl_end = i
+                break
+            else:
+                out.append(ch)
+                i += 1
+        if ttl_end is None:
+            raise ValueError("no se encontró el backtick de cierre de 'ttl'")
+        ttl = ''.join(out)
+
+        return {'graph': graph, 'geo': geo, 'ttl': ttl}
+    except (json.JSONDecodeError, ValueError, TypeError) as e:
         print(f"❌ Error parsing bundled data from HTML: {e}")
-        # Try to show what we're trying to parse
-        print(f"Attempted to parse: {content[:200]}...")
+        print(f"Attempted to parse near: {html[start:start + 200]!r}...")
         return None
 
 def validate_coordinates(source_coords, bundled_coords, location_id, name):

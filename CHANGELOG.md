@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.14.0] - 2026-12-21
+
+### Fixed
+- **Grafo interactivo descentrado al cargar la página** (`index.html::resetToCoreGraph`): el anillo de los 8 nodos de categoría (Posiciones, Organizaciones, Formación, etc.) se fijaba (`fx`/`fy`) en coordenadas relativas al origen `(0,0)` del sistema de D3 en vez del centro real del viewport — como estos nodos van fijos, `d3.forceCenter(width/2, height/2)` (que solo mueve nodos libres) no podía compensarlo, y el usuario veía el grafo desplazado hacia la esquina superior-izquierda, con la mayoría del lienzo vacío. Corregido sumando `centerX`/`centerY` (calculados del contenedor, mismo patrón ya usado en `setGraphLayout('radial')`) a cada posición del anillo, y fijando también `PER_0001` en el centro desde el primer render. Verificado con Playwright antes/después: nodos en rango `x: -141..3547` (muy fuera del viewport 802×597) pasaron a `x: 201..601`, perfectamente centrados en torno a `(401, 298.5)`.
+- **Falso positivo en `scripts/validate_data_sync.py::extract_bundled_data_from_html`**: el chequeo `[0b]` de `build.py` reportaba `❌ Error parsing bundled data from HTML` en todo build, aunque el HTML servido era JavaScript válido y el navegador lo ejecutaba sin error. Causa: el parser trataba `window.BUNDLED_DATA = { graph: <JSON>, geo: <JSON>, ttl: \`...\` }` como un único bloque JSON con una regex que convierte `clave:` en `"clave":` — pero el campo `ttl` es un *template literal* de JavaScript (no JSON) que contiene el texto Turtle completo, con `:` en casi cada línea (`crm: <http://...>`), lo que corrompía el resultado. Reescrito para parsear cada campo según su formato real: `graph`/`geo` con `json.JSONDecoder().raw_decode()` (ignora lo que venga después del objeto JSON), y `ttl` con un escaneo izquierda-a-derecha que invierte el escape exacto que aplica `build.py` (`\\`→`\`, `` \` ``→`` ` ``, `\${`→`${`). Verificado que el TTL extraído coincide byte a byte con `dist/data/jaime_knowledge_graph.ttl`.
+
+---
+
 ## [1.13.0] - 2026-12-21
 
 ### Documented
