@@ -38,7 +38,8 @@
         "linkedin": "https://www.linkedin.com/in/jaime-cuevas-p%C3%A9rez-3999b050/",
         "academia": "https://ub.academia.edu/JaimeCuevasP%C3%A9rez",
         "arteinformado": "https://www.arteinformado.com/guia/f/jaime-cuevas-perez-188943"
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0002",
@@ -68,7 +69,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0003",
@@ -94,7 +96,8 @@
         "linkedin": null,
         "academia": "https://uai.academia.edu/MarcelaDrien",
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0004",
@@ -120,7 +123,8 @@
         "linkedin": null,
         "academia": "https://uc-cl.academia.edu/ManuelAlvaradoCornejo",
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0005",
@@ -146,7 +150,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0006",
@@ -172,7 +177,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0008",
@@ -198,7 +204,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0009",
@@ -224,7 +231,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0010",
@@ -250,7 +258,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0011",
@@ -276,7 +285,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0013",
@@ -302,7 +312,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0014",
@@ -328,7 +339,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0015",
@@ -358,7 +370,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0016",
@@ -388,7 +401,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0017",
@@ -418,7 +432,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0018",
@@ -448,7 +463,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0019",
@@ -478,7 +494,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0020",
@@ -508,7 +525,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0021",
@@ -538,7 +556,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0022",
@@ -568,7 +587,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0023",
@@ -598,7 +618,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0025",
@@ -628,7 +649,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0026",
@@ -658,7 +680,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0027",
@@ -688,7 +711,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0028",
@@ -718,7 +742,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0029",
@@ -748,7 +773,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0030",
@@ -778,7 +804,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0031",
@@ -804,7 +831,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0032",
@@ -830,7 +858,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0033",
@@ -860,7 +889,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0034",
@@ -890,7 +920,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0035",
@@ -920,7 +951,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0036",
@@ -950,7 +982,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0037",
@@ -980,7 +1013,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0038",
@@ -1010,7 +1044,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0039",
@@ -1040,7 +1075,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0040",
@@ -1070,7 +1106,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0041",
@@ -1100,7 +1137,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0042",
@@ -1130,7 +1168,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "PER_0043",
@@ -1156,7 +1195,8 @@
         "linkedin": null,
         "academia": null,
         "arteinformado": null
-      }
+      },
+      "cidoc_class": "crm:E21_Person"
     },
     {
       "id": "ORG_0001",
@@ -1170,7 +1210,8 @@
       "source_sheet": "",
       "row_number": 1,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0002",
@@ -1184,7 +1225,8 @@
       "source_sheet": "",
       "row_number": 2,
       "city": "Santiago",
-      "wikidata": "Q775376"
+      "wikidata": "Q775376",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0003",
@@ -1198,7 +1240,8 @@
       "source_sheet": "",
       "row_number": 3,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0004",
@@ -1212,7 +1255,8 @@
       "source_sheet": "",
       "row_number": 4,
       "city": "Santiago",
-      "wikidata": "Q1465225"
+      "wikidata": "Q1465225",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0005",
@@ -1226,7 +1270,8 @@
       "source_sheet": "",
       "row_number": 5,
       "city": "Barcelona",
-      "wikidata": "Q219615"
+      "wikidata": "Q219615",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0006",
@@ -1240,7 +1285,8 @@
       "source_sheet": "",
       "row_number": 6,
       "city": "Santiago",
-      "wikidata": "Q5761404"
+      "wikidata": "Q5761404",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0007",
@@ -1254,7 +1300,8 @@
       "source_sheet": "",
       "row_number": 7,
       "city": "Santiago",
-      "wikidata": "Q96475737"
+      "wikidata": "Q96475737",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0008",
@@ -1268,7 +1315,8 @@
       "source_sheet": "",
       "row_number": 8,
       "city": "Santiago",
-      "wikidata": "Q50682283"
+      "wikidata": "Q50682283",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0009",
@@ -1282,7 +1330,8 @@
       "source_sheet": "",
       "row_number": 9,
       "city": "Santiago",
-      "wikidata": "Q7894229"
+      "wikidata": "Q7894229",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0010",
@@ -1296,7 +1345,8 @@
       "source_sheet": "",
       "row_number": 10,
       "city": "Santiago",
-      "wikidata": "Q1138767"
+      "wikidata": "Q1138767",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0011",
@@ -1310,7 +1360,8 @@
       "source_sheet": "",
       "row_number": 11,
       "city": "Santiago",
-      "wikidata": "Q6034177"
+      "wikidata": "Q6034177",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0012",
@@ -1324,7 +1375,8 @@
       "source_sheet": "",
       "row_number": 12,
       "city": "Santiago",
-      "wikidata": "Q6034346"
+      "wikidata": "Q6034346",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0013",
@@ -1338,7 +1390,8 @@
       "source_sheet": "",
       "row_number": 13,
       "city": "Madrid",
-      "wikidata": "Q3315363"
+      "wikidata": "Q3315363",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0014",
@@ -1352,7 +1405,8 @@
       "source_sheet": "",
       "row_number": 14,
       "city": "Madrid",
-      "wikidata": "Q54865181"
+      "wikidata": "Q54865181",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0015",
@@ -1366,7 +1420,8 @@
       "source_sheet": "",
       "row_number": 15,
       "city": "Cambridge, MA",
-      "wikidata": "Q13371"
+      "wikidata": "Q13371",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0016",
@@ -1380,7 +1435,8 @@
       "source_sheet": "",
       "row_number": 16,
       "city": "Buenos Aires",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0017",
@@ -1394,7 +1450,8 @@
       "source_sheet": "",
       "row_number": 17,
       "city": "Buenos Aires",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0018",
@@ -1408,7 +1465,8 @@
       "source_sheet": "",
       "row_number": 18,
       "city": "Lima",
-      "wikidata": "Q6940540"
+      "wikidata": "Q6940540",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0019",
@@ -1422,7 +1480,8 @@
       "source_sheet": "",
       "row_number": 19,
       "city": "São Paulo",
-      "wikidata": "Q1464673"
+      "wikidata": "Q1464673",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0020",
@@ -1436,7 +1495,8 @@
       "source_sheet": "",
       "row_number": 20,
       "city": "San Juan",
-      "wikidata": "Q16609935"
+      "wikidata": "Q16609935",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0021",
@@ -1450,7 +1510,8 @@
       "source_sheet": "",
       "row_number": 21,
       "city": "Buenos Aires",
-      "wikidata": "Q7894297"
+      "wikidata": "Q7894297",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0022",
@@ -1464,7 +1525,8 @@
       "source_sheet": "",
       "row_number": 22,
       "city": "Santiago",
-      "wikidata": "Q5961605"
+      "wikidata": "Q5961605",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0023",
@@ -1478,7 +1540,8 @@
       "source_sheet": "",
       "row_number": 23,
       "city": "Ciudad de Guatemala",
-      "wikidata": "Q5761159"
+      "wikidata": "Q5761159",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0024",
@@ -1492,7 +1555,8 @@
       "source_sheet": "",
       "row_number": 24,
       "city": "Santiago",
-      "wikidata": "Q5763160"
+      "wikidata": "Q5763160",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0025",
@@ -1506,7 +1570,8 @@
       "source_sheet": "",
       "row_number": 25,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0026",
@@ -1520,7 +1585,8 @@
       "source_sheet": "",
       "row_number": 26,
       "city": "Santiago",
-      "wikidata": "Q2006767"
+      "wikidata": "Q2006767",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0027",
@@ -1534,7 +1600,8 @@
       "source_sheet": "",
       "row_number": 27,
       "city": "Linares",
-      "wikidata": "Q6033842"
+      "wikidata": "Q6033842",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0028",
@@ -1548,7 +1615,8 @@
       "source_sheet": "",
       "row_number": 28,
       "city": "Concepción",
-      "wikidata": "Q5047879"
+      "wikidata": "Q5047879",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0030",
@@ -1562,7 +1630,8 @@
       "source_sheet": "",
       "row_number": 30,
       "city": "São Paulo",
-      "wikidata": "Q1142270"
+      "wikidata": "Q1142270",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0031",
@@ -1576,7 +1645,8 @@
       "source_sheet": "",
       "row_number": 31,
       "city": "Buenos Aires",
-      "wikidata": "Q193798"
+      "wikidata": "Q193798",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0032",
@@ -1590,7 +1660,8 @@
       "source_sheet": "",
       "row_number": 32,
       "city": "Mar del Plata",
-      "wikidata": "Q3551676"
+      "wikidata": "Q3551676",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0033",
@@ -1604,7 +1675,8 @@
       "source_sheet": "",
       "row_number": 33,
       "city": "Santiago",
-      "wikidata": "Q287900"
+      "wikidata": "Q287900",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0034",
@@ -1618,7 +1690,8 @@
       "source_sheet": "",
       "row_number": 34,
       "city": "Santiago",
-      "wikidata": "Q7894220"
+      "wikidata": "Q7894220",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0035",
@@ -1632,7 +1705,8 @@
       "source_sheet": "",
       "row_number": 35,
       "city": "Santiago",
-      "wikidata": "Q50682284"
+      "wikidata": "Q50682284",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0036",
@@ -1646,7 +1720,8 @@
       "source_sheet": "",
       "row_number": 36,
       "city": "Ciudad de México",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0037",
@@ -1660,7 +1735,8 @@
       "source_sheet": "",
       "row_number": 37,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0038",
@@ -1674,7 +1750,8 @@
       "source_sheet": "",
       "row_number": 38,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0039",
@@ -1688,7 +1765,8 @@
       "source_sheet": "",
       "row_number": 39,
       "city": "Ciudad de México",
-      "wikidata": "Q6940509"
+      "wikidata": "Q6940509",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0040",
@@ -1702,7 +1780,8 @@
       "source_sheet": "",
       "row_number": 40,
       "city": "Santiago (Vitacura)",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0041",
@@ -1716,7 +1795,8 @@
       "source_sheet": "",
       "row_number": 41,
       "city": "Chillán (Región de Ñuble)",
-      "wikidata": "Q113665601"
+      "wikidata": "Q113665601",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0042",
@@ -1730,7 +1810,8 @@
       "source_sheet": "",
       "row_number": 42,
       "city": "León",
-      "wikidata": "Q1398246"
+      "wikidata": "Q1398246",
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0043",
@@ -1744,7 +1825,8 @@
       "source_sheet": "",
       "row_number": 43,
       "city": "Madrid",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "ORG_0044",
@@ -1758,7 +1840,8 @@
       "source_sheet": "",
       "row_number": 44,
       "city": "Santiago",
-      "wikidata": null
+      "wikidata": null,
+      "cidoc_class": "crm:E74_Group"
     },
     {
       "id": "LOC_0001",
@@ -1782,7 +1865,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0002",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0002",
@@ -1806,7 +1890,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0001",
       "is_user_primary": true,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0003",
@@ -1830,7 +1915,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0034",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0004",
@@ -1854,7 +1940,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0004",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0005",
@@ -1878,7 +1965,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0005",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0006",
@@ -1902,7 +1990,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0006",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0007",
@@ -1926,7 +2015,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0008",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0008",
@@ -1950,7 +2040,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0009",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0009",
@@ -1974,7 +2065,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0010",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0010",
@@ -1998,7 +2090,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0011",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0011",
@@ -2022,7 +2115,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0012",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0012",
@@ -2046,7 +2140,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0013",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0013",
@@ -2070,7 +2165,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0015",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0014",
@@ -2094,7 +2190,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0016",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0015",
@@ -2118,7 +2215,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0018",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0016",
@@ -2142,7 +2240,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0019",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0017",
@@ -2166,7 +2265,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0020",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0018",
@@ -2190,7 +2290,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0021",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0019",
@@ -2214,7 +2315,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0022",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0020",
@@ -2238,7 +2340,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0023",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0021",
@@ -2262,7 +2365,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0024",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0022",
@@ -2286,7 +2390,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0018",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0023",
@@ -2310,7 +2415,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0026",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0024",
@@ -2334,7 +2440,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0027",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0025",
@@ -2358,7 +2465,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0028",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0026",
@@ -2382,7 +2490,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0027",
@@ -2406,7 +2515,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0028",
@@ -2430,7 +2540,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0029",
@@ -2454,7 +2565,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0018",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0030",
@@ -2478,7 +2590,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0031",
@@ -2502,7 +2615,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0032",
@@ -2526,7 +2640,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0033",
@@ -2550,7 +2665,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0034",
@@ -2574,7 +2690,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0035",
@@ -2598,7 +2715,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0036",
@@ -2622,7 +2740,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0009",
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0037",
@@ -2646,7 +2765,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0038",
@@ -2670,7 +2790,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "centroid"
+      "precision_type": "centroid",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0039",
@@ -2694,7 +2815,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0039",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0040",
@@ -2718,7 +2840,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0030",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0041",
@@ -2742,7 +2865,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0032",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0042",
@@ -2766,7 +2890,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0033",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0043",
@@ -2790,7 +2915,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0034",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0044",
@@ -2814,7 +2940,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0035",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0045",
@@ -2838,7 +2965,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0036",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0046",
@@ -2862,7 +2990,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0047",
@@ -2886,7 +3015,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0044",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0048",
@@ -2910,7 +3040,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0037",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0050",
@@ -2934,7 +3065,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "approximate"
+      "precision_type": "approximate",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0053",
@@ -2958,7 +3090,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0055",
@@ -2982,7 +3115,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0056",
@@ -3006,7 +3140,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0040",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0057",
@@ -3030,7 +3165,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0058",
@@ -3051,7 +3187,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": ""
+      "precision_type": "",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0059",
@@ -3075,7 +3212,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0043",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0062",
@@ -3099,7 +3237,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0063",
@@ -3123,7 +3262,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0064",
@@ -3147,7 +3287,8 @@
       "micro_summary": null,
       "parent_org_id": null,
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "LOC_0065",
@@ -3171,7 +3312,8 @@
       "micro_summary": null,
       "parent_org_id": "ORG_0035",
       "is_user_primary": false,
-      "precision_type": "exact"
+      "precision_type": "exact",
+      "cidoc_class": "crm:E53_Place"
     },
     {
       "id": "EDU_0001",
@@ -3190,7 +3332,8 @@
       "coordinates": [
         2.1734,
         41.3851
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0002",
@@ -3209,7 +3352,8 @@
       "coordinates": [
         -3.7038,
         40.4168
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0003",
@@ -3228,7 +3372,8 @@
       "coordinates": [
         -70.5516,
         -33.4975
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0004",
@@ -3247,7 +3392,8 @@
       "coordinates": [
         -70.682,
         -33.4414
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0005",
@@ -3266,7 +3412,8 @@
       "coordinates": [
         -70.6615,
         -33.4445
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0006",
@@ -3285,7 +3432,8 @@
       "coordinates": [
         -70.65,
         -33.444
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0007",
@@ -3304,7 +3452,8 @@
       "coordinates": [
         -70.6789,
         -33.4468
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0008",
@@ -3323,7 +3472,8 @@
       "coordinates": [
         -70.5516,
         -33.4975
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0009",
@@ -3342,7 +3492,8 @@
       "coordinates": [
         -3.703136525126451,
         40.40663337469876
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0010",
@@ -3361,7 +3512,8 @@
       "coordinates": [
         -99.1332,
         19.4326
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0011",
@@ -3380,7 +3532,8 @@
       "coordinates": [
         -70.65,
         -33.45
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0012",
@@ -3399,7 +3552,8 @@
       "coordinates": [
         -70.65,
         -33.444
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0013",
@@ -3418,7 +3572,8 @@
       "coordinates": [
         -70.65,
         -33.444
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0014",
@@ -3437,7 +3592,8 @@
       "coordinates": [
         -70.6406,
         -33.4411
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0015",
@@ -3456,7 +3612,8 @@
       "coordinates": [
         -70.6439,
         -33.4352
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EDU_0016",
@@ -3475,7 +3632,8 @@
       "coordinates": [
         -70.65,
         -33.444
-      ]
+      ],
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0001",
@@ -3493,7 +3651,8 @@
       "start_year": 2019,
       "end_year": 2025,
       "skills": "Administración de colecciones | Análisis histórico-artístico | Catalogación | Conservación preventiva | Gestión de autoridades | Tramitación ante Consejo de Monumentos Nacionales",
-      "achievements": "Análisis exhaustivo del acervo MNBA; ingreso y control de autoridades en bases de datos nacionales; tramitación de préstamos interinstitucionales; supervisión de conservación preventiva en sala durante montaje y exhibición"
+      "achievements": "Análisis exhaustivo del acervo MNBA; ingreso y control de autoridades en bases de datos nacionales; tramitación de préstamos interinstitucionales; supervisión de conservación preventiva en sala durante montaje y exhibición",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0002",
@@ -3511,7 +3670,8 @@
       "start_year": 2018,
       "end_year": 2025,
       "skills": "Análisis de Viabilidad Técnica | Evaluación de Políticas Públicas | Planificación | Presupuestos",
-      "achievements": "Presidente de Comisión Técnica de Evaluación en convocatorias nacionales FONDART"
+      "achievements": "Presidente de Comisión Técnica de Evaluación en convocatorias nacionales FONDART",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0003",
@@ -3529,7 +3689,8 @@
       "start_year": 2023,
       "end_year": 2023,
       "skills": "Análisis Bibliográfico | Arbitraje Doble Ciego | Revisión Crítica",
-      "achievements": "Evaluación científica de artículos de investigación para indexación académica"
+      "achievements": "Evaluación científica de artículos de investigación para indexación académica",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0004",
@@ -3547,7 +3708,8 @@
       "start_year": 2018,
       "end_year": 2019,
       "skills": "Diseño Curricular | Docencia Universitaria | Pedagogía Crítica",
-      "achievements": "Cátedras disciplinares: Historia de Chile en imágenes | La imagen del otro | La revolución permanente en el arte del siglo XX"
+      "achievements": "Cátedras disciplinares: Historia de Chile en imágenes | La imagen del otro | La revolución permanente en el arte del siglo XX",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0005",
@@ -3565,7 +3727,8 @@
       "start_year": 2014,
       "end_year": 2017,
       "skills": "Curaduría de Contenidos | Formulación de Fondos Competitivos | Gestión Editorial",
-      "achievements": "Edición y circulación nacional de publicación bianual (FONDART Difusión)"
+      "achievements": "Edición y circulación nacional de publicación bianual (FONDART Difusión)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0006",
@@ -3583,7 +3746,8 @@
       "start_year": 2013,
       "end_year": 2014,
       "skills": "Circulación Interna de Obras | Enlace Curaduría-Museografía | Organización de Montaje",
-      "achievements": "Coordinación operativa Sala Fotografía Emergente y retrospectiva Antología de Luis Camnitzer"
+      "achievements": "Coordinación operativa Sala Fotografía Emergente y retrospectiva Antología de Luis Camnitzer",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0007",
@@ -3601,7 +3765,8 @@
       "start_year": 2013,
       "end_year": 2013,
       "skills": "Docencia Secundaria Especializada en Artes | Evaluación Pedagógica",
-      "achievements": "Clases lectivas de historia del arte universal para III y IV medio"
+      "achievements": "Clases lectivas de historia del arte universal para III y IV medio",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0008",
@@ -3619,7 +3784,8 @@
       "start_year": 2011,
       "end_year": 2012,
       "skills": "Fichaje de Archivos de Arte y Política | Investigación Documental",
-      "achievements": "Catalogación de archivos fundacionales e institucionales del museo"
+      "achievements": "Catalogación de archivos fundacionales e institucionales del museo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0009",
@@ -3637,7 +3803,8 @@
       "start_year": 2011,
       "end_year": 2011,
       "skills": "Catalogación de Arte Popular Latinoamericano | Investigación | Museografía",
-      "achievements": "Catalogación y montaje de exposiciones fundacionales Tesoros Chilenos y Latinoamericanos en GAM"
+      "achievements": "Catalogación y montaje de exposiciones fundacionales Tesoros Chilenos y Latinoamericanos en GAM",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0010",
@@ -3655,7 +3822,8 @@
       "start_year": 2019,
       "end_year": 2019,
       "skills": "Informes Técnicos de Conservación | Investigación Histórica Aplicada",
-      "achievements": "Estudio histórico y contextual de los murales de Nemesio Antúnez (Monumentos Nacionales)"
+      "achievements": "Estudio histórico y contextual de los murales de Nemesio Antúnez (Monumentos Nacionales)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0011",
@@ -3673,7 +3841,8 @@
       "start_year": 2016,
       "end_year": 2018,
       "skills": "Apoyo Docente | Corrección de Evaluaciones | Preparación Bibliográfica",
-      "achievements": "Arte Occidental | Ayudantías en Historia de Chile (s. XIX) | Historia Universal (1815-1940)"
+      "achievements": "Arte Occidental | Ayudantías en Historia de Chile (s. XIX) | Historia Universal (1815-1940)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0012",
@@ -3691,7 +3860,8 @@
       "start_year": 2026,
       "end_year": null,
       "skills": "CIDOC-CRM | Curaduría Algorítmica | Descolonización Digital | Gobernanza de Datos Culturales | Humanidades Digitales | Infraestructura Patrimonial | LOD",
-      "achievements": "Arquitectura de sistemas de información patrimonial | Dirección de laboratorio de investigación en datos culturales | Innovación en metodologías de catalogación digital"
+      "achievements": "Arquitectura de sistemas de información patrimonial | Dirección de laboratorio de investigación en datos culturales | Innovación en metodologías de catalogación digital",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0013",
@@ -3709,7 +3879,8 @@
       "start_year": 2015,
       "end_year": 2017,
       "skills": "Conservación preventiva | Coordinación territorial | Embalaje especializado | Montaje de exposiciones | Planificación",
-      "achievements": "Coordinación nacional de itinerancias: Exposiciones del Centenario de Nemesio Antúnez (Pinacoteca UdeC, CECAL Chillán); *Violeta y sus contemporáneas* (Museo de Linares, Pinacoteca UdeC). Especialización en logística, conservación preventiva y circulación descentralizada de patrimonio visual."
+      "achievements": "Coordinación nacional de itinerancias: Exposiciones del Centenario de Nemesio Antúnez (Pinacoteca UdeC, CECAL Chillán); *Violeta y sus contemporáneas* (Museo de Linares, Pinacoteca UdeC). Especialización en logística, conservación preventiva y circulación descentralizada de patrimonio visual.",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0014",
@@ -3727,7 +3898,8 @@
       "start_year": 2017,
       "end_year": 2025,
       "skills": "Catalogación transnacional | Desarrollo de plataformas digitales | Gestión de datos patrimoniales | Investigación histórico-artística",
-      "achievements": "Co-liderazgo en catastro transnacional de obra pictórica de Raymond Monvoisin y sus discípulos (Clara Filleul, Procesa Sarmiento, Gregorio Torres, Francisco Javier Mandiola) en museos y colecciones privadas de 4 países. Director técnico en desarrollo de producto digital QUINSAC para gestión y consulta del catálogo razonado."
+      "achievements": "Co-liderazgo en catastro transnacional de obra pictórica de Raymond Monvoisin y sus discípulos (Clara Filleul, Procesa Sarmiento, Gregorio Torres, Francisco Javier Mandiola) en museos y colecciones privadas de 4 países. Director técnico en desarrollo de producto digital QUINSAC para gestión y consulta del catálogo razonado.",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0015",
@@ -3745,7 +3917,8 @@
       "start_year": 2023,
       "end_year": 2025,
       "skills": "Administración de seguros | Conservación preventiva | Gestión presupuestaria | Licitaciones de servicios museológicos | Logística especializada",
-      "achievements": "Liderazgo crítico en coordinación logística de la exposición \"Episodio Monvoisin\": 74 obras de gran formato desde 6 regiones, provenientes de 14 instituciones distintas. Gestión de transporte, embalaje especializado y seguros contra todo riesgo."
+      "achievements": "Liderazgo crítico en coordinación logística de la exposición \"Episodio Monvoisin\": 74 obras de gran formato desde 6 regiones, provenientes de 14 instituciones distintas. Gestión de transporte, embalaje especializado y seguros contra todo riesgo.",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0016",
@@ -3763,7 +3936,8 @@
       "start_year": 2024,
       "end_year": 2025,
       "skills": "Estrategia de Patrimonios Digitales | Gestión de colecciones digitales | Humanidades Digitales | Políticas públicas de digitalización | Representación institucional",
-      "achievements": "Liderazgo como Punto Focal en delineación de la Estrategia Nacional de Patrimonios Digitales. Alineación del MNBA con Plan de Acción ENPD 2024-2029. Representante oficial ante Subsecretaría del Patrimonio Cultural para reportería y rendición de cuentas (período enero-junio 2025)."
+      "achievements": "Liderazgo como Punto Focal en delineación de la Estrategia Nacional de Patrimonios Digitales. Alineación del MNBA con Plan de Acción ENPD 2024-2029. Representante oficial ante Subsecretaría del Patrimonio Cultural para reportería y rendición de cuentas (período enero-junio 2025).",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "CAR_0017",
@@ -3781,7 +3955,8 @@
       "start_year": 2017,
       "end_year": 2017,
       "skills": "Análisis histórico de acervos públicos | Historia del arte feminista | Investigación curatorial",
-      "achievements": "Asistencia de investigación bajo dirección de Gloria Cortés Aliaga para la exposición \"Desacatos. Prácticas artísticas femeninas 1835-1938\", orientada a subvertir la omisión androcéntrica en el acervo público chileno."
+      "achievements": "Asistencia de investigación bajo dirección de Gloria Cortés Aliaga para la exposición \"Desacatos. Prácticas artísticas femeninas 1835-1938\", orientada a subvertir la omisión androcéntrica en el acervo público chileno.",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PUB_0001",
@@ -3795,7 +3970,8 @@
       "source_sheet": "",
       "row_number": 1,
       "authors": "PER_0002 | PER_0001",
-      "year": 2023
+      "year": 2023,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0002",
@@ -3809,7 +3985,8 @@
       "source_sheet": "",
       "row_number": 2,
       "authors": "PER_0005 | PER_0001",
-      "year": 2019
+      "year": 2019,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0003",
@@ -3823,7 +4000,8 @@
       "source_sheet": "",
       "row_number": 3,
       "authors": "Varios autores | PER_0001",
-      "year": 2014
+      "year": 2014,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0004",
@@ -3837,7 +4015,8 @@
       "source_sheet": "",
       "row_number": 4,
       "authors": "PER_0004 | PER_0001",
-      "year": 2023
+      "year": 2023,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0005",
@@ -3851,7 +4030,8 @@
       "source_sheet": "",
       "row_number": 5,
       "authors": "PER_0004 | PER_0001",
-      "year": 2022
+      "year": 2022,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0006",
@@ -3865,7 +4045,8 @@
       "source_sheet": "",
       "row_number": 6,
       "authors": "PER_0002 | PER_0001",
-      "year": 2017
+      "year": 2017,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0007",
@@ -3879,7 +4060,8 @@
       "source_sheet": "",
       "row_number": 7,
       "authors": "PER_0010 | PER_0001",
-      "year": 2013
+      "year": 2013,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0008",
@@ -3893,7 +4075,8 @@
       "source_sheet": "",
       "row_number": 8,
       "authors": null,
-      "year": 2023
+      "year": 2023,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0009",
@@ -3907,7 +4090,8 @@
       "source_sheet": "",
       "row_number": 9,
       "authors": null,
-      "year": 2013
+      "year": 2013,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0010",
@@ -3921,7 +4105,8 @@
       "source_sheet": "",
       "row_number": 10,
       "authors": "PER_0002 | PER_0001",
-      "year": 2023
+      "year": 2023,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0011",
@@ -3935,7 +4120,8 @@
       "source_sheet": "",
       "row_number": 11,
       "authors": "PER_0002 | PER_0001",
-      "year": 2023
+      "year": 2023,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0012",
@@ -3949,7 +4135,8 @@
       "source_sheet": "",
       "row_number": 12,
       "authors": "PER_0003 | PER_0001",
-      "year": 2021
+      "year": 2021,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0013",
@@ -3963,7 +4150,8 @@
       "source_sheet": "",
       "row_number": 13,
       "authors": "PER_0004 | PER_0001",
-      "year": 2019
+      "year": 2019,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0014",
@@ -3977,7 +4165,8 @@
       "source_sheet": "",
       "row_number": 14,
       "authors": "Juan Manuel Martínez Silva | PER_0001",
-      "year": 2019
+      "year": 2019,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0015",
@@ -3991,7 +4180,8 @@
       "source_sheet": "",
       "row_number": 15,
       "authors": "PER_0002 | PER_0001",
-      "year": 2018
+      "year": 2018,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0016",
@@ -4005,7 +4195,8 @@
       "source_sheet": "",
       "row_number": 16,
       "authors": null,
-      "year": 2017
+      "year": 2017,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0017",
@@ -4019,7 +4210,8 @@
       "source_sheet": "",
       "row_number": 17,
       "authors": "PER_0011 | PER_0001 | Varios autores",
-      "year": 2014
+      "year": 2014,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "PUB_0018",
@@ -4033,7 +4225,8 @@
       "source_sheet": "",
       "row_number": 18,
       "authors": "PER_0002 | PER_0001",
-      "year": 2017
+      "year": 2017,
+      "cidoc_class": "crm:E31_Document"
     },
     {
       "id": "EXP_0001",
@@ -4048,7 +4241,8 @@
       "row_number": 1,
       "location": null,
       "period": null,
-      "role": "Coordinador General | Productor"
+      "role": "Coordinador General | Productor",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M01",
@@ -4063,7 +4257,8 @@
       "row_number": 2,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M02",
@@ -4078,7 +4273,8 @@
       "row_number": 3,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M03",
@@ -4093,7 +4289,8 @@
       "row_number": 4,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M04",
@@ -4108,7 +4305,8 @@
       "row_number": 5,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M05",
@@ -4123,7 +4321,8 @@
       "row_number": 6,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M06",
@@ -4138,7 +4337,8 @@
       "row_number": 7,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M07",
@@ -4153,7 +4353,8 @@
       "row_number": 8,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M08",
@@ -4168,7 +4369,8 @@
       "row_number": 9,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M09",
@@ -4183,7 +4385,8 @@
       "row_number": 10,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M10",
@@ -4198,7 +4401,8 @@
       "row_number": 11,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M11",
@@ -4213,7 +4417,8 @@
       "row_number": 12,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M12",
@@ -4228,7 +4433,8 @@
       "row_number": 13,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0001_M13",
@@ -4243,7 +4449,8 @@
       "row_number": 14,
       "location": null,
       "period": null,
-      "role": "Coordinador Logístico Clavo a Clavo"
+      "role": "Coordinador Logístico Clavo a Clavo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0002",
@@ -4258,7 +4465,8 @@
       "row_number": 15,
       "location": null,
       "period": null,
-      "role": "Co-Curador | Investigador"
+      "role": "Co-Curador | Investigador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0003",
@@ -4273,7 +4481,8 @@
       "row_number": 16,
       "location": null,
       "period": null,
-      "role": "Co-Curador | Investigador"
+      "role": "Co-Curador | Investigador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0004",
@@ -4288,7 +4497,8 @@
       "row_number": 17,
       "location": null,
       "period": null,
-      "role": "Co-Curador | Coordinador Editorial"
+      "role": "Co-Curador | Coordinador Editorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0005",
@@ -4303,7 +4513,8 @@
       "row_number": 18,
       "location": null,
       "period": null,
-      "role": "Co-Curador"
+      "role": "Co-Curador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0006",
@@ -4318,7 +4529,8 @@
       "row_number": 19,
       "location": null,
       "period": null,
-      "role": "Curador Principal | Investigador"
+      "role": "Curador Principal | Investigador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0007",
@@ -4333,7 +4545,8 @@
       "row_number": 20,
       "location": null,
       "period": null,
-      "role": "Asistente de Investigación Curatorial"
+      "role": "Asistente de Investigación Curatorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0008",
@@ -4348,7 +4561,8 @@
       "row_number": 21,
       "location": null,
       "period": null,
-      "role": "Coordinador | Productor | Gestor General"
+      "role": "Coordinador | Productor | Gestor General",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0009",
@@ -4363,7 +4577,8 @@
       "row_number": 22,
       "location": null,
       "period": null,
-      "role": "Asistente Curatorial y Operativo"
+      "role": "Asistente Curatorial y Operativo",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0010",
@@ -4378,7 +4593,8 @@
       "row_number": 23,
       "location": null,
       "period": null,
-      "role": "Coordinador de Itinerancia Territorial"
+      "role": "Coordinador de Itinerancia Territorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0010_1",
@@ -4393,7 +4609,8 @@
       "row_number": 24,
       "location": null,
       "period": null,
-      "role": "Coordinador de Itinerancia Territorial"
+      "role": "Coordinador de Itinerancia Territorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0011_01",
@@ -4408,7 +4625,8 @@
       "row_number": 25,
       "location": null,
       "period": null,
-      "role": "Coordinador de Itinerancia Territorial"
+      "role": "Coordinador de Itinerancia Territorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0011_02",
@@ -4423,7 +4641,8 @@
       "row_number": 26,
       "location": null,
       "period": null,
-      "role": "Coordinador de Itinerancia Territorial"
+      "role": "Coordinador de Itinerancia Territorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0011_03",
@@ -4438,7 +4657,8 @@
       "row_number": 27,
       "location": null,
       "period": null,
-      "role": "Coordinador de Itinerancia Territorial"
+      "role": "Coordinador de Itinerancia Territorial",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0012",
@@ -4453,7 +4673,8 @@
       "row_number": 28,
       "location": null,
       "period": null,
-      "role": "Curador Asistente"
+      "role": "Curador Asistente",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0013",
@@ -4468,7 +4689,8 @@
       "row_number": 29,
       "location": null,
       "period": null,
-      "role": "Curador Principal | Investigador"
+      "role": "Curador Principal | Investigador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "EXP_0014",
@@ -4483,7 +4705,8 @@
       "row_number": 30,
       "location": null,
       "period": null,
-      "role": "Artista Featured"
+      "role": "Artista Featured",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0001",
@@ -4498,7 +4721,8 @@
       "row_number": 1,
       "funder": "FONDART Regional",
       "period": null,
-      "role": "Investigador Responsable"
+      "role": "Investigador Responsable",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0002",
@@ -4513,7 +4737,8 @@
       "row_number": 2,
       "funder": "ANID / FONDECYT Regular",
       "period": null,
-      "role": "Asistente de Investigación"
+      "role": "Asistente de Investigación",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0003",
@@ -4528,7 +4753,8 @@
       "row_number": 3,
       "funder": "Fundación TyPA / Wikimedia Argentina",
       "period": null,
-      "role": "Autor Galardonado (Ensayo El canon revisitado)"
+      "role": "Autor Galardonado (Ensayo El canon revisitado)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0004",
@@ -4543,7 +4769,8 @@
       "row_number": 4,
       "funder": "ANID / FONDECYT Regular",
       "period": null,
-      "role": "Asistente de Investigación"
+      "role": "Asistente de Investigación",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0005",
@@ -4558,7 +4785,8 @@
       "row_number": 5,
       "funder": "FAIP / SERPAT",
       "period": null,
-      "role": "Investigador Responsable"
+      "role": "Investigador Responsable",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0006",
@@ -4573,7 +4801,8 @@
       "row_number": 6,
       "funder": "FAIP / DIBAM",
       "period": null,
-      "role": "Coinvestigador"
+      "role": "Coinvestigador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0007",
@@ -4588,7 +4817,8 @@
       "row_number": 7,
       "funder": "Harvard University / Universidad Adolfo Ibáñez",
       "period": null,
-      "role": "Investigador Colaborador"
+      "role": "Investigador Colaborador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0008",
@@ -4603,7 +4833,8 @@
       "row_number": 8,
       "funder": "MNBA | CNCR | MHN | UAI | UPLA",
       "period": null,
-      "role": "Investigador y Equipo Coordinador"
+      "role": "Investigador y Equipo Coordinador",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0008_N01",
@@ -4618,7 +4849,8 @@
       "row_number": 9,
       "funder": "Museo Provincial Franklin Rawson / U. de San Juan",
       "period": null,
-      "role": "Equipo Coordinador Transnacional"
+      "role": "Equipo Coordinador Transnacional",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0008_N02",
@@ -4633,7 +4865,8 @@
       "row_number": 10,
       "funder": "IIPC-TAREA, Universidad Nacional de San Martín",
       "period": null,
-      "role": "Equipo Coordinador Transnacional"
+      "role": "Equipo Coordinador Transnacional",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0008_N03",
@@ -4648,7 +4881,8 @@
       "row_number": 11,
       "funder": "Museo de Arte de Lima (MALI)",
       "period": null,
-      "role": "Equipo Coordinador Transnacional"
+      "role": "Equipo Coordinador Transnacional",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0008_N04",
@@ -4663,7 +4897,8 @@
       "row_number": 12,
       "funder": "Pinacoteca do Estado de São Paulo",
       "period": null,
-      "role": "Equipo Coordinador Transnacional"
+      "role": "Equipo Coordinador Transnacional",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0009",
@@ -4678,7 +4913,8 @@
       "row_number": 13,
       "funder": "Consejo Nacional de la Cultura y las Artes (CNCA) / FONDART",
       "period": null,
-      "role": "Investigador Responsable"
+      "role": "Investigador Responsable",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0010",
@@ -4693,7 +4929,8 @@
       "row_number": 14,
       "funder": "Fondo Valentín Letelier / Universidad de Chile",
       "period": null,
-      "role": "Responsable General"
+      "role": "Responsable General",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0011",
@@ -4708,7 +4945,8 @@
       "row_number": 15,
       "funder": "Ministerio de Educación y Formación Profesional (España)",
       "period": null,
-      "role": "Becario de Excelencia"
+      "role": "Becario de Excelencia",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0012",
@@ -4723,7 +4961,8 @@
       "row_number": 16,
       "funder": "Fondo de Desarrollo Institucional / Ministerio de Educación",
       "period": null,
-      "role": "Co-responsable"
+      "role": "Co-responsable",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0013",
@@ -4738,7 +4977,8 @@
       "row_number": 17,
       "funder": "Ministerio de Educación, Cultura y Deporte (España)",
       "period": null,
-      "role": "Becario de Formación"
+      "role": "Becario de Formación",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0014",
@@ -4753,7 +4993,8 @@
       "row_number": 18,
       "funder": "CORFO / Duoc UC",
       "period": null,
-      "role": "Becario de Idiomas"
+      "role": "Becario de Idiomas",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0015",
@@ -4768,7 +5009,8 @@
       "row_number": 19,
       "funder": "Ministerio de Educación / Universidad de Chile",
       "period": null,
-      "role": "Becario de Excelencia Pregrado"
+      "role": "Becario de Excelencia Pregrado",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0016",
@@ -4783,7 +5025,8 @@
       "row_number": 20,
       "funder": "Consejo Nacional de la Cultura y las Artes (CNCA) / FONDART Nacional",
       "period": null,
-      "role": "Co-Editor | Gestor de Proyecto (Editora Principal: Montserrat Rojas Corradi)"
+      "role": "Co-Editor | Gestor de Proyecto (Editora Principal: Montserrat Rojas Corradi)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "PRJ_0017",
@@ -4798,7 +5041,8 @@
       "row_number": 21,
       "funder": "Proyecto Colaborativo",
       "period": null,
-      "role": "Desarrolladora Digital | Investigadora"
+      "role": "Desarrolladora Digital | Investigadora",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0001",
@@ -4811,7 +5055,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 1,
-      "event_or_media": "Programa El Semáforo, Radio Universidad de Chile"
+      "event_or_media": "Programa El Semáforo, Radio Universidad de Chile",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0002",
@@ -4824,7 +5069,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 2,
-      "event_or_media": "La Hora del Museo, Museo Histórico Nacional"
+      "event_or_media": "La Hora del Museo, Museo Histórico Nacional",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0003",
@@ -4837,7 +5083,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 3,
-      "event_or_media": "XIV Jornadas de Historia del Arte. América Latina, siglos XVIII - XIX. UAI"
+      "event_or_media": "XIV Jornadas de Historia del Arte. América Latina, siglos XVIII - XIX. UAI",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0004",
@@ -4850,7 +5097,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 4,
-      "event_or_media": "Laboratorio Circulación, mercado de arte y coleccionismo, UAI"
+      "event_or_media": "Laboratorio Circulación, mercado de arte y coleccionismo, UAI",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0005",
@@ -4863,7 +5111,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 5,
-      "event_or_media": "Laboratorio género y discipulaje. El Taller Monvoisin. MNBA"
+      "event_or_media": "Laboratorio género y discipulaje. El Taller Monvoisin. MNBA",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0006",
@@ -4876,7 +5125,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 6,
-      "event_or_media": "XIV Jornadas Nacionales de Historia de las Mujeres, Universidad Nacional de Mar del Plata"
+      "event_or_media": "XIV Jornadas Nacionales de Historia de las Mujeres, Universidad Nacional de Mar del Plata",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0007",
@@ -4889,7 +5139,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 7,
-      "event_or_media": "X Jornadas de história da arte política(s) na história da arte, UNIFESP"
+      "event_or_media": "X Jornadas de história da arte política(s) na história da arte, UNIFESP",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0008",
@@ -4902,7 +5153,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 8,
-      "event_or_media": "II Congreso Nacional e Internacional de Historia del Arte, Universidad Autónoma de Chile"
+      "event_or_media": "II Congreso Nacional e Internacional de Historia del Arte, Universidad Autónoma de Chile",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0009",
@@ -4915,7 +5167,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 9,
-      "event_or_media": "Seminario: Circulaciones, coleccionismo, apropiaciones en el siglo XIX, UAI"
+      "event_or_media": "Seminario: Circulaciones, coleccionismo, apropiaciones en el siglo XIX, UAI",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0010",
@@ -4928,7 +5181,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 10,
-      "event_or_media": "VI Simposio Internacional de Estética: Estéticas del poder y contra-poder, PUC"
+      "event_or_media": "VI Simposio Internacional de Estética: Estéticas del poder y contra-poder, PUC",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0011",
@@ -4941,7 +5195,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 11,
-      "event_or_media": "III Encuentro de Jóvenes Investigadores en Arte, CAIA / UBA"
+      "event_or_media": "III Encuentro de Jóvenes Investigadores en Arte, CAIA / UBA",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0012",
@@ -4954,7 +5209,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 12,
-      "event_or_media": "Artistas del Acero, Concepción, Chile"
+      "event_or_media": "Artistas del Acero, Concepción, Chile",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0013",
@@ -4967,7 +5223,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 13,
-      "event_or_media": "Instituto de Estudios Avanzados IDEA, USACH"
+      "event_or_media": "Instituto de Estudios Avanzados IDEA, USACH",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0014",
@@ -4980,7 +5237,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 14,
-      "event_or_media": "Museo Benjamín Vicuña Mackenna"
+      "event_or_media": "Museo Benjamín Vicuña Mackenna",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0015",
@@ -4993,7 +5251,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 15,
-      "event_or_media": "Diario El Mercurio (Cultura)"
+      "event_or_media": "Diario El Mercurio (Cultura)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0016",
@@ -5006,7 +5265,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 16,
-      "event_or_media": "Artes y Letras, Diario El Mercurio"
+      "event_or_media": "Artes y Letras, Diario El Mercurio",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0017",
@@ -5019,7 +5279,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 17,
-      "event_or_media": "Diario El Sur (Concepción)"
+      "event_or_media": "Diario El Sur (Concepción)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0018",
@@ -5032,7 +5293,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 18,
-      "event_or_media": "Archivo Central Andrés Bello, Universidad de Chile"
+      "event_or_media": "Archivo Central Andrés Bello, Universidad de Chile",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0019",
@@ -5045,7 +5307,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 19,
-      "event_or_media": "Promoción del Arte, MECD España"
+      "event_or_media": "Promoción del Arte, MECD España",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0020",
@@ -5058,7 +5321,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 20,
-      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)"
+      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0021",
@@ -5071,7 +5335,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 21,
-      "event_or_media": "Museo Nacional de Bellas Artes (YouTube)"
+      "event_or_media": "Museo Nacional de Bellas Artes (YouTube)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0022",
@@ -5084,7 +5349,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 22,
-      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)"
+      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0023",
@@ -5097,7 +5363,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 23,
-      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)"
+      "event_or_media": "Museo Nacional de Bellas Artes (Instagram Live)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0024",
@@ -5110,7 +5377,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 24,
-      "event_or_media": "Sala Chile, Museo Nacional de Bellas Artes"
+      "event_or_media": "Sala Chile, Museo Nacional de Bellas Artes",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0025",
@@ -5123,7 +5391,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 25,
-      "event_or_media": "Salón Blanco, Museo Nacional de Bellas Artes"
+      "event_or_media": "Salón Blanco, Museo Nacional de Bellas Artes",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0026",
@@ -5136,7 +5405,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 26,
-      "event_or_media": "Jornadas de Declaración de Significado (CNCR - MNBA)"
+      "event_or_media": "Jornadas de Declaración de Significado (CNCR - MNBA)",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "COM_0027",
@@ -5149,7 +5419,8 @@
       "is_core": false,
       "source_sheet": "",
       "row_number": 27,
-      "event_or_media": "Instagram Reel Oficial MNBA"
+      "event_or_media": "Instagram Reel Oficial MNBA",
+      "cidoc_class": "crm:E7_Activity"
     },
     {
       "id": "DIG_0001",
@@ -5163,7 +5434,8 @@
       "source_sheet": "",
       "row_number": 1,
       "repo_url": "https://quinsac.mnba.gob.cl",
-      "accessibility_text": "Interfaz web del catálogo razonado digital QUINSAC mostrando la ficha técnica de la pintura de Raymond Monvoisin, visor de alta resolución, árbol de procedencia y transcripción de firmas."
+      "accessibility_text": "Interfaz web del catálogo razonado digital QUINSAC mostrando la ficha técnica de la pintura de Raymond Monvoisin, visor de alta resolución, árbol de procedencia y transcripción de firmas.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0006",
@@ -5177,7 +5449,8 @@
       "source_sheet": "",
       "row_number": 2,
       "repo_url": "https://www.bibliotecanacionaldigital.gob.cl",
-      "accessibility_text": "Mapa interactivo en ArcGIS StoryMaps que traza los flujos biográficos y territoriales de Raymond Monvoisin por Francia, Argentina, Chile y Perú con capas históricas superpuestas."
+      "accessibility_text": "Mapa interactivo en ArcGIS StoryMaps que traza los flujos biográficos y territoriales de Raymond Monvoisin por Francia, Argentina, Chile y Perú con capas históricas superpuestas.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0008",
@@ -5191,7 +5464,8 @@
       "source_sheet": "",
       "row_number": 3,
       "repo_url": "http://www.salonestudiantes.cl",
-      "accessibility_text": "Página de inicio del archivo digital Salón de Estudiantes 2013 con buscador facetado bajo norma ISAD(G), catálogo histórico descargable y galería de obras emergentes."
+      "accessibility_text": "Página de inicio del archivo digital Salón de Estudiantes 2013 con buscador facetado bajo norma ISAD(G), catálogo histórico descargable y galería de obras emergentes.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0009",
@@ -5205,7 +5479,8 @@
       "source_sheet": "",
       "row_number": 4,
       "repo_url": "https://callejera-madrid.vercel.app",
-      "accessibility_text": "Laboratorio de datos y mapa web interactivo Callejera Madrid visualizando la asimetría de género en el nomenclátor urbano mediante coropletas, grafos RDF y estadísticas decoloniales."
+      "accessibility_text": "Laboratorio de datos y mapa web interactivo Callejera Madrid visualizando la asimetría de género en el nomenclátor urbano mediante coropletas, grafos RDF y estadísticas decoloniales.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0010",
@@ -5219,7 +5494,8 @@
       "source_sheet": "",
       "row_number": 5,
       "repo_url": "https://artdeco-santiago.cl",
-      "accessibility_text": "Plataforma web semántica del proyecto FONDART Arquitectura Art Déco en Santiago Centro con catálogo de 44 edificios patrimoniales y accesibilidad WCAG 2.1 AA."
+      "accessibility_text": "Plataforma web semántica del proyecto FONDART Arquitectura Art Déco en Santiago Centro con catálogo de 44 edificios patrimoniales y accesibilidad WCAG 2.1 AA.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0011",
@@ -5233,7 +5509,8 @@
       "source_sheet": "",
       "row_number": 6,
       "repo_url": "https://marmoles-y-bronces.vercel.app",
-      "accessibility_text": "Plataforma web analítica del proyecto FONDECYT Mármoles y Bronces con base de datos relacional de esculturas, visualización de rutas de importación transatlánticas y fichas biográficas de agentes."
+      "accessibility_text": "Plataforma web analítica del proyecto FONDECYT Mármoles y Bronces con base de datos relacional de esculturas, visualización de rutas de importación transatlánticas y fichas biográficas de agentes.",
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0012",
@@ -5247,7 +5524,8 @@
       "source_sheet": "",
       "row_number": 7,
       "repo_url": null,
-      "accessibility_text": null
+      "accessibility_text": null,
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0013",
@@ -5261,7 +5539,8 @@
       "source_sheet": "",
       "row_number": 8,
       "repo_url": null,
-      "accessibility_text": null
+      "accessibility_text": null,
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0014",
@@ -5275,7 +5554,8 @@
       "source_sheet": "",
       "row_number": 9,
       "repo_url": null,
-      "accessibility_text": null
+      "accessibility_text": null,
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0015",
@@ -5289,7 +5569,8 @@
       "source_sheet": "",
       "row_number": 10,
       "repo_url": null,
-      "accessibility_text": null
+      "accessibility_text": null,
+      "cidoc_class": "crm:E73_Information_Object"
     },
     {
       "id": "DIG_0016",
@@ -5303,7 +5584,8 @@
       "source_sheet": "",
       "row_number": 11,
       "repo_url": null,
-      "accessibility_text": null
+      "accessibility_text": null,
+      "cidoc_class": "crm:E73_Information_Object"
     }
   ],
   "links": [

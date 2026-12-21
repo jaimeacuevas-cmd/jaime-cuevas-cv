@@ -418,3 +418,34 @@ def test_ttl_declara_prefijo_org_para_suborganizationof(grafo_completo):
     org_ns = rdflib.Namespace("http://www.w3.org/ns/org#")
     jc = rdflib.Namespace("https://jaimecuevas.com/resource/")
     assert (jc.ORG_0043, org_ns.subOrganizationOf, jc.ORG_0013) in data_graph
+
+
+def test_graph_json_nombra_clase_cidoc_explicita(grafo_completo):
+    """BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 8: a diferencia del TTL (que ya nombra
+    crm:Exx desde antes de esta auditoria), graph_data.json solo exponia el tipo de
+    nodo propio del proyecto ('Agent', 'Organization', ...), una ontologia implicita.
+    Cada nodo debe traer ahora tambien 'cidoc_class' con la misma clase que usa el
+    TTL, sin que el campo 'type' que usa el frontend para su logica visual cambie."""
+    from etl.output_generator import OutputGenerator
+    from etl.validation import DataValidator
+
+    generator = OutputGenerator()
+    validator = DataValidator()
+    validation_report = validator.validate(grafo_completo["nodes"], grafo_completo["links"])
+    graph_json = generator.generate_graph_json(
+        grafo_completo["nodes"], grafo_completo["links"], validation_report
+    )
+
+    assert graph_json["nodes"], "generate_graph_json no devolvió ningún nodo"
+    for node in graph_json["nodes"]:
+        assert "cidoc_class" in node, f"Nodo {node.get('id')} sin 'cidoc_class'"
+        assert node["cidoc_class"] != "rdf:Resource", (
+            f"Nodo {node.get('id')} de tipo {node.get('type')} sin clase CIDOC-CRM/SKOS "
+            "mapeada (CIDOC_ENTITY_CLASSES debería cubrir todos los tipos reales)"
+        )
+        assert "type" in node, "El campo 'type' (usado por el frontend) no debe perderse"
+
+    by_type = {n["type"]: n["cidoc_class"] for n in graph_json["nodes"]}
+    assert by_type.get("Agent") == "crm:E21_Person"
+    assert by_type.get("Organization") == "crm:E74_Group"
+    assert by_type.get("Location") == "crm:E53_Place"

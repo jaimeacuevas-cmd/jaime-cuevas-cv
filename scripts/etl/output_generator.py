@@ -82,6 +82,19 @@ class OutputGenerator:
         """Initialize output generator."""
         pass
 
+    def _con_clase_cidoc(self, node: Dict) -> Dict:
+        """BIBLIOGRAFIA_FUNDAMENTOS.md §3 item 8: graph_data.json (a diferencia del
+        TTL, que ya nombra crm:Exx desde antes de esta auditoria) solo exponia el
+        tipo de nodo propio del proyecto (node['type'] = 'Agent', 'Organization',
+        etc.), una ontologia implicita que el frontend usa para su logica visual y
+        que no se toca aqui. Se añade 'cidoc_class' con la misma clase CIDOC-CRM/SKOS
+        que CIDOC_ENTITY_CLASSES ya usa para el TTL -- una sola fuente de verdad, sin
+        duplicar el mapeo -- para que el JSON consumido por otros clientes tambien
+        nombre la clase oficial, en vez de solo la etiqueta interna."""
+        clean = {k: v for k, v in node.items() if not k.startswith('_')}
+        clean['cidoc_class'] = self.CIDOC_ENTITY_CLASSES.get(clean.get('type'), 'rdf:Resource')
+        return clean
+
     def generate_graph_json(self, nodes: List[Dict], links: Optional[List[Dict]], validation_report: Dict) -> Dict:
         """
         Generate graph_data.json for D3.js visualization.
@@ -91,10 +104,7 @@ class OutputGenerator:
 
         if not links:
             logger.warning("  No links provided, returning all nodes")
-            clean_nodes = [
-                {k: v for k, v in n.items() if not k.startswith('_')}
-                for n in nodes
-            ]
+            clean_nodes = [self._con_clase_cidoc(n) for n in nodes]
             return {
                 'metadata': {
                     'version': '2.0',
@@ -147,8 +157,7 @@ class OutputGenerator:
             if node.get('id') not in reachable_ids:
                 excluded_count += 1
                 continue
-            clean_node = {k: v for k, v in node.items() if not k.startswith('_')}
-            filtered_nodes.append(clean_node)
+            filtered_nodes.append(self._con_clase_cidoc(node))
 
         # Filter links to only those between reachable nodes
         filtered_links = []

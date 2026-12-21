@@ -254,11 +254,24 @@ por qué (no solo qué).
    `org:subOrganizationOf` (W3C Organization Ontology, namespace nuevo)
    respectivamente, con 4 tests de regresión nuevos.
 
-8. **CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
-   vez de una ontología propia implícita. Depende de (7): solo tiene sentido
-   nombrar formalmente en el TTL las clases/propiedades que (7) confirme
-   correctas; nombrar `P108_has_produced` tal como se usa hoy, por ejemplo,
-   propagaría al TTL exportado el desajuste que (7) ya encontró.
+8. ~~**CIDOC-CRM nombrado explícitamente** (clases/propiedades E-/P-) en el TTL, en
+   vez de una ontología propia implícita.~~ **Hecho
+   (`CHANGELOG.md [1.12.0]`, `AUDITORIA_DATASET_2026-12-21.md §17`)**:
+   revisado tras (7), se constató que `data/jaime_knowledge_graph.ttl` **ya**
+   nombraba las clases CIDOC-CRM de cada nodo (`CIDOC_ENTITY_CLASSES` en
+   `scripts/etl/output_generator.py`, código anterior a esta sesión) y los
+   predicados P- en los links desde siempre — lo que describía esta nota en
+   `§2.1` estaba desactualizado respecto al TTL. La brecha real estaba en
+   **`data/graph_data.json`**: cada nodo solo exponía su tipo propio del
+   proyecto (`"type": "Agent"`, `"Organization"`, etc., una ontología
+   implícita) sin la clase CIDOC-CRM/SKOS oficial correspondiente. Se añadió
+   el campo `cidoc_class` a cada nodo del JSON, reutilizando el mismo
+   diccionario `CIDOC_ENTITY_CLASSES` que ya usa el TTL (una sola fuente de
+   verdad, sin duplicar el mapeo), sin tocar `type` (de uso intensivo en la
+   lógica visual del frontend: glyphs, radios, filtros). `P108_has_produced`
+   se deja exactamente como (7) lo dejó (hallazgo documentado, sin
+   corrección forzada) — nombrarlo tal como se usa hoy no agrava nada que no
+   estuviera ya documentado.
 
 9. **Documentar la base teórica de los vocabularios `CHECK` cerrados** (`tipo_agente`,
    `tipos_actividad`, `fuente_autoridad`) — recomendación de Hjørland (2013),

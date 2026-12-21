@@ -6,6 +6,14 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.12.0] - 2026-12-21
+
+### Added
+- **`cidoc_class` en cada nodo de `data/graph_data.json`** (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 8). Revisado tras el ítem 7, se constató que `jaime_knowledge_graph.ttl` ya nombraba las clases CIDOC-CRM desde antes de esta sesión (`CIDOC_ENTITY_CLASSES`); la brecha real estaba en `graph_data.json`, que solo exponía el tipo de nodo propio del proyecto (`"type": "Agent"`, etc.) sin la clase CIDOC-CRM/SKOS oficial. `scripts/etl/output_generator.py::_con_clase_cidoc` añade ahora `cidoc_class` a cada nodo reutilizando el mismo `CIDOC_ENTITY_CLASSES` ya usado por el TTL, sin tocar `type` (usado extensamente por el frontend para su lógica visual).
+- `tests/test_pipeline.py::test_graph_json_nombra_clase_cidoc_explicita` (regresión: ningún nodo real cae en el fallback `rdf:Resource`).
+
+---
+
 ## [1.11.0] - 2026-12-21
 
 ### Fixed — Auditoría completa del cruce CIDOC-CRM contra la especificación primaria (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 7)

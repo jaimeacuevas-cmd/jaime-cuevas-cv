@@ -243,6 +243,18 @@ Se verificaron contra ese texto, uno por uno, los 20 términos del cruce de `MOD
 
 → **Tratamiento**: ver `CHANGELOG.md [1.11.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_no_usa_predicados_cidoc_inexistentes_o_deprecados`, `::test_org_loc_usa_p74_residencia`, `::test_media_y_formacion_usan_p11_con_organizacion`, `::test_ttl_declara_prefijo_org_para_suborganizationof`.
 
+## 17. `cidoc_class` explícito en `graph_data.json` (ítem 8, 21/12/2026)
+
+`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 8 pedía nombrar CIDOC-CRM explícitamente en "el grafo (`jaime_knowledge_graph.ttl`, `graph_data.json`)", dependiendo de que el ítem 7 primero confirmara qué términos eran correctos. Al revisar el estado real del código (no asumido), se encontró que `data/jaime_knowledge_graph.ttl` **ya** nombraba las clases CIDOC-CRM de cada nodo desde antes de esta sesión de trabajo (`CIDOC_ENTITY_CLASSES` en `scripts/etl/output_generator.py`, código de septiembre de 2026, confirmado con `git log -S`) y los predicados P- en cada link desde siempre (`relaciones_grafo_lod.predicado_cidoc`, validado por FK). La nota de `§2.1` que originó este ítem de la propuesta describía correctamente el estado del TTL *en el momento en que se escribió*, pero quedó desactualizada frente al código real.
+
+La brecha real estaba en `data/graph_data.json`: cada nodo exponía únicamente `"type": "Agent"`/`"Organization"`/etc. — el vocabulario de tipos propio del proyecto, consumido extensamente por la lógica visual del frontend (`dist/index.html`: glyphs, radios de nodo, agrupación por categoría) — sin ninguna referencia a la clase CIDOC-CRM/SKOS oficial correspondiente. Se añadió un método `_con_clase_cidoc` que calcula `cidoc_class` reutilizando el mismo diccionario `CIDOC_ENTITY_CLASSES` que ya usa el TTL (una sola fuente de verdad, sin mapeo duplicado que pudiera desincronizarse), aplicado en los dos puntos de `generate_graph_json` donde se limpian los nodos (con y sin `links`). El campo `type` no se tocó.
+
+**Límite documentado conscientemente**: `cidoc_class` es una sola clase por nodo, igual que `CIDOC_ENTITY_CLASSES` ya era antes de esta pasada — no replica el multi-tipado que el TTL sí aplica en casos puntuales (`Location` con coordenadas también como `crmgeo:SP6_Declarative_Place`/`geo:Point`; `DigitalHeritage` también como `crmdig:D1_Digital_Object`, ver `§13`/`§14`). Añadir ese multi-tipado al JSON sería un trabajo mayor, no pedido por este ítem, y queda fuera de alcance aquí.
+
+`crm:P108_has_produced` se deja exactamente como lo dejó el ítem 7 (`§16`): hallazgo documentado, sin corrección forzada por falta de alternativa limpia. Nombrarlo tal como se usa hoy en los links de `graph_data.json` (ya ocurría desde antes) no agrava ni oculta nada que `§16` no documente ya.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.12.0]`. Prueba de regresión nueva: `tests/test_pipeline.py::test_graph_json_nombra_clase_cidoc_explicita` (verifica que ningún nodo real cae en el fallback `rdf:Resource` y que `type` se conserva intacto).
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |
