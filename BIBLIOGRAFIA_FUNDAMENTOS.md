@@ -292,6 +292,18 @@ por qué (no solo qué).
 10. **Linked Art** como perfil ligero para el portafolio digital, si CIDOC-CRM
     completo (ítem 8) resulta demasiado pesado de mantener. Sin cambio: sigue
     como alternativa de respaldo, no como recomendación activa.
+    **Revisado de nuevo el 21/12/2026, tras completar los ítems 1-9**: no
+    se encontró ningún uso de Linked Art fuera de `BIBLIOGRAFIA_FUNDAMENTOS.md`
+    y el catálogo bibliográfico (`data/fuentes_del_proyecto.csv`); nada en
+    el esquema, el pipeline ni el TTL lo implementa. La condición que
+    activaría esta alternativa ("si CIDOC-CRM completo resulta demasiado
+    pesado de mantener") tampoco se cumplió: CRMgeo/CRMdig se aplicaron con
+    alcance mínimo deliberado (sin modelar las cadenas completas que el
+    propio estándar ofrece), el ítem 7 encontró y corrigió 3 predicados mal
+    usados sin gran esfuerzo gracias al mismo patrón de verificación ya
+    establecido, y el ítem 8 nombra las clases/propiedades CRM en el TTL y
+    en `graph_data.json` con un solo diccionario (`CIDOC_ENTITY_CLASSES`),
+    sin complejidad añadida. Sigue sin aplicar.
 
 **Nota de alcance**: esta lista es una evaluación y propuesta, no una
 implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo), 4 (CRMdig),
