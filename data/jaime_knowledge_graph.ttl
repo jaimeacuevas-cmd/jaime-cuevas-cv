@@ -3391,6 +3391,42 @@ jc:VER_PER_0020_wikidata a prov:Activity ;
     prov:used jc:PER_0020 ;
     prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
 
+jc:VER_PER_0021_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0021" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0021 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0022_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0022" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0022 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0023_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0023" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0023 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0024_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0024" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0024 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0025_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0025" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0025 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0028_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0028" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0028 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
 jc:VER_ORG_0001_wikidata a prov:Activity ;
     rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0001" ;
     prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
