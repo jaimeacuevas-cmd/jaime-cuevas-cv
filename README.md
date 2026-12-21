@@ -62,3 +62,6 @@ Plataforma web interactiva e infraestructura crítica de datos que modela la tra
 ## 🚀 Despliegue Rápido
 1. Clonar el repositorio: `git clone https://github.com/jaimecuevas/cv-interactivo.git`
 2. Abrir `dist/index.html` en cualquier navegador web o iniciar un servidor local: `python3 -m http.server 8000`.
+
+## 📚 Fuentes y Bibliografía de Fundamentos
+Este proyecto se nutre de la biblioteca privada **`bibliografia_central`**, compartida entre todos los proyectos de investigación del autor, donde cada fuente se identifica por hash SHA-256 (sin duplicar archivos). El registro de fuentes adoptadas y una revisión temática de la bibliografía sobre bases de datos y grafos de conocimiento (CIDOC-CRM, Linked Art, PROV-O, Wikidata/SKOS, modelo relacional) está en [`BIBLIOGRAFIA_FUNDAMENTOS.md`](./BIBLIOGRAFIA_FUNDAMENTOS.md) y `data/fuentes_del_proyecto.csv`.

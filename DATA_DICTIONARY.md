@@ -319,6 +319,7 @@ python3 scripts/build.py
 - **GeoJSON**: https://tools.ietf.org/html/rfc7946
 - **Wikidata**: https://www.wikidata.org/
 - **ORCID**: https://orcid.org/
+- **Revisión bibliográfica ampliada** (CIDOC-CRM, extensiones, Linked Art, VRA Core, Wikidata, SKOS, normalización de BBDD): ver [`BIBLIOGRAFIA_FUNDAMENTOS.md`](./BIBLIOGRAFIA_FUNDAMENTOS.md), construida a partir del catálogo por hash SHA-256 de la biblioteca privada `bibliografia_central` (`data/fuentes_del_proyecto.csv`).
 
 ---
 

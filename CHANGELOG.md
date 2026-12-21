@@ -6,6 +6,16 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.2.0] - 2026-12-21
+
+### Added
+- **Incorporación del flujo de trabajo de `bibliografia_central`** (biblioteca privada de fuentes compartida entre proyectos, identificación por SHA-256):
+  - `data/fuentes_del_proyecto.csv`: registro canónico de 29 fuentes adoptadas por hash, con tema, aplicación propuesta en este proyecto y estado de ficha base.
+  - `BIBLIOGRAFIA_FUNDAMENTOS.md`: revisión bibliográfica general sobre bases de datos y grafos de conocimiento (CIDOC-CRM y extensiones CRMgeo/CRMinf, Linked Art, VRA Core 4.0, PROV-O, EDTF, Wikidata/Linked Data, SKOS, Getty AAT/TGN, modelo relacional y normalización) con recomendaciones priorizadas para fortalecer la estructura del grafo de conocimiento y del dataset maestro.
+- Enlace cruzado desde `DATA_DICTIONARY.md` (sección Referencias) hacia la nueva revisión bibliográfica.
+
+---
+
 ## [1.1.0] - 2026-09-05
 
 ### Added
