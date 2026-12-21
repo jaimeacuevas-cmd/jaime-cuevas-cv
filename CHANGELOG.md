@@ -6,6 +6,20 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.10.0] - 2026-12-21
+
+### Added
+- **PROV-O como triples RDF reales en el TTL exportado** (`BIBLIOGRAFIA_FUNDAMENTOS.md §3` ítem 6), verificado contra la ficha sellada `bibliografia_central/fichas_base/6b96671ab84f_W3C_PROV_O_2013.md` (8 citas) y, para las propiedades sin cita literal (`endedAtTime`, `used`, `wasAssociatedWith`, `wasGeneratedBy`, `SoftwareAgent`), contra el vocabulario oficial en vivo `https://www.w3.org/ns/prov-o#`, confirmando dominio/rango exacto antes de usarlas. Por cada fila de `personas_autoridades`/`organizaciones_autoridades`/`lugares_autoridades` con `fecha_consulta_edtf` (18 hoy) se exporta una `prov:Activity` (`prov:endedAtTime`, `prov:used` → entidad local, `prov:wasAssociatedWith` → `jc:AgenteVerificacionAutomatizada`, único `prov:Agent`/`prov:SoftwareAgent` declarado). Solo las filas `verificado` (2/18) declaran además el identificador externo como `prov:Entity` con `prov:wasGeneratedBy` apuntando a esa actividad — las `descartado` (16/18) solo generan la actividad, ya que su identificador no se exporta en ningún otro triple del grafo.
+- `scripts/etl/ingestion.py::SQLiteReader.read_verificaciones_autoridades()` (nuevo método público, UNION de las 3 tablas de autoridades filtrando por `fecha_consulta_edtf` no vacía, incluidas las `descartado` a diferencia de `_autoridades()`).
+- `scripts/etl/output_generator.py::_verificaciones_autoridades_to_turtle` (nuevo método) y nuevo parámetro opcional `verificaciones_autoridades` en `generate_turtle()`; `scripts/build.py` pasa `reader.read_verificaciones_autoridades()` en la llamada.
+- `tests/test_pipeline.py::test_read_verificaciones_autoridades_trae_solo_filas_con_fecha` y `::test_ttl_formaliza_provo_para_verificaciones_de_autoridad` (regresión).
+
+### Known issues (documentadas, no resueltas en esta versión)
+- **`geonames_id` nunca llega al nodo `Location` ni al TTL** — a diferencia de `wikidata`, `_transform_location` nunca lo lee de `lugares_autoridades`. No bloqueó este trabajo (ninguna fila de fuente `geonames` tiene `fecha_consulta_edtf` todavía, así que no habría generado ningún triple PROV-O de todos modos), pero queda anotado para una futura pasada.
+- **El `prov:Agent` usado para toda verificación es uno solo, fijo** (`jc:AgenteVerificacionAutomatizada`): correcto hoy porque el 100% de las 18 filas con fecha citan "agente IA" en `observaciones`, pero dejará de serlo si en el futuro se registra una verificación manual con su propia fecha — no hay hoy ningún dato que lo exija, documentado en el código.
+
+---
+
 ## [1.9.0] - 2026-12-21
 
 ### Added

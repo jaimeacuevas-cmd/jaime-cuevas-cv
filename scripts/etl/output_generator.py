@@ -26,6 +26,7 @@ class OutputGenerator:
         'crm': 'http://www.cidoc-crm.org/cidoc-crm/',
         'crmgeo': 'http://www.cidoc-crm.org/extensions/crmgeo/',
         'crmdig': 'http://www.cidoc-crm.org/extensions/crmdig/',
+        'prov': 'http://www.w3.org/ns/prov#',
         'schema': 'https://schema.org/',
         'dc': 'http://purl.org/dc/elements/1.1/',
         'bibo': 'http://purl.org/ontology/bibo/',
@@ -40,6 +41,27 @@ class OutputGenerator:
     # crmgeo:SP4_Spatial_Coordinate_Reference_System que comparten todos los
     # puntos del grafo (todas las coordenadas del dataset son WGS84/EPSG:4326).
     SRS_WGS84_ID = 'SRS_EPSG_4326'
+
+    # Identificador local del único prov:Agent que representa, hoy, la
+    # totalidad de las verificaciones de autoridad externa con fecha (ver
+    # _verificaciones_autoridades_to_turtle): en los datos actuales, el
+    # 100% de las filas con fecha_consulta_edtf documentan una
+    # verificación automatizada (observaciones cita "agente IA" en las 18
+    # de 18). Si en el futuro se añade una verificación manual con fecha
+    # propia, este agente fijo dejará de ser exacto para esa fila y habrá
+    # que revisar esta decisión -- no hay hoy ningún dato que lo exija.
+    AGENTE_VERIFICACION_ID = 'AgenteVerificacionAutomatizada'
+
+    # Plantilla de IRI pública por fuente de autoridad externa
+    # (personas/organizaciones/lugares_autoridades.fuente_autoridad), para
+    # construir el sujeto de prov:wasGeneratedBy. 'geonames' no tiene hoy
+    # ninguna fila con fecha_consulta_edtf (ver AUDITORIA_DATASET_2026-12-21.md
+    # §15), pero se declara igual por si se verifica en el futuro.
+    FUENTE_AUTORIDAD_URL_TEMPLATES = {
+        'wikidata': 'https://www.wikidata.org/wiki/{}',
+        'orcid': 'https://orcid.org/{}',
+        'geonames': 'https://www.geonames.org/{}',
+    }
 
     CIDOC_ENTITY_CLASSES = {
         'Agent': 'crm:E21_Person',
@@ -270,7 +292,8 @@ class OutputGenerator:
         logger.info(f"  ✓ Generated GeoJSON with {len(features)} location features")
         return output
 
-    def generate_turtle(self, nodes: List[Dict], links: Optional[List[Dict]]) -> str:
+    def generate_turtle(self, nodes: List[Dict], links: Optional[List[Dict]],
+                         verificaciones_autoridades: Optional[List[Dict]] = None) -> str:
         """
         Generate jaime_knowledge_graph.ttl in Turtle/RDF format.
         Uses CIDOC-CRM, Schema.org, and SKOS vocabularies.
@@ -292,6 +315,7 @@ class OutputGenerator:
         ttl_lines.append('@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .')
         ttl_lines.append('@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .')
         ttl_lines.append('@prefix dcat:   <http://www.w3.org/ns/dcat#> .')
+        ttl_lines.append('@prefix prov:   <http://www.w3.org/ns/prov#> .')
         ttl_lines.append('@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .')
         ttl_lines.append('@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .')
         ttl_lines.append('@prefix jc:     <https://jaimecuevas.com/resource/> .')
@@ -317,6 +341,13 @@ class OutputGenerator:
             for link in links:
                 ttl_lines.extend(self._link_to_turtle(link))
                 ttl_lines.append('')
+
+        # PROV-O (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 6): procedencia real de
+        # las verificaciones de identificadores de autoridad externa, antes
+        # solo documentada en texto libre (observaciones) en los CSV, nunca
+        # como triples en el grafo publicado.
+        if verificaciones_autoridades:
+            ttl_lines.extend(self._verificaciones_autoridades_to_turtle(verificaciones_autoridades))
 
         ttl_content = '\n'.join(ttl_lines)
         logger.info(f"  ✓ Generated Turtle with {len(nodes)} entities")
@@ -545,6 +576,60 @@ class OutputGenerator:
             '    dc:identifier "EPSG:4326" .',
             '',
         ]
+
+    def _verificaciones_autoridades_to_turtle(self, verificaciones: List[Dict]) -> List[str]:
+        """PROV-O (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 6, verificado contra
+        la ficha sellada `bibliografia_central/fichas_base/
+        6b96671ab84f_W3C_PROV_O_2013.md` y, para las propiedades/clases sin
+        cita literal en esa ficha -- endedAtTime, used, wasAssociatedWith,
+        wasGeneratedBy, SoftwareAgent --, contra el vocabulario oficial en
+        vivo https://www.w3.org/ns/prov-o#, confirmando dominio/rango exacto
+        de cada una antes de usarla.
+
+        Por cada fila con fecha_consulta_edtf: una prov:Activity (la
+        verificación en sí, con o sin resultado positivo -- un 'descartado'
+        también es una actividad real que ocurrió). Solo cuando el estado es
+        'verificado' (el identificador externo sigue vigente y se exporta
+        como skos:exactMatch en otra parte del TTL) se declara además ese
+        identificador como prov:Entity, con prov:wasGeneratedBy apuntando a
+        la actividad -- para un 'descartado' el identificador ya no se
+        exporta en ningún otro triple del grafo, así que no hay recurso al
+        que generar."""
+        lines = [
+            f"jc:{self.AGENTE_VERIFICACION_ID} a prov:Agent, prov:SoftwareAgent ;",
+            '    rdfs:label "Agente de verificación automatizada de identificadores de autoridad externa" .',
+            '',
+        ]
+
+        for v in verificaciones:
+            id_entidad = v['id_entidad']
+            fuente = v['fuente_autoridad']
+            fecha = v['fecha_consulta_edtf']
+            activity_id = f"VER_{id_entidad}_{fuente}"
+
+            lines.append(f"jc:{activity_id} a prov:Activity ;")
+            lines.append(
+                f'    rdfs:label "Verificación de identificador de autoridad externa '
+                f'({fuente}) para {id_entidad}" ;'
+            )
+            # prov:endedAtTime exige xsd:dateTime (verificado); la fecha
+            # fuente solo tiene granularidad de día, de ahí el relleno
+            # T00:00:00 -- no representa una hora real.
+            lines.append(f'    prov:endedAtTime "{fecha}T00:00:00"^^xsd:dateTime ;')
+            lines.append(f'    prov:used jc:{id_entidad} ;')
+            lines.append(f'    prov:wasAssociatedWith jc:{self.AGENTE_VERIFICACION_ID} .')
+            lines.append('')
+
+            if v['estado_verificacion'] == 'verificado':
+                plantilla = self.FUENTE_AUTORIDAD_URL_TEMPLATES.get(fuente)
+                identificador = v.get('identificador_externo')
+                if plantilla and identificador:
+                    iri = plantilla.format(identificador)
+                    lines.append(f"<{iri}> a prov:Entity ;")
+                    lines.append(f'    prov:wasGeneratedBy jc:{activity_id} .')
+                    lines.append('')
+
+        return lines
 
     def _link_to_turtle(self, link: Dict) -> List[str]:
         """Convert single link to Turtle triple."""

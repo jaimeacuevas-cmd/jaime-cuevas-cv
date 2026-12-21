@@ -150,6 +150,29 @@ class SQLiteReader:
             "SELECT id_agente, valor FROM personas_identificadores WHERE tipo = ?", (tipo,)
         )}
 
+    def read_verificaciones_autoridades(self) -> List[Dict[str, Any]]:
+        """PROV-O (BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 6): filas de
+        personas_autoridades/organizaciones_autoridades/lugares_autoridades
+        con fecha_consulta_edtf no vacía -- cada una documenta un evento de
+        verificación real (prov:Activity) contra una fuente de autoridad
+        externa, haya concluido en 'verificado' o en 'descartado' (a
+        diferencia de _autoridades(), que descarta las 'descartado': aquí
+        interesa la actividad de verificación en sí, no solo su resultado
+        vigente)."""
+        filas: List[Dict[str, Any]] = []
+        for tabla, id_col in (
+            ('personas_autoridades', 'id_agente'),
+            ('organizaciones_autoridades', 'id_organizacion'),
+            ('lugares_autoridades', 'id_lugar'),
+        ):
+            for r in self.conn.execute(
+                f"SELECT {id_col} AS id_entidad, fuente_autoridad, identificador_externo, "
+                f"estado_verificacion, fecha_consulta_edtf FROM {tabla} "
+                f"WHERE fecha_consulta_edtf IS NOT NULL AND fecha_consulta_edtf <> ''"
+            ):
+                filas.append(dict(r))
+        return filas
+
     def _conceptos(self) -> List[Dict[str, Any]]:
         """tesauro_conceptos + nombre_faceta (antes esquema_clasificacion, TEXT
         libre -- UNE-ISO 25964-1 §2.1) + terminos_alternativos reconstruido

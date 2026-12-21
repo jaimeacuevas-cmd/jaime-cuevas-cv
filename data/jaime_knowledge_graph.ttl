@@ -10,6 +10,7 @@
 @prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix jc:     <https://jaimecuevas.com/resource/> .
@@ -3338,3 +3339,120 @@ jc:EDU_0011 crm:P7_took_place_at jc:LOC_0065 .
 jc:EDU_0014 crm:P7_took_place_at jc:LOC_0042 .
 
 jc:EDU_0016 crm:P7_took_place_at jc:LOC_0047 .
+
+jc:AgenteVerificacionAutomatizada a prov:Agent, prov:SoftwareAgent ;
+    rdfs:label "Agente de verificación automatizada de identificadores de autoridad externa" .
+
+jc:VER_PER_0012_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0012" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0012 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0016_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0016" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0016 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0017_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0017" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0017 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0019_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0019" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0019 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_PER_0020_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para PER_0020" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:PER_0020 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_ORG_0001_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0001" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0001 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_ORG_0002_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0002" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0002 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_ORG_0002_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0002" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0002 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+<https://www.wikidata.org/wiki/Q775376> a prov:Entity ;
+    prov:wasGeneratedBy jc:VER_ORG_0002_wikidata .
+
+jc:VER_ORG_0003_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0003" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0003 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_ORG_0017_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0017" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0017 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_ORG_0025_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para ORG_0025" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:ORG_0025 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0001_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0001" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0001 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0001_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0001" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0001 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+<https://www.wikidata.org/wiki/Q775376> a prov:Entity ;
+    prov:wasGeneratedBy jc:VER_LOC_0001_wikidata .
+
+jc:VER_LOC_0002_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0002" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0002 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0003_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0003" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0003 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0022_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0022" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0022 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0030_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0030" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0030 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .
+
+jc:VER_LOC_0048_wikidata a prov:Activity ;
+    rdfs:label "Verificación de identificador de autoridad externa (wikidata) para LOC_0048" ;
+    prov:endedAtTime "2026-12-21T00:00:00"^^xsd:dateTime ;
+    prov:used jc:LOC_0048 ;
+    prov:wasAssociatedWith jc:AgenteVerificacionAutomatizada .

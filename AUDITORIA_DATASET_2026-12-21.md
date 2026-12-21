@@ -211,6 +211,22 @@ Corrección aplicada:
 
 → **Tratamiento**: ver `CHANGELOG.md [1.9.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_digitalheritage_expone_url_real_y_crmdig`, `::test_ttl_formaliza_crmdig_para_digitalheritage`.
 
+## 15. PROV-O como triples RDF reales para las verificaciones de autoridad externa (21/12/2026)
+
+Siguiendo con la propuesta de `BIBLIOGRAFIA_FUNDAMENTOS.md §3`, se implementó el ítem 6 (PROV-O). A diferencia de CRMdig (`§14`), sí existía una ficha sellada en `bibliografia_central` para este estándar: `fichas_base/6b96671ab84f_W3C_PROV_O_2013.md` (8 citas literales cotejadas por Jaime Cuevas, 2026-12-16), que confirma las tres clases centrales (`prov:Entity`, `prov:Activity`, `prov:Agent`) y el patrón general `used`/`wasGeneratedBy`/`wasDerivedFrom`. Esa ficha no cubre, sin embargo, el dominio/rango exacto de las propiedades concretas que este trabajo necesitaba (`prov:endedAtTime`, `prov:used`, `prov:wasAssociatedWith`, `prov:wasGeneratedBy`) ni la clase `prov:SoftwareAgent` — para esas, se descargó y consultó en vivo el vocabulario RDF/OWL oficial (`https://www.w3.org/ns/prov-o#`), confirmando cada dominio/rango antes de usarla, en vez de asumirlos por conocimiento general (mismo criterio ya aplicado para CRMgeo/CRMdig).
+
+Confirmado así: `prov:endedAtTime` (`rdfs:domain prov:Activity`, `rdfs:range xsd:dateTime`), `prov:used` (`Activity → Entity`), `prov:wasAssociatedWith` (`Activity → Agent`), `prov:wasGeneratedBy` (`Entity → Activity`), `prov:SoftwareAgent` (subclase de `prov:Agent`, "A software agent is running software").
+
+Medido contra los datos reales: de las 174 filas en las 3 tablas `*_autoridades` (`personas`/`organizaciones`/`lugares`), 18 tienen `fecha_consulta_edtf` no vacía — todas de `fuente_autoridad='wikidata'` (ninguna de `orcid`/`geonames` tiene fecha todavía). De esas 18: 2 `verificado`, 16 `descartado`, y las 18 citan literalmente "agente IA" en `observaciones` (0 excepciones) — confirmando que, hoy, toda verificación fechada es automatizada, sin ambigüedad que exija distinguir agentes.
+
+Diseño aplicado: por cada una de las 18 filas, una `prov:Activity` (`prov:endedAtTime` con la fecha, `prov:used` apuntando a la entidad local del grafo, `prov:wasAssociatedWith` apuntando a un único `prov:Agent`/`prov:SoftwareAgent` compartido, `jc:AgenteVerificacionAutomatizada`). Solo para las 2 filas `verificado` se declara además el identificador externo (`<https://www.wikidata.org/wiki/Q775376>`, el QID del MNBA, compartido por `ORG_0002` y `LOC_0001`) como `prov:Entity`, con `prov:wasGeneratedBy` apuntando a su actividad respectiva — para las 16 `descartado` no se declara el identificador como entidad, porque ya no se exporta en ningún otro triple del grafo (`SQLiteReader._autoridades()` excluye `estado_verificacion = 'descartado'` desde antes de esta sesión) y no habría ningún recurso real al que "generar".
+
+**Decisión documentada explícitamente, no una omisión**: se usa el mismo `prov:Agent` fijo para las 18 filas en vez de distinguir "agente IA" de "verificación humana" por texto libre en `observaciones` — es correcto hoy (0 de 18 filas con fecha carecen de esa frase), pero el código deja anotado que, si en el futuro se registra una verificación manual con fecha propia, este agente fijo dejará de ser exacto para esa fila y habrá que revisar la lógica; no hay hoy ningún dato que lo exija.
+
+**Hallazgo incidental, no corregido**: al diseñar la plantilla de IRI por `fuente_autoridad` (necesaria para construir el sujeto de `prov:wasGeneratedBy`), se encontró que `geonames_id` nunca llega al nodo `Location` ni al TTL — a diferencia de `wikidata_id`, que sí se lee en `_transform_location`, nadie lee `geonames_id` de `lugares_autoridades` en ninguna parte del pipeline (mismo tipo de gap ya encontrado y corregido para `DigitalHeritage.url`/`repo_o_sparql_url` en `§14`). No se corrige aquí porque ninguna fila de fuente `geonames` tiene `fecha_consulta_edtf` todavía, así que no habría generado ningún triple PROV-O de todos modos — queda anotado para una futura pasada, igual que el hallazgo de `P108_has_produced` en `§14`/ítem 7.
+
+→ **Tratamiento**: ver `CHANGELOG.md [1.10.0]`. Pruebas de regresión nuevas: `tests/test_pipeline.py::test_read_verificaciones_autoridades_trae_solo_filas_con_fecha`, `::test_ttl_formaliza_provo_para_verificaciones_de_autoridad`.
+
 ## Criterios de éxito (para comparar contra el "después")
 
 | # | Criterio | Antes (hoy) | Meta |

@@ -200,18 +200,34 @@ por qué (no solo qué).
    deliberado**: validar el vocabulario de predicados permitidos y los rangos de
    coordenadas geográficas contra las shapes — "queda para una pasada posterior".
 
-6. **PROV-O como triples RDF reales en el TTL exportado** (eleva la prioridad de
-   la recomendación anterior, que seguía pendiente). *Por qué*: `[1.5.0]` ya alineó
-   la terminología relacional (`estado_verificacion`, `fecha_consulta_edtf`,
-   agente verificador en `observaciones`) con los conceptos de PROV-O, pero
-   `jaime_knowledge_graph.ttl` no exporta ningún triple `prov:Entity`/
-   `prov:Activity`/`prov:Agent` — la disciplina de procedencia vive solo en la
-   base relacional, no llega al grafo que de verdad se publica. *Qué integrar*:
-   en la exportación TTL, por cada fila `verificado` de `*_autoridades`, un triple
-   `prov:wasGeneratedBy` enlazando el identificador externo con una actividad de
-   verificación fechada (`fecha_consulta_edtf`) y atribuida a un `prov:Agent`
-   (hoy solo texto en `observaciones`). *Costo*: medio, ya hay el dato relacional
-   completo — solo falta el paso de exportación.
+6. ~~**PROV-O como triples RDF reales en el TTL exportado**~~ **Hecho
+   (`CHANGELOG.md [1.10.0]`)**: verificado contra la ficha sellada
+   `fichas_base/6b96671ab84f_W3C_PROV_O_2013.md` (8 citas, confirma
+   `prov:Entity`/`prov:Activity`/`prov:Agent` y el patrón
+   used/wasGeneratedBy) y, para las propiedades/clases sin cita literal ahí
+   (`endedAtTime`, `used`, `wasAssociatedWith`, `wasGeneratedBy`,
+   `SoftwareAgent`), contra el vocabulario oficial en vivo
+   `https://www.w3.org/ns/prov-o#`, confirmando dominio/rango exacto de cada
+   una antes de usarla (mismo criterio que CRMgeo/CRMdig, ítems 3/4). Por
+   cada fila de `*_autoridades` con `fecha_consulta_edtf` (18 hoy, las 18 de
+   fuente `wikidata`: 2 `verificado`, 16 `descartado`) se exporta una
+   `prov:Activity` (`prov:endedAtTime`, `prov:used` la entidad local,
+   `prov:wasAssociatedWith` un `prov:Agent`/`prov:SoftwareAgent` único,
+   `jc:AgenteVerificacionAutomatizada`). Solo las `verificado` (2) declaran
+   además el identificador externo como `prov:Entity` con
+   `prov:wasGeneratedBy` — un `descartado` ya no se exporta en ningún otro
+   triple del grafo, así que no hay recurso real al que generar.
+   **Alcance deliberado**: el mismo agente fijo se usa para las 18 filas
+   porque hoy el 100% de las que tienen fecha citan "agente IA" en
+   `observaciones` — documentado en el código que esto dejará de ser exacto
+   el día que exista una verificación manual con fecha propia, sin que haya
+   hoy ningún dato que lo exija. Ningún identificador de `orcid`/`geonames`
+   tiene todavía `fecha_consulta_edtf`, así que no generan triples PROV-O
+   hoy (sus plantillas de IRI ya están declaradas para cuando los haya).
+   **Hallazgo incidental, no corregido**: `geonames_id` nunca llega al nodo
+   `Location` (ni al TTL) — a diferencia de `wikidata`, nadie lo lee en
+   `_transform_location`. No bloquea esto (ninguna fila de `geonames` tiene
+   fecha todavía) pero queda anotado para una futura pasada.
 
 7. **Auditar en detalle las clases y propiedades CIDOC-CRM que `MODELO_ENTIDAD_RELACION.md §3` ya cruza** contra la especificación primaria (ficha sellada `fichas_base/412af0e76420_cidoc_crm_version_7_1_3.md`), no solo contra el conocimiento general del estándar con el que se escribió esa tabla originalmente (pedido explícito del usuario, 21/12/2026: "no lo hemos revisado en detalle"). *Por qué*: una primera verificación puntual, no exhaustiva, ya encontró un desajuste real: `relaciones_grafo_lod` usa `crm:P108_has_produced` (43 filas) para `actividad→actividad` en general — p. ej. `PRJ_0008` (Proyecto) → `PUB_0001` (Publicación) —, pero la ficha sellada cita literalmente que **P108** vincula una instancia de **E12 Production** con el **E24 Physical Human-Made Thing** resultante (`CB_412af0e7_b27ad5cf`), un dominio/rango más estrecho que "cualquier actividad produjo otra actividad": un proyecto de investigación no es necesariamente una `E12 Production`, y una publicación no es un objeto físico (sería más bien `E73 Information Object`, con su propia cadena de propiedades, no cubierta aquí). *Qué integrar*: no se puede completar esta auditoría solo con la ficha actual — tiene 14 citas literales verificadas, no la especificación completa (234 páginas); se necesitaría ampliar la ficha en `bibliografia_central` (o aceptar una lectura general no verificada, con ese límite declarado) antes de revisar el resto de la tabla de cruce (`P14_carried_out_by`, `P7_took_place_at`, `P102_has_title`, `P67_refers_to`, `E7_Activity` y sus subtipos). *Costo*: bajo si se limita a los casos con cita verificable disponible (como P108 arriba); alto si se exige verificar cada fila de la tabla de cruce contra una ficha ampliada.
 
@@ -239,10 +255,10 @@ por qué (no solo qué).
     como alternativa de respaldo, no como recomendación activa.
 
 **Nota de alcance**: esta lista es una evaluación y propuesta, no una
-implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo), 4 (CRMdig)
-y 5 (SHACL) ya se implementaron (parcial, total, con alcance mínimo deliberado
-y total, respectivamente; ver arriba); el resto (6, 7, 8, 9, 10) no se ha
-tocado en el esquema (`db/schema.sql`) ni en el pipeline todavía — se
+implementación completa. Los ítems 2 (UNE-ISO 25964-1), 3 (CRMgeo), 4 (CRMdig),
+5 (SHACL) y 6 (PROV-O) ya se implementaron (parcial, total, con alcance mínimo
+deliberado, total y total respectivamente; ver arriba); el resto (7, 8, 9, 10)
+no se ha tocado en el esquema (`db/schema.sql`) ni en el pipeline todavía — se
 documentan aquí priorizados, con el razonamiento de por qué cada uno importa y
 qué tocaría concretamente, para decidir con el usuario cuál abordar a
 continuación.

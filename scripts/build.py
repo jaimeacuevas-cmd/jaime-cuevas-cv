@@ -86,6 +86,7 @@ class ETLPipeline:
 
             raw_entities = reader.read_all_sheets()
             relations_raw = reader.read_relations()
+            verificaciones_autoridades = reader.read_verificaciones_autoridades()
 
             if not raw_entities:
                 logger.error("No entities found in Excel file!")
@@ -137,7 +138,7 @@ class ETLPipeline:
 
             graph_data = generator.generate_graph_json(nodes, links, validation_report)
             geo_data = generator.generate_geojson(nodes, links)
-            turtle_data = generator.generate_turtle(nodes, links)
+            turtle_data = generator.generate_turtle(nodes, links, verificaciones_autoridades)
 
             # Create dist directories
             self.dist_dir.mkdir(parents=True, exist_ok=True)

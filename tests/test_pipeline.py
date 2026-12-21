@@ -275,6 +275,54 @@ def test_ttl_formaliza_crmdig_para_digitalheritage(grafo_completo):
     assert len(g) > 0
 
 
+def test_read_verificaciones_autoridades_trae_solo_filas_con_fecha(grafo_completo):
+    """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 6 (PROV-O): read_verificaciones_
+    autoridades() debe traer las filas de las 3 tablas *_autoridades con
+    fecha_consulta_edtf no vacía -- incluidas las 'descartado' (la actividad
+    de verificación ocurrió igual, solo cambia su resultado), nunca las
+    'sin_verificar' (no hay evento que documentar todavía)."""
+    reader = SQLiteReader(grafo_completo["db_path"])
+    verificaciones = reader.read_verificaciones_autoridades()
+
+    assert verificaciones, "no se encontró ninguna verificación con fecha"
+    assert all(v["fecha_consulta_edtf"] for v in verificaciones)
+    assert all(v["estado_verificacion"] != "sin_verificar" for v in verificaciones)
+    assert any(v["estado_verificacion"] == "descartado" for v in verificaciones)
+    assert any(v["estado_verificacion"] == "verificado" for v in verificaciones)
+
+
+def test_ttl_formaliza_provo_para_verificaciones_de_autoridad(grafo_completo):
+    """Cada verificación con fecha debe generar una prov:Activity (atribuida
+    a prov:wasAssociatedWith un prov:Agent, y con prov:used apuntando a la
+    entidad local) -- y solo las 'verificado' deben además declarar el
+    identificador externo como prov:Entity con prov:wasGeneratedBy, porque
+    solo esas siguen exportándose como skos:exactMatch en el resto del TTL;
+    un identificador 'descartado' ya no aparece en ningún otro triple, así
+    que no hay recurso al que generar."""
+    import rdflib
+
+    from etl.output_generator import OutputGenerator
+
+    reader = SQLiteReader(grafo_completo["db_path"])
+    verificaciones = reader.read_verificaciones_autoridades()
+
+    generator = OutputGenerator()
+    ttl = generator.generate_turtle(grafo_completo["nodes"], grafo_completo["links"], verificaciones)
+
+    assert "@prefix prov:" in ttl
+    assert "jc:AgenteVerificacionAutomatizada a prov:Agent, prov:SoftwareAgent ;" in ttl
+    assert ttl.count("a prov:Activity") == len(verificaciones)
+
+    n_verificados = sum(1 for v in verificaciones if v["estado_verificacion"] == "verificado")
+    assert ttl.count("a prov:Entity") == n_verificados
+    assert "<https://www.wikidata.org/wiki/Q775376> a prov:Entity ;" in ttl
+    assert "prov:wasGeneratedBy jc:VER_ORG_0002_wikidata" in ttl
+
+    g = rdflib.Graph()
+    g.parse(data=ttl, format="turtle")
+    assert len(g) > 0
+
+
 def test_ttl_exportado_conforma_con_shacl_shapes(grafo_completo):
     """BIBLIOGRAFIA_FUNDAMENTOS.md §3 ítem 5 (SHACL para el TTL): el TTL
     exportado debe satisfacer data/shapes.ttl (jcs:EntidadConLabelShape,
