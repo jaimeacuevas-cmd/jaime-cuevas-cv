@@ -1,0 +1,7 @@
+tabla,id_entidad,qid,etiqueta_local,wikidata_label_es,wikidata_label_en,wikidata_desc_es,wikidata_desc_en,wikidata_instance_of,fecha_consulta_edtf,revisado
+personas_autoridades,PER_0012,Q6047240,Nury González,,Aksoy,,"mahalle (administrative quarter) in Karşıyaka, İzmir, western Turkey",Q17051044,2026-12-21,si
+personas_autoridades,PER_0015,Q3421074,Raymond Quinsac Monvoisin,,,,,Q2527000,2026-12-21,dudoso
+personas_autoridades,PER_0016,Q19816550,Clara Filleul,(QID no existe o fue borrado en Wikidata),(QID no existe o fue borrado en Wikidata),(QID no existe o fue borrado en Wikidata),(QID no existe o fue borrado en Wikidata),,2026-12-21,si
+personas_autoridades,PER_0017,Q6087249,Procesa Sarmiento de Lenoir,Procesos morfogenéticos,,,,,2026-12-21,si
+personas_autoridades,PER_0019,Q5866185,Francisco Javier Mandiola,Francisco Javier González Balcarce,Francisco Javier González Balcarce,militar argentino,Argentinian military personnel (1807–1829),Q5,2026-12-21,si
+personas_autoridades,PER_0020,Q3338025,Nemesio Antúnez Zañartu,Nemodermatales,Nemodermatales,,order of eukaryotes,Q16521,2026-12-21,si

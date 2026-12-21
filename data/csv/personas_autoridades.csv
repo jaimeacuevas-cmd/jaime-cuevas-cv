@@ -2,13 +2,13 @@ id_agente,fuente_autoridad,identificador_externo,estado_verificacion,fecha_consu
 PER_0001,orcid,0000-0002-2563-6676,sin_verificar,,
 PER_0003,orcid,0000-0001-9386-7022,sin_verificar,,
 PER_0006,orcid,0000-0003-0378-6101,sin_verificar,,
-PER_0012,wikidata,Q6047240,sin_verificar,,
+PER_0012,wikidata,Q6047240,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q6047240 es 'Aksoy', un barrio (mahalle) administrativo de Karşıyaka, İzmir, Turquía (instance of Q17051044), sin relación con Nury González. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
 PER_0014,orcid,0000-0002-3548-9331,sin_verificar,,
 PER_0015,wikidata,Q3421074,sin_verificar,,
-PER_0016,wikidata,Q19816550,sin_verificar,,
-PER_0017,wikidata,Q6087249,sin_verificar,,
-PER_0019,wikidata,Q5866185,sin_verificar,,
-PER_0020,wikidata,Q3338025,sin_verificar,,
+PER_0016,wikidata,Q19816550,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q19816550 no existe o fue borrado en Wikidata (wbgetentities devuelve 'missing' para este QID), sin relación con Clara Filleul. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+PER_0017,wikidata,Q6087249,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q6087249 es 'Procesos morfogenéticos' (morphogenetic processes), un concepto biológico, sin relación con Procesa Sarmiento de Lenoir. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+PER_0019,wikidata,Q5866185,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q5866185 es 'Francisco Javier González Balcarce', militar argentino (1807-1829, instance of Q5), una persona real pero distinta de Francisco Javier Mandiola. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
+PER_0020,wikidata,Q3338025,descartado,2026-12-21,"Verificado en vivo contra la API de Wikidata: Q3338025 es 'Nemodermatales', un orden taxonómico de algas (eukaryotes, instance of Q16521), sin relación con Nemesio Antúnez Zañartu. Descartado; no se dispone de un QID de reemplazo verificado -- pendiente de revisión humana. Verificación automatizada por agente IA (Claude Sonnet 5, sesión session_01XX1jfs5FZB6jMGyqjhyqTC), consulta directa a la API pública de Wikidata -- no es revisión humana adicional (cf. W3C PROV-O prov:Agent, bibliografia_central ficha 6b96671ab84f)."
 PER_0021,wikidata,Q230887,sin_verificar,,
 PER_0022,wikidata,Q6110795,sin_verificar,,
 PER_0023,wikidata,Q1876370,sin_verificar,,
