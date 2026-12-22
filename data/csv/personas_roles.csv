@@ -1,7 +1,7 @@
 id_agente,orden,rol
-PER_0001,1,Innovación Patrimonial & Arquitectura de datos
-PER_0001,2,Historiador del Arte
-PER_0001,3,Curador de Colecciones
+PER_0001,1,Historiador del Arte
+PER_0001,2,Investigador en Humanidades Digitales
+PER_0001,3,Gestor de Colecciones y Proyectos Patrimoniales
 PER_0002,1,Investigadora
 PER_0002,2,Editora
 PER_0003,1,Doctora en Historia del Arte

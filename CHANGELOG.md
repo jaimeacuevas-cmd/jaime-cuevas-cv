@@ -6,6 +6,21 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.20.0] - 2026-12-22
+
+### Changed
+- **Confirmado por el usuario, resto de las decisiones pendientes del contraste con su CV** (`CONTRASTE_CV_VS_BASE_DATOS.md`):
+  - `EDU_0012`/`EDU_0013`: se quita el ID de lugar erróneo que quedaba en `distincion` (el CV no da el dato real para estos 2; quedan vacíos hasta que el usuario lo provea).
+  - `CAR_0012` (PUDU. Cultural Data Lab): confirmado correcto por el usuario — el CV subido simplemente está desactualizado y no incluye su cargo más reciente. Sin cambios en la base.
+  - **4 proyectos/exposiciones digitales enriquecidos con las cifras exactas del CV**, antes ausentes: `EXP_0001` (Episodio Monvoisin) gana "6 regiones de Chile" y la póliza de seguro ($1.273 millones CLP); `DIG_0009` (Callejera Madrid) gana 3.197 entidades lógicas, 1.170 enlaces Wikidata vía `skos:exactMatch`, la separación `P14_carried_out_by`/`P62_depicts` y la licencia CC BY 4.0; `DIG_0010` (Art Déco Santiago) gana Apache Jena Fuseki, WebAR y el detalle de las capas de accesibilidad (audiodescripción, paisajes sonoros, lectura fácil); `DIG_0011` (Mármoles y Bronces) gana el número de proyecto FONDECYT y la nota metodológica ("los datos son eventos de presencia y no rutas absolutas").
+  - **`personas_roles.PER_0001` actualizado** al subtítulo del CV nuevo: "Historiador del Arte | Investigador en Humanidades Digitales | Gestor de Colecciones y Proyectos Patrimoniales" (reemplaza "Innovación Patrimonial & Arquitectura de datos | Historiador del Arte | Curador de Colecciones").
+  - **`personas.perfil_profesional` (PER_0001) reemplazado** por los 2 primeros párrafos del perfil del CV nuevo (más extenso: menciona SPARQL, Apache Jena Fuseki, Omeka S, auditoría de sesgos coloniales/de género), en vez del resumen de 2 frases que tenía antes.
+
+### Verified
+- 67/67 tests, `scripts/build.py` con SHACL conforms + `ALL VALIDATIONS PASSED`. Visor SQLite regenerado.
+
+---
+
 ## [1.19.0] - 2026-12-22
 
 ### Fixed

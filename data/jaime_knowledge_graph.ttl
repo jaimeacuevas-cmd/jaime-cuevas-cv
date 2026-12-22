@@ -1442,7 +1442,7 @@ jc:PUB_0018 a crm:E31_Document ;
 
 jc:EXP_0001 a crm:E7_Activity ;
     rdfs:label "Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX" ;
-    dc:description "Gran exposición internacional que reúne 74 obras de Monvoisin y su taller procedentes de 14 instituciones públicas y privadas de 4 países." .
+    dc:description "Gran exposición internacional que reúne 74 obras de Monvoisin y su taller procedentes de 14 instituciones públicas y privadas, trasladadas desde 6 regiones de Chile, con pólizas de seguro \"clavo a clavo\" contra todo riesgo por $1.273 millones de pesos chilenos." .
 
 jc:EXP_0001_M01 a crm:E7_Activity ;
     rdfs:label "Traslado obra monumental Cristo y Magdalena" ;
@@ -1736,21 +1736,21 @@ jc:DIG_0009 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     schema:url <https://callejera-madrid.vercel.app> ;
     rdfs:seeAlso <https://callejera-madrid.vercel.app> ;
     schema:accessibilitySummary "Laboratorio de datos y mapa web interactivo Callejera Madrid visualizando la asimetría de género en el nomenclátor urbano mediante coropletas, grafos RDF y estadísticas decoloniales." ;
-    dc:description "Grafo de Conocimiento y plataforma LOD bajo estándar CIDOC-CRM ISO 21127 y RDF/Turtle para auditar asimetrías de género (66.745 tripletas, enlaces Wikidata)." .
+    dc:description "Grafo de Conocimiento y plataforma LOD bajo estándar CIDOC-CRM ISO 21127 y RDF/Turtle v1.1 para auditar asimetrías de género en el patrimonio urbano de Madrid (66.745 tripletas RDF, 3.197 entidades lógicas, 1.170 enlaces a Wikidata vía skos:exactMatch), separando explícitamente autoría intelectual (P14_carried_out_by) de representación figurativa (P62_depicts). Licencia CC BY 4.0." .
 
 jc:DIG_0010 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Arquitectura Art Déco en Santiago centro" ;
     schema:url <https://artdeco-santiago.cl> ;
     rdfs:seeAlso <https://artdeco-santiago.cl> ;
     schema:accessibilitySummary "Plataforma web semántica del proyecto FONDART Arquitectura Art Déco en Santiago Centro con catálogo de 44 edificios patrimoniales y accesibilidad WCAG 2.1 AA." ;
-    dc:description "Catálogo digital y puesta en valor de 44 edificios patrimoniales con Omeka S y capas de accesibilidad universal WCAG 2.1 AA." .
+    dc:description "Ecosistema digital semántico descentralizado (Omeka S, servidor de imágenes gigapíxel, triple store Apache Jena Fuseki con SPARQL) para la puesta en valor de 44 edificios patrimoniales Art Déco de las décadas de 1920 y 1930, con capas de accesibilidad universal (audiodescripción espacial, paisajes sonoros, lectura fácil WCAG) y Realidad Aumentada (WebAR)." .
 
 jc:DIG_0011 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Mármoles y Bronces entre el Mediterráneo y los Andes" ;
     schema:url <https://marmoles-y-bronces.vercel.app> ;
     rdfs:seeAlso <https://marmoles-y-bronces.vercel.app> ;
     schema:accessibilitySummary "Plataforma web analítica del proyecto FONDECYT Mármoles y Bronces con base de datos relacional de esculturas, visualización de rutas de importación transatlánticas y fichas biográficas de agentes." ;
-    dc:description "Infraestructura semántica y base de datos relacional que registra 18.845 agentes y 21.727 viajes de artesanos italianos a América Latina (1882-1920)." .
+    dc:description "Infraestructura semántica y base de datos relacional para el proyecto FONDECYT Regular N° 1241154 que registra 18.845 agentes y 21.727 viajes de artesanos italianos hacia América Latina (1882-1920), proponiendo metodológicamente que \"los datos son eventos de presencia y no rutas absolutas\" (módulos de macro-temporalidad, cartografía de red, perfil social, anomalías y ecosistema naviero)." .
 
 jc:DIG_0012 a crm:E73_Information_Object, crmdig:D1_Digital_Object ;
     rdfs:label "Archivo de Podcast: Humanidades Digitales & Patrimonio" ;

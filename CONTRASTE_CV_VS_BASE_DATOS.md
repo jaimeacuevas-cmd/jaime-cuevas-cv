@@ -1,10 +1,13 @@
 # Contraste: CV "total absoluto v2" vs. base de datos estructurada (22/12/2026)
 
-> **Actualización 22/12/2026**: aplicados los ítems 1, 3 y 4 (parcial) de la lista final,
-> confirmados por el usuario. Ver `CHANGELOG.md [1.19.0]` para el detalle completo.
-> `EXP_0014` ya no es la exposición inventada de Laura Rodig: el usuario confirmó
-> explícitamente que esa exposición en el MAC "no existe, es una invención" y que la
-> real es la que ya se documentaba en el MNBA — corregida con el mismo ID.
+> **Actualización 22/12/2026**: aplicadas las 7 acciones de la lista final, todas
+> confirmadas por el usuario. Ver `CHANGELOG.md [1.19.0]` y `[1.20.0]` para el detalle
+> completo. `EXP_0014` ya no es la exposición inventada de Laura Rodig: el usuario
+> confirmó explícitamente que esa exposición en el MAC "no existe, es una invención" y
+> que la real es la que ya se documentaba en el MNBA — corregida con el mismo ID.
+> `EDU_0012`/`EDU_0013` quedan sin distinción (el usuario no tenía el dato a mano).
+> `CAR_0012` (PUDU) se confirmó correcto. Los 4 proyectos digitales y el perfil/roles
+> de `PER_0001` quedaron enriquecidos con el texto del CV nuevo.
 
 Comparé el markdown que subiste (`11a29009-cv-total-absoluto-v2.md`) contra `db/jaime_cuevas.db`
 fila por fila, no solo de memoria. Resultado en 5 bloques.
