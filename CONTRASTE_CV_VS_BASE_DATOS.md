@@ -1,5 +1,11 @@
 # Contraste: CV "total absoluto v2" vs. base de datos estructurada (22/12/2026)
 
+> **Actualización 22/12/2026**: aplicados los ítems 1, 3 y 4 (parcial) de la lista final,
+> confirmados por el usuario. Ver `CHANGELOG.md [1.19.0]` para el detalle completo.
+> `EXP_0014` ya no es la exposición inventada de Laura Rodig: el usuario confirmó
+> explícitamente que esa exposición en el MAC "no existe, es una invención" y que la
+> real es la que ya se documentaba en el MNBA — corregida con el mismo ID.
+
 Comparé el markdown que subiste (`11a29009-cv-total-absoluto-v2.md`) contra `db/jaime_cuevas.db`
 fila por fila, no solo de memoria. Resultado en 5 bloques.
 

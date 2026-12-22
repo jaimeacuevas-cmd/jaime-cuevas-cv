@@ -6,6 +6,22 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/), y el ver
 
 ---
 
+## [1.19.0] - 2026-12-22
+
+### Fixed
+- **`EXP_0014` ("Desacatos: Serie de obras de Laura Rodig") era una exposición inventada**, confirmado por el propio usuario al contrastar la base contra su CV subido (`CONTRASTE_CV_VS_BASE_DATOS.md`, punto 2): nunca existió en el MAC en 2018 con Laura Rodig como artista destacada. Reemplazada por la exposición real: **"Desacatos. Prácticas artísticas femeninas (1835-1938)"** (MNBA, 2017, curada por Gloria Cortés Aliaga), en la que Jaime participó como Asistente de Investigación Curatorial y para la cual escribió el comentario de obra "La negra" (`PUB_0018`, ya existente). Se reutiliza el mismo ID (`EXP_0014`) para que `REL_287` (`PUB_0018 --P108_has_produced--> EXP_0014`) quede correcta sin tocarla. Se eliminó la fila de `actividades_agentes` que vinculaba a Laura Rodig (`PER_0038`) como artista de la exposición inventada.
+- **`REL_314` corregida**: apuntaba a `EXP_DESACATOS`, un ID que nunca existió en ningún universo conocido (excluida en `data/reportes/relaciones_lod_invalidas.csv` desde `AUDITORIA_DATASET_2026-12-21.md §9.1`). Ahora apunta al `EXP_0014` corregido arriba; `relaciones_lod_invalidas.csv` queda vacío.
+- **4 filas de `actividades_formacion.distincion` tenían guardado por error un ID de lugar (`LOC_00XX`) en vez de texto de distinción/mención** (bug encontrado al contrastar con el CV, punto 3 del documento de contraste). Corregidas 2 de las 4 con el dato real que el CV sí entrega: `EDU_0004` (Licenciatura en Artes, U. de Chile) → "Tesis evaluada con distinciones máximas (comisión integrada por Gloria Cortés Aliaga)"; `EDU_0006` (Diplomado Estudios Internacionales) → "216 horas cronológicas (8 créditos). Calificación final: 6,6". Las otras 2 (`EDU_0012`, `EDU_0013`) quedan pendientes: el CV subido no da ese dato.
+
+### Changed
+- **`PRJ_0015` dividida en 3 filas** (`PRJ_0015`, `PRJ_0015_N01`, `PRJ_0015_N02`, mismo patrón de sufijo `_N0X` ya usado en `PRJ_0008`): el título compuesto "Becas de Excelencia Académica (Beca Bicentenario | Equidad | PAE)" se separa en Beca Bicentenario (2008-2011), Beca de Equidad (2010) y Beca de Mantención PAE (2011), con años exactos tomados del CV del usuario.
+- **`EDU_0015` dividida en 3 filas** (`EDU_0015`, `EDU_0015_N01`, `EDU_0015_N02`): el título compuesto "Patrimonio Cultural | Enfoque de Género | IDE Patrimonio" (SERPAT/BiblioRedes) se separa en los 3 cursos reales que el CV detalla por separado, cada uno con sus horas y calificación: *Introducción al Patrimonio Cultural* (30 hrs, 6,5), *Introducción al Enfoque de Género. Cátedra Indígena (SERPAT) v2* (16 hrs, 6,71), *Introducción a la IDE Patrimonio* (sin calificación registrada, e-learning).
+
+### Verified
+- 67/67 tests, `scripts/build.py` con SHACL conforms + `ALL VALIDATIONS PASSED`, `relaciones_lod_invalidas.csv` vacío, 0 violaciones de integridad referencial. Visor SQLite regenerado (28 tablas, 2404 filas, antes 2398).
+
+---
+
 ## [1.18.0] - 2026-12-21
 
 ### Fixed

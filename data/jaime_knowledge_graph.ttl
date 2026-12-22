@@ -1306,7 +1306,13 @@ jc:EDU_0014 a crm:E7_Activity ;
     rdfs:label "Curso Estatuto Administrativo" .
 
 jc:EDU_0015 a crm:E7_Activity ;
-    rdfs:label "Patrimonio Cultural | Enfoque de Género | IDE Patrimonio" .
+    rdfs:label "Introducción al Patrimonio Cultural" .
+
+jc:EDU_0015_N01 a crm:E7_Activity ;
+    rdfs:label "Introducción al Enfoque de Género. Cátedra Indígena (SERPAT) v2" .
+
+jc:EDU_0015_N02 a crm:E7_Activity ;
+    rdfs:label "Introducción a la IDE Patrimonio" .
 
 jc:EDU_0016 a crm:E7_Activity ;
     rdfs:label "Prevención de Riesgos y Árbol de Causas" .
@@ -1551,7 +1557,8 @@ jc:EXP_0013 a crm:E7_Activity ;
     dc:description "Exposición individual del artista Wladymir Bernechea con texto curatorial que problematiza el género del retrato, la monocromía con empastes matéricos densos y la ficción estética de rostros digitales." .
 
 jc:EXP_0014 a crm:E7_Activity ;
-    rdfs:label "Desacatos: Serie de obras de Laura Rodig" .
+    rdfs:label "Desacatos. Prácticas artísticas femeninas (1835-1938)" ;
+    dc:description "Pasantía de investigación para el equipo de Curatoría (bajo la dirección de Gloria Cortés Aliaga) orientada a subvertir la omisión androcéntrica en el acervo público. Jaime Cuevas escribió el comentario de obra \"La negra\" (PUB_0018) en su catálogo." .
 
 jc:PRJ_0001 a crm:E7_Activity ;
     rdfs:label "Arquitectura Art Déco en Santiago centro (Folio 826072)" .
@@ -1608,7 +1615,13 @@ jc:PRJ_0014 a crm:E7_Activity ;
     rdfs:label "Beca de Inglés CORFO para Profesionales" .
 
 jc:PRJ_0015 a crm:E7_Activity ;
-    rdfs:label "Becas de Excelencia Académica (Beca Bicentenario | Equidad | PAE)" .
+    rdfs:label "Beca Bicentenario (cobertura total de arancel)" .
+
+jc:PRJ_0015_N01 a crm:E7_Activity ;
+    rdfs:label "Beca de Equidad" .
+
+jc:PRJ_0015_N02 a crm:E7_Activity ;
+    rdfs:label "Beca de Mantención PAE" .
 
 jc:PRJ_0016 a crm:E7_Activity ;
     rdfs:label "S/T Revista de Fotografía Contemporánea (FONDART Nacional Folio 89451)" .
@@ -2378,6 +2391,8 @@ jc:CAR_0014 crm:P14i_performed jc:PRJ_0008 .
 
 jc:CAR_0015 crm:P14i_performed jc:EXP_0001 .
 
+jc:CAR_0017 crm:P14i_performed jc:EXP_0014 .
+
 jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0016 .
 
 jc:PRJ_0008 crm:P7_took_place_at jc:LOC_0017 .
@@ -2421,6 +2436,10 @@ jc:PER_0001 crm:P14i_performed jc:EDU_0013 .
 jc:PER_0001 crm:P14i_performed jc:EDU_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:EDU_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0015_N01 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0015_N02 .
 
 jc:PER_0001 crm:P14i_performed jc:EDU_0016 .
 
@@ -2552,7 +2571,7 @@ jc:PER_0001 crm:P14i_performed jc:EXP_0012 .
 
 jc:PER_0001 crm:P14i_performed jc:EXP_0013 .
 
-jc:PER_0038 crm:P14i_performed jc:EXP_0014 .
+jc:PER_0001 crm:P14i_performed jc:EXP_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:PRJ_0001 .
 
@@ -2591,6 +2610,10 @@ jc:PER_0001 crm:P14i_performed jc:PRJ_0013 .
 jc:PER_0001 crm:P14i_performed jc:PRJ_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:PRJ_0015 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0015_N01 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0015_N02 .
 
 jc:PER_0001 crm:P14i_performed jc:PRJ_0016 .
 
@@ -2728,7 +2751,7 @@ jc:EXP_0012 crm:P7_took_place_at jc:ORG_0024 .
 
 jc:EXP_0013 crm:P7_took_place_at jc:ORG_0040 .
 
-jc:EXP_0014 crm:P7_took_place_at jc:ORG_0001 .
+jc:EXP_0014 crm:P7_took_place_at jc:ORG_0002 .
 
 jc:EXP_0001 crm:P7_took_place_at jc:LOC_0001 .
 
@@ -2893,6 +2916,14 @@ jc:EDU_0014 crm:P11_had_participant jc:ORG_0033 .
 jc:PER_0001 crm:P14i_performed jc:EDU_0015 .
 
 jc:EDU_0015 crm:P11_had_participant jc:ORG_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0015_N01 .
+
+jc:EDU_0015_N01 crm:P11_had_participant jc:ORG_0007 .
+
+jc:PER_0001 crm:P14i_performed jc:EDU_0015_N02 .
+
+jc:EDU_0015_N02 crm:P11_had_participant jc:ORG_0007 .
 
 jc:PER_0001 crm:P14i_performed jc:EDU_0016 .
 
@@ -3240,9 +3271,7 @@ jc:PER_0031 crm:P14i_performed jc:EXP_0013 .
 
 jc:EXP_0013 crm:P7_took_place_at jc:LOC_0056 .
 
-jc:PER_0038 crm:P14i_performed jc:EXP_0014 .
-
-jc:PER_0038 crm:P14i_performed jc:EXP_0014 .
+jc:PER_0001 crm:P14i_performed jc:EXP_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:COM_0001 .
 
@@ -3426,6 +3455,10 @@ jc:PER_0001 crm:P14i_performed jc:PRJ_0014 .
 
 jc:PER_0001 crm:P14i_performed jc:PRJ_0015 .
 
+jc:PER_0001 crm:P14i_performed jc:PRJ_0015_N01 .
+
+jc:PER_0001 crm:P14i_performed jc:PRJ_0015_N02 .
+
 jc:PER_0001 crm:P14i_performed jc:PRJ_0016 .
 
 jc:PER_0009 crm:P14i_performed jc:PRJ_0017 .
@@ -3486,7 +3519,9 @@ jc:EXP_0003 crm:P7_took_place_at jc:LOC_0058 .
 
 jc:EXP_0004 crm:P7_took_place_at jc:LOC_0058 .
 
-jc:EXP_0014 crm:P7_took_place_at jc:LOC_0002 .
+jc:EXP_0014 crm:P7_took_place_at jc:LOC_0001 .
+
+jc:EXP_0014 crm:P7_took_place_at jc:LOC_0058 .
 
 jc:EDU_0003 crm:P7_took_place_at jc:LOC_0004 .
 

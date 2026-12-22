@@ -268,7 +268,7 @@ REL_310,PRJ_0008,dcat:produces,DIG_0016,,Proyecto Monvoisin genera producto digi
 REL_311,EXP_0001,crm:P14i_performed,PRJ_0008,,Exposición Episodio Monvoisin coordinada como parte del proyecto
 REL_312,CAR_0014,crm:P14i_performed,PRJ_0008,,Rol investigador vinculado al proyecto
 REL_313,CAR_0015,crm:P14i_performed,EXP_0001,,Gestor coordinó logística de Exposición Episodio Monvoisin
-REL_314,CAR_0017,crm:P14i_performed,EXP_DESACATOS,,Pasante en investigación para Exposición Desacatos
+REL_314,CAR_0017,crm:P14i_performed,EXP_0014,2017,Pasante en investigación para Exposición Desacatos
 REL_0320,PRJ_0008,crm:P7_took_place_at,LOC_0016,2017/2025,Monvoisin en América - Nodo Brasil tomó lugar en Pinacoteca do Estado
 REL_0321,PRJ_0008,crm:P7_took_place_at,LOC_0017,2017/2025,Monvoisin en América - Nodo Argentina (San Juan) tomó lugar en Museo Franklin Rawson
 REL_0322,PRJ_0008,crm:P7_took_place_at,LOC_0014,2017/2025,Monvoisin en América - Nodo Argentina (Buenos Aires) tomó lugar en Fundación TyPA/CAIA UBA

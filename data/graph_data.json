@@ -2,11 +2,11 @@
   "metadata": {
     "version": "2.0",
     "source": "data/csv/*.csv (via db/jaime_cuevas.db)",
-    "node_count": 282,
-    "link_count": 874,
+    "node_count": 286,
+    "link_count": 885,
     "sheet_count": 21,
     "validation_status": "PASS",
-    "validation_warnings": 21,
+    "validation_warnings": 25,
     "filtered_nodes": 67
   },
   "nodes": [
@@ -3654,7 +3654,7 @@
     {
       "id": "EDU_0015",
       "type": "Education",
-      "label": "Patrimonio Cultural | Enfoque de Género | IDE Patrimonio",
+      "label": "Introducción al Patrimonio Cultural",
       "short_name": null,
       "category": "Cursos de Especialización",
       "description": null,
@@ -3676,6 +3676,48 @@
       "cidoc_class": "crm:E7_Activity"
     },
     {
+      "id": "EDU_0015_N01",
+      "type": "Education",
+      "label": "Introducción al Enfoque de Género. Cátedra Indígena (SERPAT) v2",
+      "short_name": null,
+      "category": "Cursos de Especialización",
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 16,
+      "institution": "SERPAT / Programa BiblioRedes",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
+      "field": null,
+      "coordinates": null,
+      "cidoc_class": "crm:E7_Activity"
+    },
+    {
+      "id": "EDU_0015_N02",
+      "type": "Education",
+      "label": "Introducción a la IDE Patrimonio",
+      "short_name": null,
+      "category": "Cursos de Especialización",
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 17,
+      "institution": "SERPAT / Programa BiblioRedes",
+      "period": {
+        "start": 2024,
+        "end": null,
+        "display": "2024"
+      },
+      "field": null,
+      "coordinates": null,
+      "cidoc_class": "crm:E7_Activity"
+    },
+    {
       "id": "EDU_0016",
       "type": "Education",
       "label": "Prevención de Riesgos y Árbol de Causas",
@@ -3685,7 +3727,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 16,
+      "row_number": 18,
       "institution": "Instituto de Seguridad Laboral (ISL)",
       "period": {
         "start": 2021,
@@ -4875,21 +4917,21 @@
     {
       "id": "EXP_0014",
       "type": "Exhibition",
-      "label": "Desacatos: Serie de obras de Laura Rodig",
+      "label": "Desacatos. Prácticas artísticas femeninas (1835-1938)",
       "short_name": null,
       "category": null,
-      "description": null,
+      "description": "Pasantía de investigación para el equipo de Curatoría (bajo la dirección de Gloria Cortés Aliaga) orientada a subvertir la omisión androcéntrica en el acervo público. Jaime Cuevas escribió el comentario de obra \"La negra\" (PUB_0018) en su catálogo.",
       "url": null,
       "is_core": false,
       "source_sheet": "",
       "row_number": 30,
       "location": null,
       "period": {
-        "start": 2018,
+        "start": 2017,
         "end": null,
-        "display": "2018"
+        "display": "2017"
       },
-      "role": "Artista Featured",
+      "role": "Asistente de Investigación Curatorial",
       "cidoc_class": "crm:E7_Activity"
     },
     {
@@ -5255,7 +5297,7 @@
     {
       "id": "PRJ_0015",
       "type": "Project",
-      "label": "Becas de Excelencia Académica (Beca Bicentenario | Equidad | PAE)",
+      "label": "Beca Bicentenario (cobertura total de arancel)",
       "short_name": null,
       "category": null,
       "description": null,
@@ -5273,6 +5315,46 @@
       "cidoc_class": "crm:E7_Activity"
     },
     {
+      "id": "PRJ_0015_N01",
+      "type": "Project",
+      "label": "Beca de Equidad",
+      "short_name": null,
+      "category": null,
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 20,
+      "funder": "Universidad de Chile",
+      "period": {
+        "start": 2010,
+        "end": null,
+        "display": "2010"
+      },
+      "role": "Becario de Excelencia Pregrado",
+      "cidoc_class": "crm:E7_Activity"
+    },
+    {
+      "id": "PRJ_0015_N02",
+      "type": "Project",
+      "label": "Beca de Mantención PAE",
+      "short_name": null,
+      "category": null,
+      "description": null,
+      "url": null,
+      "is_core": false,
+      "source_sheet": "",
+      "row_number": 21,
+      "funder": "Universidad de Chile",
+      "period": {
+        "start": 2011,
+        "end": null,
+        "display": "2011"
+      },
+      "role": "Becario de Excelencia Pregrado",
+      "cidoc_class": "crm:E7_Activity"
+    },
+    {
       "id": "PRJ_0016",
       "type": "Project",
       "label": "S/T Revista de Fotografía Contemporánea (FONDART Nacional Folio 89451)",
@@ -5282,7 +5364,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 20,
+      "row_number": 22,
       "funder": "Consejo Nacional de la Cultura y las Artes (CNCA) / FONDART Nacional",
       "period": {
         "start": 2014,
@@ -5302,7 +5384,7 @@
       "url": null,
       "is_core": false,
       "source_sheet": "",
-      "row_number": 21,
+      "row_number": 23,
       "funder": "Proyecto Colaborativo",
       "period": {
         "start": 2019,
@@ -8726,6 +8808,15 @@
       "_sheet_name": "Relaciones_Grafo_LOD"
     },
     {
+      "id": "REL_314",
+      "source": "CAR_0017",
+      "target": "EXP_0014",
+      "predicate": "crm:P14i_performed",
+      "year": "2017",
+      "description": "Pasante en investigación para Exposición Desacatos",
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
       "id": "REL_0320",
       "source": "PRJ_0008",
       "target": "LOC_0016",
@@ -8918,6 +9009,24 @@
       "id": "DERIVADA_AGENTE_EDU_0015",
       "source": "PER_0001",
       "target": "EDU_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0015_N01",
+      "source": "PER_0001",
+      "target": "EDU_0015_N01",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_EDU_0015_N02",
+      "source": "PER_0001",
+      "target": "EDU_0015_N02",
       "predicate": "crm:P14i_performed",
       "year": null,
       "description": null,
@@ -9510,7 +9619,7 @@
     },
     {
       "id": "DERIVADA_AGENTE_EXP_0014",
-      "source": "PER_0038",
+      "source": "PER_0001",
       "target": "EXP_0014",
       "predicate": "crm:P14i_performed",
       "year": null,
@@ -9683,6 +9792,24 @@
       "id": "DERIVADA_AGENTE_PRJ_0015",
       "source": "PER_0001",
       "target": "PRJ_0015",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0015_N01",
+      "source": "PER_0001",
+      "target": "PRJ_0015_N01",
+      "predicate": "crm:P14i_performed",
+      "year": null,
+      "description": null,
+      "_sheet_name": "Relaciones_Grafo_LOD"
+    },
+    {
+      "id": "DERIVADA_AGENTE_PRJ_0015_N02",
+      "source": "PER_0001",
+      "target": "PRJ_0015_N02",
       "predicate": "crm:P14i_performed",
       "year": null,
       "description": null,
@@ -10303,7 +10430,7 @@
     {
       "id": "DERIVADA_SEDE_EXP_0014",
       "source": "EXP_0014",
-      "target": "ORG_0001",
+      "target": "ORG_0002",
       "predicate": "crm:P7_took_place_at",
       "year": null,
       "description": null,
@@ -11035,7 +11162,7 @@
       "target": "EDU_0015",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Realizó/Completó",
-      "description": "Educational formation: Patrimonio Cultural | Enfoque de Género | IDE Patrimonio",
+      "description": "Educational formation: Introducción al Patrimonio Cultural",
       "_sheet_name": "Formacion_Academica"
     },
     {
@@ -11050,6 +11177,42 @@
     {
       "id": "IMPL_01030",
       "source": "PER_0001",
+      "target": "EDU_0015_N01",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Realizó/Completó",
+      "description": "Educational formation: Introducción al Enfoque de Género. Cátedra Indígena (SERPAT) v2",
+      "_sheet_name": "Formacion_Academica"
+    },
+    {
+      "id": "IMPL_01031",
+      "source": "EDU_0015_N01",
+      "target": "ORG_0007",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
+      "description": "Education at: SERPAT / Programa BiblioRedes",
+      "_sheet_name": "Formacion_Academica"
+    },
+    {
+      "id": "IMPL_01032",
+      "source": "PER_0001",
+      "target": "EDU_0015_N02",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Realizó/Completó",
+      "description": "Educational formation: Introducción a la IDE Patrimonio",
+      "_sheet_name": "Formacion_Academica"
+    },
+    {
+      "id": "IMPL_01033",
+      "source": "EDU_0015_N02",
+      "target": "ORG_0007",
+      "predicate": "crm:P11_had_participant",
+      "predicate_label": "Participó en",
+      "description": "Education at: SERPAT / Programa BiblioRedes",
+      "_sheet_name": "Formacion_Academica"
+    },
+    {
+      "id": "IMPL_01034",
+      "source": "PER_0001",
       "target": "EDU_0016",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Realizó/Completó",
@@ -11057,7 +11220,7 @@
       "_sheet_name": "Formacion_Academica"
     },
     {
-      "id": "IMPL_01031",
+      "id": "IMPL_01035",
       "source": "EDU_0016",
       "target": "ORG_0044",
       "predicate": "crm:P11_had_participant",
@@ -11066,7 +11229,7 @@
       "_sheet_name": "Formacion_Academica"
     },
     {
-      "id": "IMPL_01032",
+      "id": "IMPL_01036",
       "source": "PER_0001",
       "target": "CAR_0001",
       "predicate": "crm:P14i_performed",
@@ -11075,7 +11238,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01033",
+      "id": "IMPL_01037",
       "source": "CAR_0001",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
@@ -11084,7 +11247,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01034",
+      "id": "IMPL_01038",
       "source": "PER_0001",
       "target": "CAR_0002",
       "predicate": "crm:P14i_performed",
@@ -11093,7 +11256,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01035",
+      "id": "IMPL_01039",
       "source": "CAR_0002",
       "target": "ORG_0007",
       "predicate": "crm:P14_carried_out_by",
@@ -11102,7 +11265,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01036",
+      "id": "IMPL_01040",
       "source": "PER_0001",
       "target": "CAR_0003",
       "predicate": "crm:P14i_performed",
@@ -11111,7 +11274,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01037",
+      "id": "IMPL_01041",
       "source": "CAR_0003",
       "target": "ORG_0034",
       "predicate": "crm:P14_carried_out_by",
@@ -11120,7 +11283,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01038",
+      "id": "IMPL_01042",
       "source": "PER_0001",
       "target": "CAR_0004",
       "predicate": "crm:P14i_performed",
@@ -11129,7 +11292,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01039",
+      "id": "IMPL_01043",
       "source": "CAR_0004",
       "target": "ORG_0004",
       "predicate": "crm:P14_carried_out_by",
@@ -11138,7 +11301,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01040",
+      "id": "IMPL_01044",
       "source": "PER_0001",
       "target": "CAR_0005",
       "predicate": "crm:P14i_performed",
@@ -11147,7 +11310,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01041",
+      "id": "IMPL_01045",
       "source": "CAR_0005",
       "target": "ORG_0022",
       "predicate": "crm:P14_carried_out_by",
@@ -11156,7 +11319,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01042",
+      "id": "IMPL_01046",
       "source": "PER_0001",
       "target": "CAR_0006",
       "predicate": "crm:P14i_performed",
@@ -11165,7 +11328,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01043",
+      "id": "IMPL_01047",
       "source": "CAR_0006",
       "target": "ORG_0001",
       "predicate": "crm:P14_carried_out_by",
@@ -11174,7 +11337,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01044",
+      "id": "IMPL_01048",
       "source": "PER_0001",
       "target": "CAR_0007",
       "predicate": "crm:P14i_performed",
@@ -11183,7 +11346,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01045",
+      "id": "IMPL_01049",
       "source": "CAR_0007",
       "target": "ORG_0037",
       "predicate": "crm:P14_carried_out_by",
@@ -11192,7 +11355,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01046",
+      "id": "IMPL_01050",
       "source": "CAR_0007",
       "target": "LOC_0046",
       "predicate": "crm:P7_took_place_at",
@@ -11201,7 +11364,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01047",
+      "id": "IMPL_01051",
       "source": "PER_0001",
       "target": "CAR_0008",
       "predicate": "crm:P14i_performed",
@@ -11210,7 +11373,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01048",
+      "id": "IMPL_01052",
       "source": "CAR_0008",
       "target": "ORG_0012",
       "predicate": "crm:P14_carried_out_by",
@@ -11219,7 +11382,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01049",
+      "id": "IMPL_01053",
       "source": "PER_0001",
       "target": "CAR_0009",
       "predicate": "crm:P14i_performed",
@@ -11228,7 +11391,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01050",
+      "id": "IMPL_01054",
       "source": "CAR_0009",
       "target": "ORG_0011",
       "predicate": "crm:P14_carried_out_by",
@@ -11237,7 +11400,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01051",
+      "id": "IMPL_01055",
       "source": "PER_0001",
       "target": "CAR_0010",
       "predicate": "crm:P14i_performed",
@@ -11246,7 +11409,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01052",
+      "id": "IMPL_01056",
       "source": "CAR_0010",
       "target": "ORG_0006",
       "predicate": "crm:P14_carried_out_by",
@@ -11255,7 +11418,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01053",
+      "id": "IMPL_01057",
       "source": "PER_0001",
       "target": "CAR_0011",
       "predicate": "crm:P14i_performed",
@@ -11264,7 +11427,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01054",
+      "id": "IMPL_01058",
       "source": "CAR_0011",
       "target": "ORG_0004",
       "predicate": "crm:P14_carried_out_by",
@@ -11273,7 +11436,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01055",
+      "id": "IMPL_01059",
       "source": "PER_0001",
       "target": "CAR_0012",
       "predicate": "crm:P14i_performed",
@@ -11282,7 +11445,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01056",
+      "id": "IMPL_01060",
       "source": "CAR_0012",
       "target": "ORG_0038",
       "predicate": "crm:P14_carried_out_by",
@@ -11291,7 +11454,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01057",
+      "id": "IMPL_01061",
       "source": "PER_0001",
       "target": "CAR_0013",
       "predicate": "crm:P14i_performed",
@@ -11300,7 +11463,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01058",
+      "id": "IMPL_01062",
       "source": "CAR_0013",
       "target": "ORG_0008",
       "predicate": "crm:P14_carried_out_by",
@@ -11309,7 +11472,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01059",
+      "id": "IMPL_01063",
       "source": "PER_0001",
       "target": "CAR_0014",
       "predicate": "crm:P14i_performed",
@@ -11318,7 +11481,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01060",
+      "id": "IMPL_01064",
       "source": "CAR_0014",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
@@ -11327,7 +11490,7 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01061",
+      "id": "IMPL_01065",
       "source": "PER_0001",
       "target": "CAR_0015",
       "predicate": "crm:P14i_performed",
@@ -11336,44 +11499,8 @@
       "_sheet_name": "Trayectoria_Laboral"
     },
     {
-      "id": "IMPL_01062",
-      "source": "CAR_0015",
-      "target": "ORG_0002",
-      "predicate": "crm:P14_carried_out_by",
-      "predicate_label": "En organización",
-      "description": "Position at: Museo Nacional de Bellas Artes (MNBA)",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01063",
-      "source": "PER_0001",
-      "target": "CAR_0016",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Desempeñó",
-      "description": "Position: Punto Focal - Estrategia Nacional de Patrimonios Digitales (ENPD)",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01064",
-      "source": "CAR_0016",
-      "target": "ORG_0002",
-      "predicate": "crm:P14_carried_out_by",
-      "predicate_label": "En organización",
-      "description": "Position at: Museo Nacional de Bellas Artes / Subsecretaría del Patrimonio Cultural",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
-      "id": "IMPL_01065",
-      "source": "PER_0001",
-      "target": "CAR_0017",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Desempeñó",
-      "description": "Position: Asistente de Investigación en Curatoría",
-      "_sheet_name": "Trayectoria_Laboral"
-    },
-    {
       "id": "IMPL_01066",
-      "source": "CAR_0017",
+      "source": "CAR_0015",
       "target": "ORG_0002",
       "predicate": "crm:P14_carried_out_by",
       "predicate_label": "En organización",
@@ -11383,6 +11510,42 @@
     {
       "id": "IMPL_01067",
       "source": "PER_0001",
+      "target": "CAR_0016",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Desempeñó",
+      "description": "Position: Punto Focal - Estrategia Nacional de Patrimonios Digitales (ENPD)",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01068",
+      "source": "CAR_0016",
+      "target": "ORG_0002",
+      "predicate": "crm:P14_carried_out_by",
+      "predicate_label": "En organización",
+      "description": "Position at: Museo Nacional de Bellas Artes / Subsecretaría del Patrimonio Cultural",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01069",
+      "source": "PER_0001",
+      "target": "CAR_0017",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Desempeñó",
+      "description": "Position: Asistente de Investigación en Curatoría",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01070",
+      "source": "CAR_0017",
+      "target": "ORG_0002",
+      "predicate": "crm:P14_carried_out_by",
+      "predicate_label": "En organización",
+      "description": "Position at: Museo Nacional de Bellas Artes (MNBA)",
+      "_sheet_name": "Trayectoria_Laboral"
+    },
+    {
+      "id": "IMPL_01071",
+      "source": "PER_0001",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
@@ -11390,44 +11553,8 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01068",
-      "source": "PER_0015",
-      "target": "EXP_0001",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01069",
-      "source": "PER_0016",
-      "target": "EXP_0001",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01070",
-      "source": "PER_0017",
-      "target": "EXP_0001",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01071",
-      "source": "PER_0018",
-      "target": "EXP_0001",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
       "id": "IMPL_01072",
-      "source": "PER_0019",
+      "source": "PER_0015",
       "target": "EXP_0001",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
@@ -11436,6 +11563,42 @@
     },
     {
       "id": "IMPL_01073",
+      "source": "PER_0016",
+      "target": "EXP_0001",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01074",
+      "source": "PER_0017",
+      "target": "EXP_0001",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01075",
+      "source": "PER_0018",
+      "target": "EXP_0001",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01076",
+      "source": "PER_0019",
+      "target": "EXP_0001",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Episodio Monvoisin. Un pintor francés en el Chile del siglo XIX",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01077",
       "source": "EXP_0001",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -11444,62 +11607,26 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01074",
-      "source": "PER_0001",
-      "target": "EXP_0001_M01",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Curó",
-      "description": "Exhibition: Traslado obra monumental Cristo y Magdalena",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01075",
-      "source": "PER_0015",
-      "target": "EXP_0001_M01",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado obra monumental Cristo y Magdalena",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01076",
-      "source": "EXP_0001_M01",
-      "target": "LOC_0001",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition at: MNBA",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01077",
-      "source": "EXP_0001_M01",
-      "target": "LOC_0026",
-      "predicate": "crm:P7_took_place_at",
-      "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Catedral de Concepción",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
       "id": "IMPL_01078",
       "source": "PER_0001",
-      "target": "EXP_0001_M02",
+      "target": "EXP_0001_M01",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado y rescate obra José Tomás de Urmeneta",
+      "description": "Exhibition: Traslado obra monumental Cristo y Magdalena",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01079",
       "source": "PER_0015",
-      "target": "EXP_0001_M02",
+      "target": "EXP_0001_M01",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado y rescate obra José Tomás de Urmeneta",
+      "description": "Exhibition: Traslado obra monumental Cristo y Magdalena",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01080",
-      "source": "EXP_0001_M02",
+      "source": "EXP_0001_M01",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11508,34 +11635,34 @@
     },
     {
       "id": "IMPL_01081",
-      "source": "EXP_0001_M02",
-      "target": "LOC_0027",
+      "source": "EXP_0001_M01",
+      "target": "LOC_0026",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Victoria (Araucanía)",
+      "description": "Exhibition from: Catedral de Concepción",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01082",
       "source": "PER_0001",
-      "target": "EXP_0001_M03",
+      "target": "EXP_0001_M02",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado alta complejidad obras Palacio Cousiño",
+      "description": "Exhibition: Traslado y rescate obra José Tomás de Urmeneta",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01083",
       "source": "PER_0015",
-      "target": "EXP_0001_M03",
+      "target": "EXP_0001_M02",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado alta complejidad obras Palacio Cousiño",
+      "description": "Exhibition: Traslado y rescate obra José Tomás de Urmeneta",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01084",
-      "source": "EXP_0001_M03",
+      "source": "EXP_0001_M02",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11544,34 +11671,34 @@
     },
     {
       "id": "IMPL_01085",
-      "source": "EXP_0001_M03",
-      "target": "LOC_0028",
+      "source": "EXP_0001_M02",
+      "target": "LOC_0027",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Palacio Cousiño",
+      "description": "Exhibition from: Victoria (Araucanía)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01086",
       "source": "PER_0001",
-      "target": "EXP_0001_M04",
+      "target": "EXP_0001_M03",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
+      "description": "Exhibition: Traslado alta complejidad obras Palacio Cousiño",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01087",
       "source": "PER_0015",
-      "target": "EXP_0001_M04",
+      "target": "EXP_0001_M03",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
+      "description": "Exhibition: Traslado alta complejidad obras Palacio Cousiño",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01088",
-      "source": "EXP_0001_M04",
+      "source": "EXP_0001_M03",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11580,34 +11707,34 @@
     },
     {
       "id": "IMPL_01089",
-      "source": "EXP_0001_M04",
-      "target": "LOC_0029",
+      "source": "EXP_0001_M03",
+      "target": "LOC_0028",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Maipú",
+      "description": "Exhibition from: Palacio Cousiño",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01090",
       "source": "PER_0001",
-      "target": "EXP_0001_M05",
+      "target": "EXP_0001_M04",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Vitacura (5 obras)",
+      "description": "Exhibition: Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01091",
       "source": "PER_0015",
-      "target": "EXP_0001_M05",
+      "target": "EXP_0001_M04",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Vitacura (5 obras)",
+      "description": "Exhibition: Traslado Institucional Intercomunal (Abdicación de O'Higgins)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01092",
-      "source": "EXP_0001_M05",
+      "source": "EXP_0001_M04",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11616,34 +11743,34 @@
     },
     {
       "id": "IMPL_01093",
-      "source": "EXP_0001_M05",
-      "target": "LOC_0030",
+      "source": "EXP_0001_M04",
+      "target": "LOC_0029",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Vitacura",
+      "description": "Exhibition from: Maipú",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01094",
       "source": "PER_0001",
-      "target": "EXP_0001_M06",
+      "target": "EXP_0001_M05",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Calera de Tango (5 obras)",
+      "description": "Exhibition: Traslado Colección Privada Vitacura (5 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01095",
       "source": "PER_0015",
-      "target": "EXP_0001_M06",
+      "target": "EXP_0001_M05",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Calera de Tango (5 obras)",
+      "description": "Exhibition: Traslado Colección Privada Vitacura (5 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01096",
-      "source": "EXP_0001_M06",
+      "source": "EXP_0001_M05",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11652,34 +11779,34 @@
     },
     {
       "id": "IMPL_01097",
-      "source": "EXP_0001_M06",
-      "target": "LOC_0031",
+      "source": "EXP_0001_M05",
+      "target": "LOC_0030",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Calera de Tango",
+      "description": "Exhibition from: Vitacura",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01098",
       "source": "PER_0001",
-      "target": "EXP_0001_M07",
+      "target": "EXP_0001_M06",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Recoleta (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Calera de Tango (5 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01099",
       "source": "PER_0015",
-      "target": "EXP_0001_M07",
+      "target": "EXP_0001_M06",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Recoleta (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Calera de Tango (5 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01100",
-      "source": "EXP_0001_M07",
+      "source": "EXP_0001_M06",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11688,34 +11815,34 @@
     },
     {
       "id": "IMPL_01101",
-      "source": "EXP_0001_M07",
-      "target": "LOC_0032",
+      "source": "EXP_0001_M06",
+      "target": "LOC_0031",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Recoleta",
+      "description": "Exhibition from: Calera de Tango",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01102",
       "source": "PER_0001",
-      "target": "EXP_0001_M08",
+      "target": "EXP_0001_M07",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Huechuraba (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Recoleta (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01103",
       "source": "PER_0015",
-      "target": "EXP_0001_M08",
+      "target": "EXP_0001_M07",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Huechuraba (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Recoleta (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01104",
-      "source": "EXP_0001_M08",
+      "source": "EXP_0001_M07",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11724,34 +11851,34 @@
     },
     {
       "id": "IMPL_01105",
-      "source": "EXP_0001_M08",
-      "target": "LOC_0033",
+      "source": "EXP_0001_M07",
+      "target": "LOC_0032",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Huechuraba",
+      "description": "Exhibition from: Recoleta",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01106",
       "source": "PER_0001",
-      "target": "EXP_0001_M09",
+      "target": "EXP_0001_M08",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Providencia (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Huechuraba (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01107",
       "source": "PER_0015",
-      "target": "EXP_0001_M09",
+      "target": "EXP_0001_M08",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Providencia (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Huechuraba (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01108",
-      "source": "EXP_0001_M09",
+      "source": "EXP_0001_M08",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11760,34 +11887,34 @@
     },
     {
       "id": "IMPL_01109",
-      "source": "EXP_0001_M09",
-      "target": "LOC_0034",
+      "source": "EXP_0001_M08",
+      "target": "LOC_0033",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Providencia",
+      "description": "Exhibition from: Huechuraba",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01110",
       "source": "PER_0001",
-      "target": "EXP_0001_M10",
+      "target": "EXP_0001_M09",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Las Condes (2 obras)",
+      "description": "Exhibition: Traslado Colección Privada Providencia (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01111",
       "source": "PER_0015",
-      "target": "EXP_0001_M10",
+      "target": "EXP_0001_M09",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Las Condes (2 obras)",
+      "description": "Exhibition: Traslado Colección Privada Providencia (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01112",
-      "source": "EXP_0001_M10",
+      "source": "EXP_0001_M09",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11796,34 +11923,34 @@
     },
     {
       "id": "IMPL_01113",
-      "source": "EXP_0001_M10",
-      "target": "LOC_0035",
+      "source": "EXP_0001_M09",
+      "target": "LOC_0034",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Las Condes",
+      "description": "Exhibition from: Providencia",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01114",
       "source": "PER_0001",
-      "target": "EXP_0001_M11",
+      "target": "EXP_0001_M10",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Padre Hurtado (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Las Condes (2 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01115",
       "source": "PER_0015",
-      "target": "EXP_0001_M11",
+      "target": "EXP_0001_M10",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Padre Hurtado (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Las Condes (2 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01116",
-      "source": "EXP_0001_M11",
+      "source": "EXP_0001_M10",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11832,34 +11959,34 @@
     },
     {
       "id": "IMPL_01117",
-      "source": "EXP_0001_M11",
-      "target": "LOC_0036",
+      "source": "EXP_0001_M10",
+      "target": "LOC_0035",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Padre Hurtado",
+      "description": "Exhibition from: Las Condes",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01118",
       "source": "PER_0001",
-      "target": "EXP_0001_M12",
+      "target": "EXP_0001_M11",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Graneros (2 obras)",
+      "description": "Exhibition: Traslado Colección Privada Padre Hurtado (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01119",
-      "source": "PER_0018",
-      "target": "EXP_0001_M12",
+      "source": "PER_0015",
+      "target": "EXP_0001_M11",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Graneros (2 obras)",
+      "description": "Exhibition: Traslado Colección Privada Padre Hurtado (1 obra)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01120",
-      "source": "EXP_0001_M12",
+      "source": "EXP_0001_M11",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11868,34 +11995,34 @@
     },
     {
       "id": "IMPL_01121",
-      "source": "EXP_0001_M12",
-      "target": "LOC_0037",
+      "source": "EXP_0001_M11",
+      "target": "LOC_0036",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
-      "description": "Exhibition from: Graneros (O'Higgins)",
+      "description": "Exhibition from: Padre Hurtado",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01122",
       "source": "PER_0001",
-      "target": "EXP_0001_M13",
+      "target": "EXP_0001_M12",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Traslado Colección Privada Nancagua (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Graneros (2 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01123",
-      "source": "PER_0015",
-      "target": "EXP_0001_M13",
+      "source": "PER_0018",
+      "target": "EXP_0001_M12",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
-      "description": "Exhibition: Traslado Colección Privada Nancagua (1 obra)",
+      "description": "Exhibition: Traslado Colección Privada Graneros (2 obras)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
       "id": "IMPL_01124",
-      "source": "EXP_0001_M13",
+      "source": "EXP_0001_M12",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Se realizó en",
@@ -11904,6 +12031,42 @@
     },
     {
       "id": "IMPL_01125",
+      "source": "EXP_0001_M12",
+      "target": "LOC_0037",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Se realizó en",
+      "description": "Exhibition from: Graneros (O'Higgins)",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01126",
+      "source": "PER_0001",
+      "target": "EXP_0001_M13",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Curó",
+      "description": "Exhibition: Traslado Colección Privada Nancagua (1 obra)",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01127",
+      "source": "PER_0015",
+      "target": "EXP_0001_M13",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Traslado Colección Privada Nancagua (1 obra)",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01128",
+      "source": "EXP_0001_M13",
+      "target": "LOC_0001",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Se realizó en",
+      "description": "Exhibition at: MNBA",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01129",
       "source": "EXP_0001_M13",
       "target": "LOC_0038",
       "predicate": "crm:P7_took_place_at",
@@ -11912,7 +12075,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01126",
+      "id": "IMPL_01130",
       "source": "PER_0001",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -11921,7 +12084,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01127",
+      "id": "IMPL_01131",
       "source": "PER_0008",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -11930,7 +12093,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01128",
+      "id": "IMPL_01132",
       "source": "PER_0031",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -11939,7 +12102,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01129",
+      "id": "IMPL_01133",
       "source": "PER_0032",
       "target": "EXP_0002",
       "predicate": "crm:P14i_performed",
@@ -11948,7 +12111,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01130",
+      "id": "IMPL_01134",
       "source": "EXP_0002",
       "target": "LOC_0020",
       "predicate": "crm:P7_took_place_at",
@@ -11957,7 +12120,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01131",
+      "id": "IMPL_01135",
       "source": "EXP_0002",
       "target": "LOC_0055",
       "predicate": "crm:P7_took_place_at",
@@ -11966,7 +12129,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01132",
+      "id": "IMPL_01136",
       "source": "PER_0001",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -11975,7 +12138,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01133",
+      "id": "IMPL_01137",
       "source": "PER_0004",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -11984,7 +12147,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01134",
+      "id": "IMPL_01138",
       "source": "PER_0026",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -11993,7 +12156,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01135",
+      "id": "IMPL_01139",
       "source": "PER_0027",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -12002,7 +12165,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01136",
+      "id": "IMPL_01140",
       "source": "PER_0028",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -12011,7 +12174,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01137",
+      "id": "IMPL_01141",
       "source": "PER_0029",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -12020,7 +12183,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01138",
+      "id": "IMPL_01142",
       "source": "PER_0030",
       "target": "EXP_0003",
       "predicate": "crm:P14i_performed",
@@ -12029,7 +12192,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01139",
+      "id": "IMPL_01143",
       "source": "EXP_0003",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -12038,7 +12201,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01140",
+      "id": "IMPL_01144",
       "source": "PER_0001",
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
@@ -12047,7 +12210,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01141",
+      "id": "IMPL_01145",
       "source": "PER_0004",
       "target": "EXP_0004",
       "predicate": "crm:P14i_performed",
@@ -12056,7 +12219,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01142",
+      "id": "IMPL_01146",
       "source": "EXP_0004",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -12065,7 +12228,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01143",
+      "id": "IMPL_01147",
       "source": "EXP_0004",
       "target": "LOC_0039",
       "predicate": "crm:P7_took_place_at",
@@ -12074,7 +12237,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01144",
+      "id": "IMPL_01148",
       "source": "PER_0001",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -12083,7 +12246,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01145",
+      "id": "IMPL_01149",
       "source": "PER_0033",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -12092,7 +12255,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01146",
+      "id": "IMPL_01150",
       "source": "PER_0034",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -12101,7 +12264,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01147",
+      "id": "IMPL_01151",
       "source": "PER_0035",
       "target": "EXP_0005",
       "predicate": "crm:P14i_performed",
@@ -12110,7 +12273,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01148",
+      "id": "IMPL_01152",
       "source": "EXP_0005",
       "target": "LOC_0022",
       "predicate": "crm:P7_took_place_at",
@@ -12119,7 +12282,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01149",
+      "id": "IMPL_01153",
       "source": "PER_0001",
       "target": "EXP_0006",
       "predicate": "crm:P14i_performed",
@@ -12128,7 +12291,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01150",
+      "id": "IMPL_01154",
       "source": "PER_0022",
       "target": "EXP_0006",
       "predicate": "crm:P14i_performed",
@@ -12137,7 +12300,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01151",
+      "id": "IMPL_01155",
       "source": "EXP_0006",
       "target": "LOC_0050",
       "predicate": "crm:P7_took_place_at",
@@ -12146,7 +12309,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01152",
+      "id": "IMPL_01156",
       "source": "EXP_0006",
       "target": "LOC_0023",
       "predicate": "crm:P7_took_place_at",
@@ -12155,7 +12318,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01153",
+      "id": "IMPL_01157",
       "source": "PER_0001",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -12164,7 +12327,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01154",
+      "id": "IMPL_01158",
       "source": "PER_0011",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -12173,7 +12336,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01155",
+      "id": "IMPL_01159",
       "source": "PER_0022",
       "target": "EXP_0007",
       "predicate": "crm:P14i_performed",
@@ -12182,7 +12345,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01156",
+      "id": "IMPL_01160",
       "source": "EXP_0007",
       "target": "LOC_0023",
       "predicate": "crm:P7_took_place_at",
@@ -12191,7 +12354,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01157",
+      "id": "IMPL_01161",
       "source": "EXP_0007",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -12200,7 +12363,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01158",
+      "id": "IMPL_01162",
       "source": "PER_0001",
       "target": "EXP_0008",
       "predicate": "crm:P14i_performed",
@@ -12209,7 +12372,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01159",
+      "id": "IMPL_01163",
       "source": "PER_0008",
       "target": "EXP_0008",
       "predicate": "crm:P14i_performed",
@@ -12218,7 +12381,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01160",
+      "id": "IMPL_01164",
       "source": "EXP_0008",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -12227,7 +12390,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01161",
+      "id": "IMPL_01165",
       "source": "EXP_0008",
       "target": "LOC_0003",
       "predicate": "crm:P7_took_place_at",
@@ -12236,7 +12399,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01162",
+      "id": "IMPL_01166",
       "source": "PER_0001",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -12245,7 +12408,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01163",
+      "id": "IMPL_01167",
       "source": "PER_0011",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -12254,7 +12417,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01164",
+      "id": "IMPL_01168",
       "source": "PER_0023",
       "target": "EXP_0009",
       "predicate": "crm:P14i_performed",
@@ -12263,7 +12426,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01165",
+      "id": "IMPL_01169",
       "source": "EXP_0009",
       "target": "LOC_0002",
       "predicate": "crm:P7_took_place_at",
@@ -12272,7 +12435,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01166",
+      "id": "IMPL_01170",
       "source": "PER_0001",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
@@ -12281,44 +12444,8 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01167",
-      "source": "PER_0021",
-      "target": "EXP_0010",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01168",
-      "source": "PER_0036",
-      "target": "EXP_0010",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01169",
-      "source": "PER_0037",
-      "target": "EXP_0010",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01170",
-      "source": "PER_0038",
-      "target": "EXP_0010",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
       "id": "IMPL_01171",
-      "source": "PER_0039",
+      "source": "PER_0021",
       "target": "EXP_0010",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Participó en",
@@ -12327,6 +12454,42 @@
     },
     {
       "id": "IMPL_01172",
+      "source": "PER_0036",
+      "target": "EXP_0010",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01173",
+      "source": "PER_0037",
+      "target": "EXP_0010",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01174",
+      "source": "PER_0038",
+      "target": "EXP_0010",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01175",
+      "source": "PER_0039",
+      "target": "EXP_0010",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Participó en",
+      "description": "Exhibition: Violeta y sus contemporáneas. Influencias y transferencias",
+      "_sheet_name": "Exposiciones_Curadurias"
+    },
+    {
+      "id": "IMPL_01176",
       "source": "EXP_0010",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -12335,7 +12498,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01173",
+      "id": "IMPL_01177",
       "source": "EXP_0010",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -12344,7 +12507,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01174",
+      "id": "IMPL_01178",
       "source": "PER_0001",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12353,7 +12516,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01175",
+      "id": "IMPL_01179",
       "source": "PER_0021",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12362,7 +12525,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01176",
+      "id": "IMPL_01180",
       "source": "PER_0036",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12371,7 +12534,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01177",
+      "id": "IMPL_01181",
       "source": "PER_0037",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12380,7 +12543,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01178",
+      "id": "IMPL_01182",
       "source": "PER_0038",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12389,7 +12552,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01179",
+      "id": "IMPL_01183",
       "source": "PER_0039",
       "target": "EXP_0010_1",
       "predicate": "crm:P14i_performed",
@@ -12398,7 +12561,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01180",
+      "id": "IMPL_01184",
       "source": "EXP_0010_1",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -12407,7 +12570,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01181",
+      "id": "IMPL_01185",
       "source": "EXP_0010_1",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -12416,7 +12579,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01182",
+      "id": "IMPL_01186",
       "source": "PER_0001",
       "target": "EXP_0011_01",
       "predicate": "crm:P14i_performed",
@@ -12425,7 +12588,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01183",
+      "id": "IMPL_01187",
       "source": "PER_0020",
       "target": "EXP_0011_01",
       "predicate": "crm:P14i_performed",
@@ -12434,7 +12597,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01184",
+      "id": "IMPL_01188",
       "source": "EXP_0011_01",
       "target": "LOC_0057",
       "predicate": "crm:P7_took_place_at",
@@ -12443,7 +12606,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01185",
+      "id": "IMPL_01189",
       "source": "EXP_0011_01",
       "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
@@ -12452,7 +12615,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01186",
+      "id": "IMPL_01190",
       "source": "PER_0001",
       "target": "EXP_0011_02",
       "predicate": "crm:P14i_performed",
@@ -12461,7 +12624,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01187",
+      "id": "IMPL_01191",
       "source": "PER_0020",
       "target": "EXP_0011_02",
       "predicate": "crm:P14i_performed",
@@ -12470,7 +12633,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01188",
+      "id": "IMPL_01192",
       "source": "EXP_0011_02",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -12479,7 +12642,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01189",
+      "id": "IMPL_01193",
       "source": "EXP_0011_02",
       "target": "LOC_0057",
       "predicate": "crm:P7_took_place_at",
@@ -12488,7 +12651,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01190",
+      "id": "IMPL_01194",
       "source": "PER_0001",
       "target": "EXP_0011_03",
       "predicate": "crm:P14i_performed",
@@ -12497,7 +12660,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01191",
+      "id": "IMPL_01195",
       "source": "PER_0020",
       "target": "EXP_0011_03",
       "predicate": "crm:P14i_performed",
@@ -12506,7 +12669,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01192",
+      "id": "IMPL_01196",
       "source": "EXP_0011_03",
       "target": "LOC_0024",
       "predicate": "crm:P7_took_place_at",
@@ -12515,7 +12678,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01193",
+      "id": "IMPL_01197",
       "source": "EXP_0011_03",
       "target": "LOC_0025",
       "predicate": "crm:P7_took_place_at",
@@ -12524,7 +12687,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01194",
+      "id": "IMPL_01198",
       "source": "PER_0001",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -12533,7 +12696,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01195",
+      "id": "IMPL_01199",
       "source": "PER_0040",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -12542,7 +12705,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01196",
+      "id": "IMPL_01200",
       "source": "PER_0041",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -12551,7 +12714,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01197",
+      "id": "IMPL_01201",
       "source": "PER_0042",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -12560,7 +12723,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01198",
+      "id": "IMPL_01202",
       "source": "PER_0043",
       "target": "EXP_0012",
       "predicate": "crm:P14i_performed",
@@ -12569,7 +12732,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01199",
+      "id": "IMPL_01203",
       "source": "EXP_0012",
       "target": "LOC_0021",
       "predicate": "crm:P7_took_place_at",
@@ -12578,7 +12741,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01200",
+      "id": "IMPL_01204",
       "source": "PER_0001",
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
@@ -12587,7 +12750,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01201",
+      "id": "IMPL_01205",
       "source": "PER_0031",
       "target": "EXP_0013",
       "predicate": "crm:P14i_performed",
@@ -12596,7 +12759,7 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01202",
+      "id": "IMPL_01206",
       "source": "EXP_0013",
       "target": "LOC_0056",
       "predicate": "crm:P7_took_place_at",
@@ -12605,25 +12768,16 @@
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01203",
-      "source": "PER_0038",
+      "id": "IMPL_01207",
+      "source": "PER_0001",
       "target": "EXP_0014",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Curó",
-      "description": "Exhibition: Desacatos: Serie de obras de Laura Rodig",
+      "description": "Exhibition: Desacatos. Prácticas artísticas femeninas (1835-1938)",
       "_sheet_name": "Exposiciones_Curadurias"
     },
     {
-      "id": "IMPL_01204",
-      "source": "PER_0038",
-      "target": "EXP_0014",
-      "predicate": "crm:P14i_performed",
-      "predicate_label": "Participó en",
-      "description": "Exhibition: Desacatos: Serie de obras de Laura Rodig",
-      "_sheet_name": "Exposiciones_Curadurias"
-    },
-    {
-      "id": "IMPL_01205",
+      "id": "IMPL_01208",
       "source": "PER_0001",
       "target": "COM_0001",
       "predicate": "crm:P14i_performed",
@@ -12632,7 +12786,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01206",
+      "id": "IMPL_01209",
       "source": "COM_0001",
       "target": "ORG_0003",
       "predicate": "crm:P11_had_participant",
@@ -12641,7 +12795,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01207",
+      "id": "IMPL_01210",
       "source": "PER_0001",
       "target": "COM_0002",
       "predicate": "crm:P14i_performed",
@@ -12650,7 +12804,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01208",
+      "id": "IMPL_01211",
       "source": "COM_0002",
       "target": "ORG_0007",
       "predicate": "crm:P11_had_participant",
@@ -12659,7 +12813,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01209",
+      "id": "IMPL_01212",
       "source": "PER_0001",
       "target": "COM_0003",
       "predicate": "crm:P14i_performed",
@@ -12668,7 +12822,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01210",
+      "id": "IMPL_01213",
       "source": "COM_0003",
       "target": "ORG_0004",
       "predicate": "crm:P11_had_participant",
@@ -12677,7 +12831,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01211",
+      "id": "IMPL_01214",
       "source": "PER_0001",
       "target": "COM_0004",
       "predicate": "crm:P14i_performed",
@@ -12686,7 +12840,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01212",
+      "id": "IMPL_01215",
       "source": "COM_0004",
       "target": "ORG_0004",
       "predicate": "crm:P11_had_participant",
@@ -12695,7 +12849,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01213",
+      "id": "IMPL_01216",
       "source": "PER_0001",
       "target": "COM_0005",
       "predicate": "crm:P14i_performed",
@@ -12704,7 +12858,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01214",
+      "id": "IMPL_01217",
       "source": "COM_0005",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -12713,7 +12867,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01215",
+      "id": "IMPL_01218",
       "source": "PER_0001",
       "target": "COM_0006",
       "predicate": "crm:P14i_performed",
@@ -12722,7 +12876,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01216",
+      "id": "IMPL_01219",
       "source": "COM_0006",
       "target": "ORG_0032",
       "predicate": "crm:P11_had_participant",
@@ -12731,7 +12885,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01217",
+      "id": "IMPL_01220",
       "source": "PER_0001",
       "target": "COM_0007",
       "predicate": "crm:P14i_performed",
@@ -12740,7 +12894,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01218",
+      "id": "IMPL_01221",
       "source": "COM_0007",
       "target": "ORG_0030",
       "predicate": "crm:P11_had_participant",
@@ -12749,7 +12903,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01219",
+      "id": "IMPL_01222",
       "source": "PER_0001",
       "target": "COM_0008",
       "predicate": "crm:P14i_performed",
@@ -12758,7 +12912,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01220",
+      "id": "IMPL_01223",
       "source": "COM_0008",
       "target": "ORG_0003",
       "predicate": "crm:P11_had_participant",
@@ -12767,7 +12921,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01221",
+      "id": "IMPL_01224",
       "source": "PER_0001",
       "target": "COM_0009",
       "predicate": "crm:P14i_performed",
@@ -12776,7 +12930,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01222",
+      "id": "IMPL_01225",
       "source": "COM_0009",
       "target": "ORG_0004",
       "predicate": "crm:P11_had_participant",
@@ -12785,7 +12939,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01223",
+      "id": "IMPL_01226",
       "source": "PER_0001",
       "target": "COM_0010",
       "predicate": "crm:P14i_performed",
@@ -12794,7 +12948,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01224",
+      "id": "IMPL_01227",
       "source": "COM_0010",
       "target": "ORG_0033",
       "predicate": "crm:P11_had_participant",
@@ -12803,7 +12957,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01225",
+      "id": "IMPL_01228",
       "source": "PER_0001",
       "target": "COM_0011",
       "predicate": "crm:P14i_performed",
@@ -12812,7 +12966,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01226",
+      "id": "IMPL_01229",
       "source": "COM_0011",
       "target": "ORG_0031",
       "predicate": "crm:P11_had_participant",
@@ -12821,7 +12975,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01227",
+      "id": "IMPL_01230",
       "source": "PER_0001",
       "target": "COM_0012",
       "predicate": "crm:P14i_performed",
@@ -12830,7 +12984,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01228",
+      "id": "IMPL_01231",
       "source": "COM_0012",
       "target": "ORG_0026",
       "predicate": "crm:P11_had_participant",
@@ -12839,7 +12993,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01229",
+      "id": "IMPL_01232",
       "source": "PER_0001",
       "target": "COM_0013",
       "predicate": "crm:P14i_performed",
@@ -12848,7 +13002,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01230",
+      "id": "IMPL_01233",
       "source": "COM_0013",
       "target": "ORG_0010",
       "predicate": "crm:P11_had_participant",
@@ -12857,7 +13011,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01231",
+      "id": "IMPL_01234",
       "source": "PER_0001",
       "target": "COM_0014",
       "predicate": "crm:P14i_performed",
@@ -12866,7 +13020,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01232",
+      "id": "IMPL_01235",
       "source": "COM_0014",
       "target": "ORG_0007",
       "predicate": "crm:P11_had_participant",
@@ -12875,7 +13029,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01233",
+      "id": "IMPL_01236",
       "source": "PER_0001",
       "target": "COM_0015",
       "predicate": "crm:P14i_performed",
@@ -12884,7 +13038,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01234",
+      "id": "IMPL_01237",
       "source": "COM_0015",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -12893,7 +13047,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01235",
+      "id": "IMPL_01238",
       "source": "PER_0001",
       "target": "COM_0016",
       "predicate": "crm:P14i_performed",
@@ -12902,7 +13056,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01236",
+      "id": "IMPL_01239",
       "source": "COM_0016",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -12911,7 +13065,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01237",
+      "id": "IMPL_01240",
       "source": "PER_0001",
       "target": "COM_0017",
       "predicate": "crm:P14i_performed",
@@ -12920,7 +13074,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01238",
+      "id": "IMPL_01241",
       "source": "COM_0017",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -12929,7 +13083,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01239",
+      "id": "IMPL_01242",
       "source": "PER_0001",
       "target": "COM_0018",
       "predicate": "crm:P14i_performed",
@@ -12938,7 +13092,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01240",
+      "id": "IMPL_01243",
       "source": "COM_0018",
       "target": "ORG_0003",
       "predicate": "crm:P11_had_participant",
@@ -12947,7 +13101,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01241",
+      "id": "IMPL_01244",
       "source": "PER_0001",
       "target": "COM_0019",
       "predicate": "crm:P14i_performed",
@@ -12956,7 +13110,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01242",
+      "id": "IMPL_01245",
       "source": "COM_0019",
       "target": "ORG_0013",
       "predicate": "crm:P11_had_participant",
@@ -12965,7 +13119,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01243",
+      "id": "IMPL_01246",
       "source": "PER_0001",
       "target": "COM_0020",
       "predicate": "crm:P14i_performed",
@@ -12974,7 +13128,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01244",
+      "id": "IMPL_01247",
       "source": "COM_0020",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -12983,7 +13137,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01245",
+      "id": "IMPL_01248",
       "source": "PER_0001",
       "target": "COM_0021",
       "predicate": "crm:P14i_performed",
@@ -12992,7 +13146,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01246",
+      "id": "IMPL_01249",
       "source": "COM_0021",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13001,7 +13155,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01247",
+      "id": "IMPL_01250",
       "source": "PER_0001",
       "target": "COM_0022",
       "predicate": "crm:P14i_performed",
@@ -13010,7 +13164,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01248",
+      "id": "IMPL_01251",
       "source": "COM_0022",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13019,7 +13173,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01249",
+      "id": "IMPL_01252",
       "source": "PER_0001",
       "target": "COM_0023",
       "predicate": "crm:P14i_performed",
@@ -13028,7 +13182,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01250",
+      "id": "IMPL_01253",
       "source": "COM_0023",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13037,7 +13191,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01251",
+      "id": "IMPL_01254",
       "source": "PER_0001",
       "target": "COM_0024",
       "predicate": "crm:P14i_performed",
@@ -13046,7 +13200,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01252",
+      "id": "IMPL_01255",
       "source": "COM_0024",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13055,7 +13209,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01253",
+      "id": "IMPL_01256",
       "source": "PER_0001",
       "target": "COM_0025",
       "predicate": "crm:P14i_performed",
@@ -13064,7 +13218,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01254",
+      "id": "IMPL_01257",
       "source": "COM_0025",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13073,7 +13227,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01255",
+      "id": "IMPL_01258",
       "source": "PER_0001",
       "target": "COM_0026",
       "predicate": "crm:P14i_performed",
@@ -13082,7 +13236,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01256",
+      "id": "IMPL_01259",
       "source": "COM_0026",
       "target": "ORG_0006",
       "predicate": "crm:P11_had_participant",
@@ -13091,7 +13245,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01257",
+      "id": "IMPL_01260",
       "source": "PER_0001",
       "target": "COM_0027",
       "predicate": "crm:P14i_performed",
@@ -13100,7 +13254,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01258",
+      "id": "IMPL_01261",
       "source": "COM_0027",
       "target": "ORG_0002",
       "predicate": "crm:P11_had_participant",
@@ -13109,7 +13263,7 @@
       "_sheet_name": "Medios_y_Congresos"
     },
     {
-      "id": "IMPL_01259",
+      "id": "IMPL_01262",
       "source": "PER_0001",
       "target": "PUB_0001",
       "predicate": "crm:P108_has_produced",
@@ -13118,7 +13272,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01260",
+      "id": "IMPL_01263",
       "source": "PER_0001",
       "target": "PUB_0002",
       "predicate": "crm:P108_has_produced",
@@ -13127,7 +13281,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01261",
+      "id": "IMPL_01264",
       "source": "PER_0001",
       "target": "PUB_0003",
       "predicate": "crm:P108_has_produced",
@@ -13136,7 +13290,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01262",
+      "id": "IMPL_01265",
       "source": "PER_0001",
       "target": "PUB_0004",
       "predicate": "crm:P108_has_produced",
@@ -13145,7 +13299,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01263",
+      "id": "IMPL_01266",
       "source": "PER_0001",
       "target": "PUB_0005",
       "predicate": "crm:P108_has_produced",
@@ -13154,7 +13308,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01264",
+      "id": "IMPL_01267",
       "source": "PER_0001",
       "target": "PUB_0006",
       "predicate": "crm:P108_has_produced",
@@ -13163,7 +13317,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01265",
+      "id": "IMPL_01268",
       "source": "PER_0001",
       "target": "PUB_0007",
       "predicate": "crm:P108_has_produced",
@@ -13172,7 +13326,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01266",
+      "id": "IMPL_01269",
       "source": "PER_0001",
       "target": "PUB_0008",
       "predicate": "crm:P108_has_produced",
@@ -13181,7 +13335,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01267",
+      "id": "IMPL_01270",
       "source": "PER_0001",
       "target": "PUB_0009",
       "predicate": "crm:P108_has_produced",
@@ -13190,7 +13344,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01268",
+      "id": "IMPL_01271",
       "source": "PER_0001",
       "target": "PUB_0010",
       "predicate": "crm:P108_has_produced",
@@ -13199,7 +13353,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01269",
+      "id": "IMPL_01272",
       "source": "PER_0001",
       "target": "PUB_0011",
       "predicate": "crm:P108_has_produced",
@@ -13208,7 +13362,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01270",
+      "id": "IMPL_01273",
       "source": "PER_0001",
       "target": "PUB_0012",
       "predicate": "crm:P108_has_produced",
@@ -13217,7 +13371,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01271",
+      "id": "IMPL_01274",
       "source": "PER_0001",
       "target": "PUB_0013",
       "predicate": "crm:P108_has_produced",
@@ -13226,7 +13380,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01272",
+      "id": "IMPL_01275",
       "source": "PER_0001",
       "target": "PUB_0014",
       "predicate": "crm:P108_has_produced",
@@ -13235,7 +13389,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01273",
+      "id": "IMPL_01276",
       "source": "PER_0001",
       "target": "PUB_0015",
       "predicate": "crm:P108_has_produced",
@@ -13244,7 +13398,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01274",
+      "id": "IMPL_01277",
       "source": "PER_0001",
       "target": "PUB_0016",
       "predicate": "crm:P108_has_produced",
@@ -13253,7 +13407,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01275",
+      "id": "IMPL_01278",
       "source": "PER_0001",
       "target": "PUB_0017",
       "predicate": "crm:P108_has_produced",
@@ -13262,7 +13416,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01276",
+      "id": "IMPL_01279",
       "source": "PER_0001",
       "target": "PUB_0018",
       "predicate": "crm:P108_has_produced",
@@ -13271,7 +13425,7 @@
       "_sheet_name": "Publicaciones"
     },
     {
-      "id": "IMPL_01277",
+      "id": "IMPL_01280",
       "source": "PER_0001",
       "target": "PRJ_0001",
       "predicate": "crm:P14i_performed",
@@ -13280,7 +13434,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01278",
+      "id": "IMPL_01281",
       "source": "PER_0001",
       "target": "PRJ_0002",
       "predicate": "crm:P14i_performed",
@@ -13289,7 +13443,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01279",
+      "id": "IMPL_01282",
       "source": "PER_0001",
       "target": "PRJ_0003",
       "predicate": "crm:P14i_performed",
@@ -13298,7 +13452,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01280",
+      "id": "IMPL_01283",
       "source": "PER_0001",
       "target": "PRJ_0004",
       "predicate": "crm:P14i_performed",
@@ -13307,7 +13461,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01281",
+      "id": "IMPL_01284",
       "source": "PER_0001",
       "target": "PRJ_0005",
       "predicate": "crm:P14i_performed",
@@ -13316,7 +13470,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01282",
+      "id": "IMPL_01285",
       "source": "PER_0001",
       "target": "PRJ_0006",
       "predicate": "crm:P14i_performed",
@@ -13325,7 +13479,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01283",
+      "id": "IMPL_01286",
       "source": "PER_0001",
       "target": "PRJ_0007",
       "predicate": "crm:P14i_performed",
@@ -13334,7 +13488,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01284",
+      "id": "IMPL_01287",
       "source": "PER_0001",
       "target": "PRJ_0008",
       "predicate": "crm:P14i_performed",
@@ -13343,7 +13497,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01285",
+      "id": "IMPL_01288",
       "source": "PER_0001",
       "target": "PRJ_0008_N01",
       "predicate": "crm:P14i_performed",
@@ -13352,7 +13506,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01286",
+      "id": "IMPL_01289",
       "source": "PER_0001",
       "target": "PRJ_0008_N02",
       "predicate": "crm:P14i_performed",
@@ -13361,7 +13515,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01287",
+      "id": "IMPL_01290",
       "source": "PER_0001",
       "target": "PRJ_0008_N03",
       "predicate": "crm:P14i_performed",
@@ -13370,7 +13524,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01288",
+      "id": "IMPL_01291",
       "source": "PER_0001",
       "target": "PRJ_0008_N04",
       "predicate": "crm:P14i_performed",
@@ -13379,7 +13533,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01289",
+      "id": "IMPL_01292",
       "source": "PER_0001",
       "target": "PRJ_0009",
       "predicate": "crm:P14i_performed",
@@ -13388,7 +13542,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01290",
+      "id": "IMPL_01293",
       "source": "PER_0001",
       "target": "PRJ_0010",
       "predicate": "crm:P14i_performed",
@@ -13397,7 +13551,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01291",
+      "id": "IMPL_01294",
       "source": "PER_0001",
       "target": "PRJ_0011",
       "predicate": "crm:P14i_performed",
@@ -13406,7 +13560,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01292",
+      "id": "IMPL_01295",
       "source": "PER_0001",
       "target": "PRJ_0012",
       "predicate": "crm:P14i_performed",
@@ -13415,7 +13569,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01293",
+      "id": "IMPL_01296",
       "source": "PER_0001",
       "target": "PRJ_0013",
       "predicate": "crm:P14i_performed",
@@ -13424,7 +13578,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01294",
+      "id": "IMPL_01297",
       "source": "PER_0001",
       "target": "PRJ_0014",
       "predicate": "crm:P14i_performed",
@@ -13433,16 +13587,34 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01295",
+      "id": "IMPL_01298",
       "source": "PER_0001",
       "target": "PRJ_0015",
       "predicate": "crm:P14i_performed",
       "predicate_label": "Realizó/Lidera",
-      "description": "Project: Becas de Excelencia Académica (Beca Bicentenario | Equidad | PAE)",
+      "description": "Project: Beca Bicentenario (cobertura total de arancel)",
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01296",
+      "id": "IMPL_01299",
+      "source": "PER_0001",
+      "target": "PRJ_0015_N01",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Realizó/Lidera",
+      "description": "Project: Beca de Equidad",
+      "_sheet_name": "Proyectos_y_Fondos"
+    },
+    {
+      "id": "IMPL_01300",
+      "source": "PER_0001",
+      "target": "PRJ_0015_N02",
+      "predicate": "crm:P14i_performed",
+      "predicate_label": "Realizó/Lidera",
+      "description": "Project: Beca de Mantención PAE",
+      "_sheet_name": "Proyectos_y_Fondos"
+    },
+    {
+      "id": "IMPL_01301",
       "source": "PER_0001",
       "target": "PRJ_0016",
       "predicate": "crm:P14i_performed",
@@ -13451,7 +13623,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01297",
+      "id": "IMPL_01302",
       "source": "PER_0009",
       "target": "PRJ_0017",
       "predicate": "crm:P14i_performed",
@@ -13460,7 +13632,7 @@
       "_sheet_name": "Proyectos_y_Fondos"
     },
     {
-      "id": "IMPL_01298",
+      "id": "IMPL_01303",
       "source": "PER_0001",
       "target": "DIG_0001",
       "predicate": "crm:P14i_performed",
@@ -13469,7 +13641,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01299",
+      "id": "IMPL_01304",
       "source": "PER_0001",
       "target": "DIG_0006",
       "predicate": "crm:P14i_performed",
@@ -13478,7 +13650,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01300",
+      "id": "IMPL_01305",
       "source": "PER_0001",
       "target": "DIG_0008",
       "predicate": "crm:P14i_performed",
@@ -13487,7 +13659,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01301",
+      "id": "IMPL_01306",
       "source": "PER_0001",
       "target": "DIG_0009",
       "predicate": "crm:P14i_performed",
@@ -13496,7 +13668,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01302",
+      "id": "IMPL_01307",
       "source": "PER_0001",
       "target": "DIG_0010",
       "predicate": "crm:P14i_performed",
@@ -13505,7 +13677,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01303",
+      "id": "IMPL_01308",
       "source": "PER_0001",
       "target": "DIG_0011",
       "predicate": "crm:P14i_performed",
@@ -13514,7 +13686,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01304",
+      "id": "IMPL_01309",
       "source": "PER_0001",
       "target": "DIG_0012",
       "predicate": "crm:P14i_performed",
@@ -13523,7 +13695,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01305",
+      "id": "IMPL_01310",
       "source": "PER_0001",
       "target": "DIG_0013",
       "predicate": "crm:P14i_performed",
@@ -13532,7 +13704,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01306",
+      "id": "IMPL_01311",
       "source": "PER_0001",
       "target": "DIG_0014",
       "predicate": "crm:P14i_performed",
@@ -13541,7 +13713,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01307",
+      "id": "IMPL_01312",
       "source": "PER_0001",
       "target": "DIG_0015",
       "predicate": "crm:P14i_performed",
@@ -13550,7 +13722,7 @@
       "_sheet_name": "Portafolio_Digital_Web"
     },
     {
-      "id": "IMPL_01308",
+      "id": "IMPL_01313",
       "source": "PER_0001",
       "target": "DIG_0016",
       "predicate": "crm:P14i_performed",
@@ -13731,15 +13903,25 @@
     {
       "id": "IMPL_02017",
       "source": "EXP_0014",
-      "target": "LOC_0002",
+      "target": "LOC_0001",
       "predicate": "crm:P7_took_place_at",
       "predicate_label": "Asociado a",
-      "description": "Derived from ORG_0001 → LOC_0002",
+      "description": "Derived from ORG_0002 → LOC_0001",
       "_sheet_name": "DERIVED",
       "_derived": true
     },
     {
       "id": "IMPL_02018",
+      "source": "EXP_0014",
+      "target": "LOC_0058",
+      "predicate": "crm:P7_took_place_at",
+      "predicate_label": "Asociado a",
+      "description": "Derived from ORG_0002 → LOC_0058",
+      "_sheet_name": "DERIVED",
+      "_derived": true
+    },
+    {
+      "id": "IMPL_02019",
       "source": "EDU_0003",
       "target": "LOC_0004",
       "predicate": "crm:P7_took_place_at",
@@ -13749,7 +13931,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02019",
+      "id": "IMPL_02020",
       "source": "EDU_0005",
       "target": "LOC_0008",
       "predicate": "crm:P7_took_place_at",
@@ -13759,7 +13941,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02020",
+      "id": "IMPL_02021",
       "source": "EDU_0005",
       "target": "LOC_0036",
       "predicate": "crm:P7_took_place_at",
@@ -13769,7 +13951,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02021",
+      "id": "IMPL_02022",
       "source": "EDU_0007",
       "target": "LOC_0009",
       "predicate": "crm:P7_took_place_at",
@@ -13779,7 +13961,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02022",
+      "id": "IMPL_02023",
       "source": "EDU_0008",
       "target": "LOC_0004",
       "predicate": "crm:P7_took_place_at",
@@ -13789,7 +13971,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02023",
+      "id": "IMPL_02024",
       "source": "EDU_0009",
       "target": "LOC_0059",
       "predicate": "crm:P7_took_place_at",
@@ -13799,7 +13981,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02024",
+      "id": "IMPL_02025",
       "source": "EDU_0010",
       "target": "LOC_0045",
       "predicate": "crm:P7_took_place_at",
@@ -13809,7 +13991,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02025",
+      "id": "IMPL_02026",
       "source": "EDU_0011",
       "target": "LOC_0044",
       "predicate": "crm:P7_took_place_at",
@@ -13819,7 +14001,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02026",
+      "id": "IMPL_02027",
       "source": "EDU_0011",
       "target": "LOC_0065",
       "predicate": "crm:P7_took_place_at",
@@ -13829,7 +14011,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02027",
+      "id": "IMPL_02028",
       "source": "EDU_0014",
       "target": "LOC_0042",
       "predicate": "crm:P7_took_place_at",
@@ -13839,7 +14021,7 @@
       "_derived": true
     },
     {
-      "id": "IMPL_02028",
+      "id": "IMPL_02029",
       "source": "EDU_0016",
       "target": "LOC_0047",
       "predicate": "crm:P7_took_place_at",
